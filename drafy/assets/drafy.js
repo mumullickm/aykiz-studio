@@ -9,17 +9,16 @@
 
   // ---- brand palette (Drafy blueprint) -------------------------------------
   const PRESETS = [
-    { name: 'Coal / Paper', fg: '#0D0D12', bg: '#F1EADB' },
-    { name: 'Blueprint / Paper', fg: '#0E2A4A', bg: '#F1EADB' },
-    { name: 'Ink / White', fg: '#0D0D12', bg: '#FFFFFF' },
-    { name: 'Blueprint / White', fg: '#0E2A4A', bg: '#FFFFFF' },
-    { name: 'Amber / Blueprint', fg: '#FFB347', bg: '#0E2A4A' },
+    { name: 'Ink / Paper', fg: '#0B0712', bg: '#F6F2EB' },
+    { name: 'Ink / White', fg: '#0B0712', bg: '#FFFFFF' },
+    { name: 'Teal / Paper', fg: '#2F8C84', bg: '#F6F2EB' },
+    { name: 'Paper / Ink', fg: '#F6F2EB', bg: '#0B0712' },
   ];
 
   const state = {
     type: 'link',
-    fg: '#0D0D12',
-    bg: '#F1EADB',
+    fg: '#0B0712',
+    bg: '#F6F2EB',
     cell: 'square', // square | round
     eye: 'square', // square | round
     ecc: 'M', // L M Q H

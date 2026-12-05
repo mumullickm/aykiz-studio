@@ -1,7 +1,6 @@
 # Aykiz Intelligence — full content for language models
 
-> Aykiz Intelligence is the studio of Miraz Mullick (Dhaka, Bangladesh): Wasilah (free Islamic prayer app), Hirra (cat health app for the Gulf, with a free evidence-based cat care guide below), Crisp (free in-browser PDF tools), Verbatim (free private in-browser transcription), Drafy (free QR code generator), Misbah (calm Islamic game), and Cadence (done-for-you short-form content service).
-
+> Aykiz Intelligence is a small software company in Dhaka. It makes apps and web tools: ayroam, sndbox, Wasilah, Hirra, Misbah, Verbatim, Crisp, Drafy and aylight. Below is the full text of the Hirra cat care guide.
 
 ---
 
@@ -44,10 +43,6 @@ Passive reed diffusers release less, but active nebulising or heated diffusers p
 - Call a vet or emergency clinic, especially after tea tree oil or any signs above. Bring the product so they can see the ingredients.
 When in doubt, call a vet. This guide is general information, not a diagnosis, and cannot replace an examination. If your cat is in distress, contact a veterinarian or your nearest emergency clinic straight away.
 
-### Notice the quiet changes early
-
-Hirra is a free, private cat-health app. A five-second daily check-in learns your cat's normal and flags the drifts in weight, thirst, appetite, and litter that owners miss, and its free "Is This Safe?" checker looks up foods in seconds. It never diagnoses. It helps you notice, and points you to a vet sooner. Free on the App StoreFree on the App Store · iPhone · No account
-
 ## Common questions
 
 ### Is a diffuser safe if the cat is in another room?
@@ -66,7 +61,6 @@ Use them sparingly and with ventilation. Watch the cat for coughing or drooling,
 Are lilies poisonous to cats?Household safety
 Human foods and medicines that are dangerous for catsFood safety
 My cat is breathing fast. Is it an emergency?Symptoms
-
 
 ---
 
@@ -112,10 +106,6 @@ Signs can look like they improve after the first day, which is a false calm whil
 - Remove all lilies from any home with a cat. Do not keep them as cut flowers either.
 When in doubt, call a vet. This guide is general information, not a diagnosis, and cannot replace an examination. If your cat is in distress, contact a veterinarian or your nearest emergency clinic straight away.
 
-### Notice the quiet changes early
-
-Hirra is a free, private cat-health app. A five-second daily check-in learns your cat's normal and flags the drifts in weight, thirst, appetite, and litter that owners miss, and its free "Is This Safe?" checker looks up foods in seconds. It never diagnoses. It helps you notice, and points you to a vet sooner. Free on the App StoreFree on the App Store · iPhone · No account
-
 ## Common questions
 
 ### Can pollen alone poison a cat?
@@ -134,7 +124,6 @@ No true lily is safe. Some look-alikes named lily are less dangerous, but becaus
 Are essential oils and diffusers safe for cats?Household safety
 Why is my cat drinking so much water?Symptoms
 Human foods and medicines that are dangerous for catsFood safety
-
 
 ---
 
@@ -177,10 +166,6 @@ Because it is measured at rest, purring, play, heat, or stress do not count, wai
 - If you can, note the resting breathing rate to tell the vet.
 When in doubt, call a vet. This guide is general information, not a diagnosis, and cannot replace an examination. If your cat is in distress, contact a veterinarian or your nearest emergency clinic straight away.
 
-### Notice the quiet changes early
-
-Hirra is a free, private cat-health app. A five-second daily check-in learns your cat's normal and flags the drifts in weight, thirst, appetite, and litter that owners miss, and its free "Is This Safe?" checker looks up foods in seconds. It never diagnoses. It helps you notice, and points you to a vet sooner. Free on the App StoreFree on the App Store · iPhone · No account
-
 ## Common questions
 
 ### What is a normal breathing rate for a cat?
@@ -199,7 +184,6 @@ While the cat is asleep or fully settled and not purring, count each rise of the
 My cat is not eating. What should I do?Symptoms
 Why is my cat drinking so much water?Symptoms
 My cat is losing weight but still eating. Why?Symptoms
-
 
 ---
 
@@ -237,10 +221,6 @@ Cats lose weight gradually, and a cat that is eating happily does not look sick.
 - Both thyroid disease and diabetes are very treatable when caught early.
 When in doubt, call a vet. This guide is general information, not a diagnosis, and cannot replace an examination. If your cat is in distress, contact a veterinarian or your nearest emergency clinic straight away.
 
-### Notice the quiet changes early
-
-Hirra is a free, private cat-health app. A five-second daily check-in learns your cat's normal and flags the drifts in weight, thirst, appetite, and litter that owners miss, and its free "Is This Safe?" checker looks up foods in seconds. It never diagnoses. It helps you notice, and points you to a vet sooner. Free on the App StoreFree on the App Store · iPhone · No account
-
 ## Common questions
 
 ### How much weight loss in a cat is concerning?
@@ -255,7 +235,6 @@ Yes. Weigh yourself holding the cat, then subtract your own weight, or use a pet
 Why is my cat drinking so much water?Symptoms
 My cat is not eating. What should I do?Symptoms
 My cat is breathing fast. Is it an emergency?Symptoms
-
 
 ---
 
@@ -294,10 +273,6 @@ When a cat stops eating, its body starts breaking down fat for energy. In cats, 
 Do not try to wait it out. Early is always safer than late with a cat that will not eat.
 When in doubt, call a vet. This guide is general information, not a diagnosis, and cannot replace an examination. If your cat is in distress, contact a veterinarian or your nearest emergency clinic straight away.
 
-### Notice the quiet changes early
-
-Hirra is a free, private cat-health app. A five-second daily check-in learns your cat's normal and flags the drifts in weight, thirst, appetite, and litter that owners miss, and its free "Is This Safe?" checker looks up foods in seconds. It never diagnoses. It helps you notice, and points you to a vet sooner. Free on the App StoreFree on the App Store · iPhone · No account
-
 ## Common questions
 
 ### How long can a cat safely go without eating?
@@ -312,7 +287,6 @@ A lasting drop in appetite still matters, particularly with weight loss or other
 Why is my cat drinking so much water?Symptoms
 My cat is losing weight but still eating. Why?Symptoms
 My cat is breathing fast. Is it an emergency?Symptoms
-
 
 ---
 
@@ -358,10 +332,6 @@ Because so many causes are medical, a vet check comes before assuming it is beha
 - Meanwhile, keep boxes clean, add a box, and try a large uncovered box with unscented litter.
 When in doubt, call a vet. This guide is general information, not a diagnosis, and cannot replace an examination. If your cat is in distress, contact a veterinarian or your nearest emergency clinic straight away.
 
-### Notice the quiet changes early
-
-Hirra is a free, private cat-health app. A five-second daily check-in learns your cat's normal and flags the drifts in weight, thirst, appetite, and litter that owners miss, and its free "Is This Safe?" checker looks up foods in seconds. It never diagnoses. It helps you notice, and points you to a vet sooner. Free on the App StoreFree on the App Store · iPhone · No account
-
 ## Common questions
 
 ### Is my cat doing this out of spite?
@@ -380,7 +350,6 @@ One per cat plus one extra, in quiet, easy-to-reach spots, kept clean. Too few o
 Why is my cat drinking so much water?Symptoms
 My cat is not eating. What should I do?Symptoms
 Why is my cat vomiting?Symptoms
-
 
 ---
 
@@ -418,10 +387,6 @@ Your vet tailors this to your cat's age, health, and whether it goes outside. In
 The diseases these vaccines prevent are widespread, and some, like panleukopenia, are often fatal. Viruses can enter on shoes and clothing, so indoor cats are not fully safe without core vaccines. Keeping a simple record of dates and due boosters helps you and your vet stay on track.
 When in doubt, call a vet. This guide is general information, not a diagnosis, and cannot replace an examination. If your cat is in distress, contact a veterinarian or your nearest emergency clinic straight away.
 
-### Notice the quiet changes early
-
-Hirra is a free, private cat-health app. A five-second daily check-in learns your cat's normal and flags the drifts in weight, thirst, appetite, and litter that owners miss, and its free "Is This Safe?" checker looks up foods in seconds. It never diagnoses. It helps you notice, and points you to a vet sooner. Free on the App StoreFree on the App Store · iPhone · No account
-
 ## Common questions
 
 ### Do indoor cats need vaccines?
@@ -440,7 +405,6 @@ Note each vaccine and its due date. Hirra stores your cat's profile and sends va
 How often should a cat see the vet?Care basics
 What should I feed a kitten?Care basics
 Why is my cat vomiting?Symptoms
-
 
 ---
 
@@ -482,10 +446,6 @@ The myth that cats just vomit sometimes causes real problems to be missed. An oc
 Any of these means call a vet promptly. Vomiting plus not eating is especially concerning in cats because of the fatty-liver risk.
 When in doubt, call a vet. This guide is general information, not a diagnosis, and cannot replace an examination. If your cat is in distress, contact a veterinarian or your nearest emergency clinic straight away.
 
-### Notice the quiet changes early
-
-Hirra is a free, private cat-health app. A five-second daily check-in learns your cat's normal and flags the drifts in weight, thirst, appetite, and litter that owners miss, and its free "Is This Safe?" checker looks up foods in seconds. It never diagnoses. It helps you notice, and points you to a vet sooner. Free on the App StoreFree on the App Store · iPhone · No account
-
 ## Common questions
 
 ### Is it normal for cats to vomit hairballs?
@@ -500,7 +460,6 @@ A single vomit in a bright, eating, playing cat is often minor. Watch for more v
 My cat is not eating. What should I do?Symptoms
 Why is my cat peeing outside the litter box?Symptoms
 Is milk safe for cats?Food safety
-
 
 ---
 
@@ -548,10 +507,6 @@ Kidney disease rewards early detection more than almost any other feline illness
 Hirra is built for this. A five-second daily check-in and a monthly weigh-in let its on-device early-warning engine flag the rising-thirst and falling-weight pattern and point you to a vet. It never diagnoses kidney disease, that is your vet's job with a blood test, but it helps you get there sooner.
 When in doubt, call a vet. This guide is general information, not a diagnosis, and cannot replace an examination. If your cat is in distress, contact a veterinarian or your nearest emergency clinic straight away.
 
-### Notice the quiet changes early
-
-Hirra is a free, private cat-health app. A five-second daily check-in learns your cat's normal and flags the drifts in weight, thirst, appetite, and litter that owners miss, and its free "Is This Safe?" checker looks up foods in seconds. It never diagnoses. It helps you notice, and points you to a vet sooner. Free on the App StoreFree on the App Store · iPhone · No account
-
 ## Common questions
 
 ### At what age should I start watching for kidney disease?
@@ -570,7 +525,6 @@ Chronic kidney disease cannot be reversed, but it can be managed well for a long
 Why is my cat drinking so much water?Symptoms
 My cat is losing weight but still eating. Why?Symptoms
 Early signs your cat is sickSymptoms
-
 
 ---
 
@@ -604,10 +558,6 @@ Cats are masters at masking illness, an instinct from their wild ancestry. By th
 Most of a cat's life happens between appointments. Watching weight, appetite, thirst, litter habits, and energy at home turns slow drift into something you and your vet can act on early. That is exactly what a simple daily record, or an app like Hirra, is for.
 When in doubt, call a vet. This guide is general information, not a diagnosis, and cannot replace an examination. If your cat is in distress, contact a veterinarian or your nearest emergency clinic straight away.
 
-### Notice the quiet changes early
-
-Hirra is a free, private cat-health app. A five-second daily check-in learns your cat's normal and flags the drifts in weight, thirst, appetite, and litter that owners miss, and its free "Is This Safe?" checker looks up foods in seconds. It never diagnoses. It helps you notice, and points you to a vet sooner. Free on the App StoreFree on the App Store · iPhone · No account
-
 ## Common questions
 
 ### My cat seems healthy. Does it still need a yearly vet visit?
@@ -622,7 +572,6 @@ Cats around 10 and older generally do best with a check-up every 6 months, since
 What vaccinations does my cat need?Care basics
 Why is my cat drinking so much water?Symptoms
 My cat is losing weight but still eating. Why?Symptoms
-
 
 ---
 
@@ -669,10 +618,6 @@ Open-mouth breathing or panting in a cat that is not hot or just-exercised, gasp
 A single number tells you little; the trend tells you a lot. Hirra Plus includes a guided 30-second breathing-rate counter that does the timing and the math, and logs each reading so you and your vet can see whether the resting rate is stable or creeping up. The free app also flags fast-breathing keywords straight to emergency guidance.
 When in doubt, call a vet. This guide is general information, not a diagnosis, and cannot replace an examination. If your cat is in distress, contact a veterinarian or your nearest emergency clinic straight away.
 
-### Notice the quiet changes early
-
-Hirra is a free, private cat-health app. A five-second daily check-in learns your cat's normal and flags the drifts in weight, thirst, appetite, and litter that owners miss, and its free "Is This Safe?" checker looks up foods in seconds. It never diagnoses. It helps you notice, and points you to a vet sooner. Free on the App StoreFree on the App Store · iPhone · No account
-
 ## Common questions
 
 ### Should I count breaths when my cat is awake?
@@ -691,7 +636,6 @@ For a healthy cat, occasionally, to know its normal. For a cat with a known hear
 My cat is breathing fast. Is it an emergency?Symptoms
 Early signs your cat is sickSymptoms
 How often should a cat see the vet?Care basics
-
 
 ---
 
@@ -739,10 +683,6 @@ Signs can take several hours to appear. Do not wait for them if you know your ca
 - Watch for the signs above on the way to care.
 When in doubt, call a vet. This guide is general information, not a diagnosis, and cannot replace an examination. If your cat is in distress, contact a veterinarian or your nearest emergency clinic straight away.
 
-### Notice the quiet changes early
-
-Hirra is a free, private cat-health app. A five-second daily check-in learns your cat's normal and flags the drifts in weight, thirst, appetite, and litter that owners miss, and its free "Is This Safe?" checker looks up foods in seconds. It never diagnoses. It helps you notice, and points you to a vet sooner. Free on the App StoreFree on the App Store · iPhone · No account
-
 ## Common questions
 
 ### Can cats eat white chocolate?
@@ -761,7 +701,6 @@ Yes. Cocoa powder is one of the most concentrated forms of theobromine. Milky ch
 Human foods and medicines that are dangerous for catsFood safety
 What human foods are safe for cats?Food safety
 Are grapes and raisins safe for cats?Food safety
-
 
 ---
 
@@ -801,10 +740,6 @@ The danger hides in baked goods too, such as raisin bread, cookies, cereal, and 
 - Tell the vet how many, and roughly when.
 When in doubt, call a vet. This guide is general information, not a diagnosis, and cannot replace an examination. If your cat is in distress, contact a veterinarian or your nearest emergency clinic straight away.
 
-### Notice the quiet changes early
-
-Hirra is a free, private cat-health app. A five-second daily check-in learns your cat's normal and flags the drifts in weight, thirst, appetite, and litter that owners miss, and its free "Is This Safe?" checker looks up foods in seconds. It never diagnoses. It helps you notice, and points you to a vet sooner. Free on the App StoreFree on the App Store · iPhone · No account
-
 ## Common questions
 
 ### How many grapes are toxic to a cat?
@@ -819,7 +754,6 @@ Call a vet anyway. Early action to protect the kidneys is far more effective tha
 Why is my cat drinking so much water?Symptoms
 Is chocolate safe for cats?Food safety
 Human foods and medicines that are dangerous for catsFood safety
-
 
 ---
 
@@ -853,10 +787,6 @@ A one-off saucer of milk is not poison, but loose stools mean lost fluid, and ca
 - Wet food adds moisture to the diet, which helps cats who do not drink much.
 When in doubt, call a vet. This guide is general information, not a diagnosis, and cannot replace an examination. If your cat is in distress, contact a veterinarian or your nearest emergency clinic straight away.
 
-### Notice the quiet changes early
-
-Hirra is a free, private cat-health app. A five-second daily check-in learns your cat's normal and flags the drifts in weight, thirst, appetite, and litter that owners miss, and its free "Is This Safe?" checker looks up foods in seconds. It never diagnoses. It helps you notice, and points you to a vet sooner. Free on the App StoreFree on the App Store · iPhone · No account
-
 ## Common questions
 
 ### Can kittens drink cow's milk?
@@ -875,7 +805,6 @@ Yes, in small amounts as an occasional treat. It is not a substitute for water o
 What human foods are safe for cats?Food safety
 Why is my cat drinking so much water?Symptoms
 Is tuna safe for cats?Food safety
-
 
 ---
 
@@ -926,10 +855,6 @@ Signs are often delayed by a few days as the anaemia develops:
 - Because signs are delayed, early advice matters. Do not wait for pale gums to appear.
 When in doubt, call a vet. This guide is general information, not a diagnosis, and cannot replace an examination. If your cat is in distress, contact a veterinarian or your nearest emergency clinic straight away.
 
-### Notice the quiet changes early
-
-Hirra is a free, private cat-health app. A five-second daily check-in learns your cat's normal and flags the drifts in weight, thirst, appetite, and litter that owners miss, and its free "Is This Safe?" checker looks up foods in seconds. It never diagnoses. It helps you notice, and points you to a vet sooner. Free on the App StoreFree on the App Store · iPhone · No account
-
 ## Common questions
 
 ### Is a tiny bit of garlic in food really harmful?
@@ -948,7 +873,6 @@ Garlic is not a safe or effective flea treatment for cats and can cause the anae
 What human foods are safe for cats?Food safety
 Is chocolate safe for cats?Food safety
 Why is my cat drinking so much water?Symptoms
-
 
 ---
 
@@ -985,10 +909,6 @@ Tuna is strong-smelling and rich, so cats love it, but canned tuna made for peop
 - Keep it under about a tenth of the day's food, the same rule as any treat.
 When in doubt, call a vet. This guide is general information, not a diagnosis, and cannot replace an examination. If your cat is in distress, contact a veterinarian or your nearest emergency clinic straight away.
 
-### Notice the quiet changes early
-
-Hirra is a free, private cat-health app. A five-second daily check-in learns your cat's normal and flags the drifts in weight, thirst, appetite, and litter that owners miss, and its free "Is This Safe?" checker looks up foods in seconds. It never diagnoses. It helps you notice, and points you to a vet sooner. Free on the App StoreFree on the App Store · iPhone · No account
-
 ## Common questions
 
 ### Can cats eat tuna every day?
@@ -1003,7 +923,6 @@ Raw fish carries a risk of bacteria and parasites and contains an enzyme that de
 What human foods are safe for cats?Food safety
 Is milk safe for cats?Food safety
 My cat is not eating. What should I do?Symptoms
-
 
 ---
 
@@ -1043,10 +962,6 @@ The single most important rule: never give your cat a human medicine unless a ve
 - Do not induce vomiting unless told to by a vet.
 When in doubt, call a vet. This guide is general information, not a diagnosis, and cannot replace an examination. If your cat is in distress, contact a veterinarian or your nearest emergency clinic straight away.
 
-### Notice the quiet changes early
-
-Hirra is a free, private cat-health app. A five-second daily check-in learns your cat's normal and flags the drifts in weight, thirst, appetite, and litter that owners miss, and its free "Is This Safe?" checker looks up foods in seconds. It never diagnoses. It helps you notice, and points you to a vet sooner. Free on the App StoreFree on the App Store · iPhone · No account
-
 ## Common questions
 
 ### Why is xylitol so dangerous?
@@ -1061,7 +976,6 @@ No, never. Paracetamol is extremely toxic to cats and even one tablet can be fat
 Is chocolate safe for cats?Food safety
 Are grapes and raisins safe for cats?Food safety
 Are onions and garlic safe for cats?Food safety
-
 
 ---
 
@@ -1099,10 +1013,6 @@ Even safe foods become a problem in quantity. Keep all treats together under rou
 Keep away from onion, garlic, chocolate, grapes and raisins, alcohol, caffeine, xylitol, raw dough, and anything seasoned. Each has its own guide in this section. When unsure about a specific food, check it before you offer it.
 When in doubt, call a vet. This guide is general information, not a diagnosis, and cannot replace an examination. If your cat is in distress, contact a veterinarian or your nearest emergency clinic straight away.
 
-### Notice the quiet changes early
-
-Hirra is a free, private cat-health app. A five-second daily check-in learns your cat's normal and flags the drifts in weight, thirst, appetite, and litter that owners miss, and its free "Is This Safe?" checker looks up foods in seconds. It never diagnoses. It helps you notice, and points you to a vet sooner. Free on the App StoreFree on the App Store · iPhone · No account
-
 ## Common questions
 
 ### Can cats eat cooked chicken?
@@ -1121,7 +1031,6 @@ Keep all treats combined under about a tenth of your cat's daily calories, so th
 Is tuna safe for cats?Food safety
 Is milk safe for cats?Food safety
 Human foods and medicines that are dangerous for catsFood safety
-
 
 ---
 
@@ -1182,10 +1091,6 @@ You cannot notice a change if you do not know the baseline. The owners who catch
 A quick daily note of appetite, water, litter, and energy, plus a monthly weigh-in, is enough. This is exactly what Hirra is built to do: a five-second daily check-in learns your cat's normal, and an on-device early-warning engine flags the quiet drift and the connected patterns above, then points you to a vet. It never names a disease, it just helps you notice sooner.
 When in doubt, call a vet. This guide is general information, not a diagnosis, and cannot replace an examination. If your cat is in distress, contact a veterinarian or your nearest emergency clinic straight away.
 
-### Notice the quiet changes early
-
-Hirra is a free, private cat-health app. A five-second daily check-in learns your cat's normal and flags the drifts in weight, thirst, appetite, and litter that owners miss, and its free "Is This Safe?" checker looks up foods in seconds. It never diagnoses. It helps you notice, and points you to a vet sooner. Free on the App StoreFree on the App Store · iPhone · No account
-
 ## Common questions
 
 ### How can I tell if my cat is sick or just sleepy?
@@ -1204,7 +1109,6 @@ The two quiet ones: slow weight loss, which is invisible day to day without a sc
 My cat is losing weight but still eating. Why?Symptoms
 Why is my cat drinking so much water?Symptoms
 My cat is not eating. What should I do?Symptoms
-
 
 ---
 
@@ -1243,10 +1147,6 @@ Follow the amounts on the food for your kitten's weight and age, and let your ve
 - Free-feeding without watching weight, which can start a lifelong obesity problem.
 When in doubt, call a vet. This guide is general information, not a diagnosis, and cannot replace an examination. If your cat is in distress, contact a veterinarian or your nearest emergency clinic straight away.
 
-### Notice the quiet changes early
-
-Hirra is a free, private cat-health app. A five-second daily check-in learns your cat's normal and flags the drifts in weight, thirst, appetite, and litter that owners miss, and its free "Is This Safe?" checker looks up foods in seconds. It never diagnoses. It helps you notice, and points you to a vet sooner. Free on the App StoreFree on the App Store · iPhone · No account
-
 ## Common questions
 
 ### Can kittens eat adult cat food?
@@ -1265,7 +1165,6 @@ Follow the label for your kitten's age and weight, split into several small meal
 What vaccinations does my cat need?Care basics
 Is milk safe for cats?Food safety
 What human foods are safe for cats?Food safety
-
 
 ---
 
@@ -1304,10 +1203,6 @@ These conditions develop quietly. By the time a cat looks obviously unwell, the 
 
 Book a vet visit if the increased thirst lasts more than a few days, or sooner if it comes with weight loss, a bigger or smaller appetite, more urination, vomiting, or low energy. Bring any notes on when the change began and what else you have noticed.
 When in doubt, call a vet. This guide is general information, not a diagnosis, and cannot replace an examination. If your cat is in distress, contact a veterinarian or your nearest emergency clinic straight away.
-
-### Notice the quiet changes early
-
-Hirra is a free, private cat-health app. A five-second daily check-in learns your cat's normal and flags the drifts in weight, thirst, appetite, and litter that owners miss, and its free "Is This Safe?" checker looks up foods in seconds. It never diagnoses. It helps you notice, and points you to a vet sooner. Free on the App StoreFree on the App Store · iPhone · No account
 
 ## Common questions
 

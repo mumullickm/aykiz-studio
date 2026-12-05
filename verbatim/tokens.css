@@ -5,30 +5,30 @@
 
 :root {
   /* ---- Color: deep cool near-black, AA-checked pairings ---- */
-  --bg:           #0B0E12; /* page base (gradient top) */
-  --bg-deep:      #070A0D; /* gradient bottom, footer */
-  --surface-1:    #10151A; /* cards, panels - barely lifted */
-  --surface-2:    #161C22; /* inputs, raised controls */
-  --hairline:     #232A31; /* 1px borders, dividers */
-  --hairline-soft:#1A2026; /* fainter dividers */
+  --bg:           #F6F2EB; /* page base (gradient top) */
+  --bg-deep:      #F6F2EB; /* gradient bottom, footer */
+  --surface-1:    #E9E4DB; /* cards, panels - barely lifted */
+  --surface-2:    #E9E4DB; /* inputs, raised controls */
+  --hairline:     #807A86; /* 1px borders, dividers */
+  --hairline-soft:#E9E4DB; /* fainter dividers */
 
-  --ink:          #E9ECEA; /* primary text - soft off-white */
-  --ink-soft:     #9DA8A9; /* secondary text */
-  --ink-faint:    #647072; /* captions, meta, disabled */
+  --ink:          #0B0712; /* primary text - soft off-white */
+  --ink-soft:     #0B0712; /* secondary text */
+  --ink-faint:    #4A4450; /* captions, meta, disabled */
 
-  --accent:       #62E6C8; /* the one luminous accent */
-  --accent-strong:#33CFAC; /* hover / pressed / borders */
-  --accent-ink:   #04231C; /* text on accent fills */
-  --accent-glow:  rgba(98, 230, 200, 0.18);
+  --accent:       #2F8C84; /* the one luminous accent */
+  --accent-strong:#2F8C84; /* hover / pressed / borders */
+  --accent-ink:   #E9E4DB; /* text on accent fills */
+  --accent-glow:  rgba(47, 140, 132, 0.18);
 
   /* WebGL aurora only - gentle, desaturated */
-  --aurora-1: #5FE0C4; /* mint */
-  --aurora-2: #54A9D6; /* soft blue */
-  --aurora-3: #9A92E4; /* faint violet */
+  --aurora-1: #2F8C84; /* mint */
+  --aurora-2: #2F8C84; /* soft blue */
+  --aurora-3: #2F8C84; /* faint violet */
 
-  --danger:  #EB958C; /* quiet error */
-  --danger-soft: rgba(235, 149, 140, 0.14);
-  --success: #84D6A2; /* success / done */
+  --danger:  #2F8C84; /* quiet error */
+  --danger-soft: rgba(47, 140, 132, 0.14);
+  --success: #2F8C84; /* success / done */
 
   /* ---- Type ---- */
   --font-display: "Hanken Grotesk", system-ui, -apple-system, sans-serif;
@@ -45,9 +45,9 @@
   --r-sm: 8px; --r-md: 12px; --r-lg: 18px; --r-xl: 28px; --r-pill: 999px;
 
   /* ---- Elevation (soft, dark-friendly) ---- */
-  --shadow-1: 0 1px 2px rgba(0,0,0,0.4);
-  --shadow-2: 0 8px 30px rgba(0,0,0,0.45);
-  --shadow-pop: 0 20px 60px rgba(0,0,0,0.55);
+  --shadow-1: 0 1px 2px rgba(251, 249, 245, 0.4);
+  --shadow-2: 0 8px 30px rgba(251, 249, 245, 0.45);
+  --shadow-pop: 0 20px 60px rgba(251, 249, 245, 0.55);
 
   /* ---- Motion ---- */
   --ease-out:    cubic-bezier(0.22, 1, 0.36, 1);

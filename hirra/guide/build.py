@@ -5,9 +5,7 @@
 #   python3 build.py
 # Emits: index.html (hub), <slug>/index.html (each article), and prints
 # sitemap <url> blocks to paste into ../../sitemap.xml.
-# Also renders the Arabic mirror at /hirra/guide/ar/ from AR_ARTICLES (keyed by
-# English slug): ar/index.html (Arabic hub) + ar/<slug>/index.html, with
-# bidirectional en/ar/x-default hreflang on every paired page and both hubs.
+# The old Arabic URLs under /hirra/guide/ar/ are written as redirects to English.
 #
 # House rules honoured: no em-dashes, Western digits, non-diagnostic framing
 # (Hirra notices and routes to a vet, never diagnoses), calm brand voice.
@@ -16,10 +14,8 @@ import os
 
 SITE = "https://aykizintelligence.com"
 BASE = "/hirra/guide/"
-AR_BASE = BASE + "ar/"
 APPSTORE = "https://apps.apple.com/us/app/hirra-cat-health-tracker/id6782975522"
 UPDATED = "2026-07-16"
-AR_UPDATED = "2026-07-17"
 
 # Per-page Open Graph cards, rendered by ../assets/og/build_og.py.
 # Every page gets its own card carrying its headline and verdict, so a shared
@@ -28,22 +24,6 @@ AR_UPDATED = "2026-07-17"
 OG = SITE + "/hirra/assets/og/"
 OGV = "?v=3"
 
-EN_FONTS = "https://fonts.googleapis.com/css2?family=Nunito:wght@700;800&family=Nunito+Sans:wght@400;600;700&display=swap"
-AR_FONTS = "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;700&family=Nunito:wght@700;800&family=Nunito+Sans:wght@400;600;700&display=swap"
-
-APPSTORE_BADGE = (
-    '<a class="badge" href="' + APPSTORE + '" target="_blank" rel="noopener">'
-    '<svg viewBox="0 0 384 512" width="15" height="15" fill="currentColor" aria-hidden="true">'
-    '<path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/>'
-    '</svg> Free on the App Store</a>'
-)
-
-AR_APPSTORE_BADGE = (
-    '<a class="badge" href="' + APPSTORE + '" target="_blank" rel="noopener">'
-    '<svg viewBox="0 0 384 512" width="15" height="15" fill="currentColor" aria-hidden="true">'
-    '<path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/>'
-    '</svg> مجانًا على App Store</a>'
-)
 
 # ------------------------------------------------------------------ articles
 
@@ -826,195 +806,6 @@ ARTICLES = [
  },
 ]
 
-# ------------------------------------------------------- Arabic mirror data
-# AR_ARTICLES is keyed by the English slug. Each entry is a faithful Arabic
-# translation of the English article above: same structure, same health
-# claims, no additions. Voice: MSA with the Hirra feminine address register
-# (the app's canonical Arabic voice), Gulf-appropriate vocabulary.
-# Adding an Arabic twin = add an entry here, re-run.
-
-AR_CATS = {
-    "Food safety": "أمان الأطعمة",
-    "Household safety": "أمان المنزل",
-    "Symptoms": "الأعراض",
-    "Care basics": "أساسيات الرعاية",
-}
-AR_CAT_ORDER = ["أمان الأطعمة", "أمان المنزل", "الأعراض", "أساسيات الرعاية"]
-
-AR_ARTICLES = {
- "is-chocolate-safe-for-cats": {
-  "verdict_label": "سامة، غير آمنة أبدًا",
-  "title": "هل الشوكولاتة سامة للقطط؟ نعم، وإليكِ ما تفعلينه",
-  "h1": "هل الشوكولاتة سامة للقطط؟",
-  "desc": "الشوكولاتة سامة للقطط. تعرّفي لماذا، وما الكمية الخطرة، وعلامات التسمم التحذيرية، وما تفعلينه بالضبط إذا أكلت قطتكِ شوكولاتة.",
-  "keywords": "هل الشوكولاتة سامة للقطط, هل يمكن للقطط أكل الشوكولاتة, قطتي أكلت شوكولاتة, تسمم الشوكولاتة عند القطط, الثيوبرومين والقطط",
-  "tldr": "نعم، سامة. الشوكولاتة تحتوي على الثيوبرومين والكافيين، وجسم القطة لا يستطيع التخلص منهما. حتى الكمية الصغيرة قد تسبب تسارع ضربات القلب والرعشة والنوبات. إذا أكلت قطتكِ أي شوكولاتة، اتصلي بطبيب بيطري أو عيادة طوارئ الآن.",
-  "sections": [
-   ("لماذا الشوكولاتة سامة للقطط",
-    "<p>تحتوي الشوكولاتة على <strong>الثيوبرومين</strong> والكافيين، وهما منبّهان يتخلص جسم الإنسان منهما بسرعة، لكن القطط لا تستطيع ذلك. فيتراكمان ويفرطان في تنبيه القلب والجهاز العصبي. والقطط أكثر حساسية للثيوبرومين من البشر بكثير، ولأن القطة صغيرة الحجم، لا يلزم إلا القليل.</p>"
-    "<p>الشوكولاتة الداكنة أشد خطرًا. شوكولاتة الخَبز ومسحوق الكاكاو يحملان أعلى نسبة من الثيوبرومين، تليهما الشوكولاتة الداكنة، ثم شوكولاتة الحليب بأقل نسبة، لكن لا شيء منها آمن للقطة.</p>"),
-   ("ما الكمية الخطرة من الشوكولاتة",
-    "<p>لا توجد كمية آمنة. ولأن القطط نادرًا ما تأكل الحلويات من تلقاء نفسها، فإن التسمم غير شائع، لكن حين يحدث قد تكفي لعقة واحدة من شوكولاتة قوية أو قطعة من مخبوزات لظهور العلامات على قطة صغيرة. تعاملي مع أي كمية على أنها سبب للاتصال بالطبيب البيطري، خاصة مع الشوكولاتة الداكنة أو شوكولاتة الخَبز.</p>"),
-   ("علامات تسمم الشوكولاتة عند القطط",
-    "<ul>"
-    "<li>القيء أو الإسهال</li>"
-    "<li>عدم الاستقرار، أو التمشي بقلق، أو حماس غير معتاد</li>"
-    "<li>تسارع ضربات القلب أو عدم انتظامها</li>"
-    "<li>رعشة أو ارتجاف في العضلات</li>"
-    "<li>زيادة العطش والتبول</li>"
-    "<li>نوبات في الحالات الشديدة</li>"
-    "</ul>"
-    "<p>قد تتأخر العلامات عدة ساعات قبل أن تظهر. لا تنتظريها إذا كنتِ تعلمين أن قطتكِ أكلت شوكولاتة.</p>"),
-   ("ماذا تفعلين إذا أكلت قطتكِ شوكولاتة",
-    "<ol>"
-    "<li><strong>اتصلي بطبيب بيطري أو عيادة طوارئ فورًا.</strong> وجهّزي نوع الشوكولاتة والكمية التقريبية لإخبارهم بها.</li>"
-    "<li>لا تحاولي جعل قطتكِ تتقيأ في المنزل إلا إذا طلب الطبيب البيطري ذلك.</li>"
-    "<li>احتفظي بالغلاف أو العبوة ليتمكن الطبيب من تقدير كمية الثيوبرومين.</li>"
-    "<li>راقبي العلامات المذكورة أعلاه في الطريق إلى العيادة.</li>"
-    "</ol>"),
-  ],
-  "faqs": [
-   ("هل يمكن للقطط أكل الشوكولاتة البيضاء؟", "الشوكولاتة البيضاء تحتوي على نسبة ضئيلة جدًا من الثيوبرومين، لكنها تبقى غنية بالدهون والسكر ولا تقدم للقطة أي فائدة. أبقي كل أنواع الشوكولاتة بعيدًا عن القطط."),
-   ("لعقت قطتي قليلًا من الشوكولاتة وتبدو بخير. هل أقلق؟", "قد تستغرق العلامات ساعات لتظهر. اتصلي بالطبيب البيطري وأخبريه بالنوع والكمية ليقرر ما إذا كان عليكِ المراقبة في المنزل أو الحضور."),
-   ("هل الكاكاو ومشروب الشوكولاتة الساخنة خطران أيضًا؟", "نعم. مسحوق الكاكاو من أكثر أشكال الثيوبرومين تركيزًا. ومشروبات الشوكولاتة بالحليب تضيف منتجات الألبان التي لا تهضمها معظم القطط جيدًا."),
-  ],
-  "related": ["are-lilies-poisonous-to-cats", "cat-not-eating-what-to-do", "why-is-my-cat-drinking-so-much-water"],
- },
- "why-is-my-cat-drinking-so-much-water": {
-  "verdict_label": "تستحق انتباه الطبيب البيطري",
-  "title": "لماذا تشرب قطتي الكثير من الماء؟ الأسباب الشائعة",
-  "h1": "لماذا تشرب قطتي الكثير من الماء؟",
-  "desc": "القطة التي تشرب أكثر من معتادها بكثير قد تحمل علامة مبكرة على مرض الكلى أو السكري أو مشكلات الغدة الدرقية. تعرّفي على الطبيعي ومتى تراجعين الطبيب البيطري.",
-  "keywords": "لماذا تشرب قطتي الكثير من الماء, قطتي تشرب ماء كثير, زيادة العطش عند القطط, علامات مرض الكلى عند القطط, عطش القطط والسكري",
-  "tldr": "الزيادة الملحوظة والمستمرة في العطش من أبكر علامات مرض الكلى أو السكري أو فرط نشاط الغدة الدرقية عند القطط، خاصة الكبيرة في السن. وغالبًا ما تكون أول ما يلاحظه أصحاب القطط. إذا كانت قطتكِ تشرب أكثر من معدلها الطبيعي بوضوح، فالأمر يستحق فحصًا عند الطبيب البيطري، ويساعد أن تكوني قد سجّلتِ متى بدأ التغيّر.",
-  "sections": [
-   ("ما الذي يُعد شربًا زائدًا",
-    "<p>الإشارة المهمة هي التغيّر عن <em>المعدل الطبيعي لقطتكِ نفسها</em>. القطة التي كانت تشرب قليلًا دائمًا ثم صارت تفرغ الوعاء، أو تحوم حول الصنابير، أو تشرب من أماكن غير معتادة، قد تغيّرت، وهذا التغيّر هو الدليل. القطط التي تأكل طعامًا جافًا تشرب طبيعيًا أكثر من القطط التي تأكل طعامًا رطبًا، لذا قارني كل قطة بنفسها لا بجدول.</p>"),
-   ("الأسباب الثلاثة الشائعة التي ينبغي معرفتها",
-    "<ul>"
-    "<li><strong>مرض الكلى</strong>، شائع جدًا عند القطط الكبيرة في السن. الكلى المتراجعة لا تستطيع تركيز البول، فتشرب القطة وتتبول أكثر لتعويض ذلك.</li>"
-    "<li><strong>السكري</strong>، السكر المرتفع في الدم يتسرب إلى البول ويسحب الماء معه، فيزيد العطش. وغالبًا ما يترافق مع شهية كبيرة رغم فقدان الوزن.</li>"
-    "<li><strong>فرط نشاط الغدة الدرقية</strong>، يسرّع الجسم كله عند القطط الكبيرة في السن، فيرفع العطش والشهية والتململ بينما ينخفض الوزن.</li>"
-    "</ul>"
-    "<p>الحالات الثلاث يمكن التعامل معها عند اكتشافها مبكرًا، والثلاث غالبًا ما تُظهر زيادة العطش قبل أي شيء آخر.</p>"),
-   ("لماذا يغيّر الاكتشاف المبكر النتيجة",
-    "<p>هذه الحالات تتطور بهدوء. وبحلول الوقت الذي تبدو فيه القطة مريضة بوضوح، يكون المرض عادة متقدمًا. ارتفاع العطش نافذة مبكرة نادرة. ملاحظته، وتدوين متى بدأ، وعرضه على الطبيب البيطري قد يعني علاجًا أبكر ونتيجة أفضل. هذا تحديدًا هو الانحراف البطيء الذي يصعب الحكم عليه من الذاكرة، ولهذا يساعد الاحتفاظ بسجل يومي بسيط.</p>"),
-   ("متى تراجعين الطبيب البيطري",
-    "<p>احجزي زيارة للطبيب البيطري إذا استمرت زيادة العطش أكثر من بضعة أيام، أو أبكر إذا ترافقت مع فقدان وزن، أو شهية أكبر أو أقل، أو تبول أكثر، أو قيء، أو خمول. وأحضري معكِ أي ملاحظات عن وقت بدء التغيّر وما لاحظتِه غير ذلك.</p>"),
-  ],
-  "faqs": [
-   ("كم ينبغي أن تشرب القطة من الماء يوميًا؟", "كدليل تقريبي تحتاج القطة إلى نحو 50 مل من الماء لكل كيلوغرام من وزنها يوميًا، من الطعام والشراب معًا، لكن الإشارة المفيدة هي التغيّر عن المعدل الطبيعي لقطتكِ نفسها وليس رقمًا محددًا."),
-   ("هل زيادة العطش خطيرة دائمًا؟", "ليس دائمًا، فالطقس الحار أو الطعام الجاف أو وجبة مالحة قد ترفعها لفترة وجيزة. الزيادة المستمرة، أو المترافقة مع تغيّرات في الوزن أو الشهية، تستحق فحصًا عند الطبيب البيطري."),
-   ("هل يمكنني تتبع شرب قطتي؟", "نعم، وهذا يساعد الطبيب البيطري كثيرًا. تدوين الماء والشهية وصندوق الفضلات والوزن مع الوقت يكشف انحرافًا لا تلاحظينه يومًا بيوم. هِرّة تفعل ذلك في تسجيل يومي لا يستغرق خمس ثوانٍ وترصد الأنماط المهمة."),
-  ],
-  "related": ["cat-not-eating-what-to-do", "early-signs-of-kidney-disease-in-cats", "are-lilies-poisonous-to-cats"],
- },
- "cat-not-eating-what-to-do": {
-  "verdict_label": "لا تنتظري",
-  "title": "قطتي لا تأكل: ماذا يعني ذلك وماذا أفعل",
-  "h1": "قطتي لا تأكل، ماذا أفعل؟",
-  "desc": "القطة التي تتوقف عن الأكل قد تمرض بشدة وبسرعة. تعرّفي لماذا يُعد فقدان الشهية عند القطط أمرًا عاجلًا ومتى تتصلين بالطبيب البيطري.",
-  "keywords": "قطتي لا تأكل, فقدان الشهية عند القطط, قطتي ترفض الأكل, قطتي توقفت عن الأكل ماذا أفعل, القطة لا تأكل",
-  "tldr": "القطة التي ترفض الأكل تحتاج إلى اهتمام سريع. فعلى خلاف بعض الحيوانات، قد تصاب القطط بمشكلة خطيرة في الكبد خلال يومين فقط من التوقف عن الأكل، خاصة إذا كانت ذات وزن زائد. إذا أكلت قطتكِ قليلًا جدًا أو لم تأكل شيئًا لمدة 24 ساعة، اتصلي بالطبيب البيطري. وإذا كانت أيضًا خاملة أو تتقيأ أو تختبئ، فاتصلي في أقرب وقت.",
-  "sections": [
-   ("لماذا امتناع القطة عن الأكل أخطر مما يبدو",
-    "<p>عندما تتوقف القطة عن الأكل، يبدأ جسمها بتفكيك الدهون للحصول على الطاقة. وفي القطط، قد يُرهق ذلك الكبد ويسبب حالة خطيرة تسمى <strong>الكبد الدهني</strong>، وقد تتطور خلال يومين فقط، وهي أكثر احتمالًا عند القطط ذات الوزن الزائد. لهذا يُتعامل مع فقدان الشهية عند القطط بإلحاح أكبر من كثير من الحيوانات الأليفة الأخرى.</p>"),
-   ("الأسباب الشائعة لتوقف القطة عن الأكل",
-    "<ul>"
-    "<li>ألم الأسنان أو مشكلات الفم</li>"
-    "<li>الغثيان بسبب مشكلات الكلى أو الكبد أو الجهاز الهضمي</li>"
-    "<li>التوتر أو تغيّر في البيئة أو الطعام أو الروتين</li>"
-    "<li>ألم في أي مكان من الجسم</li>"
-    "<li>مرض خفي تخفيه القطة</li>"
-    "</ul>"),
-   ("متى تتصلين بالطبيب البيطري",
-    "<ul>"
-    "<li><strong>الآن</strong>، إذا ترافق الامتناع عن الأكل مع قيء أو خمول أو اختباء أو صعوبة في التنفس.</li>"
-    "<li><strong>خلال 24 ساعة</strong>، إذا أكلت القطة قليلًا جدًا أو لم تأكل شيئًا ليوم كامل، وأبكر من ذلك للقطط الصغيرة أو المسنّة أو ذات الوزن الزائد.</li>"
-    "</ul>"
-    "<p>لا تحاولي الانتظار حتى يمر الأمر. التبكير دائمًا أسلم من التأخير مع قطة ترفض الأكل.</p>"),
-  ],
-  "faqs": [
-   ("كم تستطيع القطة البقاء دون طعام بأمان؟", "ليس طويلًا. القطة التي تأكل قليلًا جدًا أو لا تأكل شيئًا لنحو 24 ساعة ينبغي أن يفحصها طبيب بيطري، لأن خطر الكبد الدهني يرتفع بسرعة، خاصة عند القطط ذات الوزن الزائد."),
-   ("قطتي تأكل أقل لكنها لا تمتنع تمامًا. هل هذا مقبول؟", "الانخفاض المستمر في الشهية مهم أيضًا، خاصة مع فقدان وزن أو تغيّرات أخرى. تتبعيه واذكريه لطبيبكِ البيطري."),
-  ],
-  "related": ["why-is-my-cat-drinking-so-much-water", "early-signs-of-kidney-disease-in-cats", "is-chocolate-safe-for-cats"],
- },
- "are-lilies-poisonous-to-cats": {
-  "verdict_label": "قاتل، طوارئ حقيقية",
-  "title": "هل الزنبق سام للقطط؟ نعم، وهي حالة طوارئ",
-  "h1": "هل الزنبق سام للقطط؟",
-  "desc": "الزنابق الحقيقية قد تسبب فشلًا كلويًا قاتلًا للقطط، حتى من حبوب اللقاح أو ماء المزهرية. تعرّفي على الأنواع القاتلة وما تفعلينه فورًا.",
-  "keywords": "هل الزنبق سام للقطط, زهرة الليليوم سامة للقطط, قطتي أكلت زنبق, تسمم الزنبق عند القطط, هل الزنابق آمنة للقطط",
-  "tldr": "نعم، وهو من أخطر حالات التسمم النباتي على الإطلاق. الزنابق الحقيقية (جنس Lilium وجنس Hemerocallis) قد تسبب فشلًا كلويًا قاتلًا للقطط. كل جزء منها سام، بما في ذلك حبوب اللقاح وحتى ماء المزهرية. إذا لامست قطتكِ زنبقة، اتصلي بطبيب طوارئ بيطري فورًا. الدقائق مهمة.",
-  "sections": [
-   ("لماذا الزنبق حالة طوارئ تهدد حياة القطط",
-    "<p>الزنابق الحقيقية في فئة مختلفة عن معظم النباتات السامة. القطة التي تقضم ورقة أو بتلة، أو تلعق حبوب اللقاح عن فرائها، أو تشرب من ماء المزهرية، قد تصاب <strong>بفشل كلوي حاد</strong> خلال يوم إلى ثلاثة أيام. ومن دون علاج غالبًا ما يكون قاتلًا. لا يوجد جزء آمن من النبتة.</p>"
-    "<p>الأخطر هي أنواع <strong>Lilium</strong> (زنبق عيد الفصح، والآسيوي، والنمري، وستارغيزر، والشرقي) و<strong>Hemerocallis</strong> (زنبق النهار). ولأن القطط تنظف نفسها بلسانها، فإن مجرد الاحتكاك بحبوب اللقاح تعرّض حقيقي.</p>"),
-   ("نباتات تحمل اسم الزنبق لكنها مختلفة",
-    "<p>بعض النباتات المسماة زنبقًا ليست زنابق حقيقية وتسبب علامات أخف (تهيّج الفم) وليس فشلًا كلويًا، مثل زنبق السلام وزنبق الكالا وزنبق الوادي (الذي له خطره الخاص على القلب). لا تعتمدي على الاسم. إذا لم تكوني متأكدة من نوع النبتة، تعاملي معها كحالة طوارئ ودعي الطبيب البيطري يقرر.</p>"),
-   ("علامات تسمم الزنبق",
-    "<ul>"
-    "<li>قيء وسيلان لعاب في البداية</li>"
-    "<li>خمول واختباء</li>"
-    "<li>فقدان الشهية</li>"
-    "<li>زيادة التبول ثم نقصانه مع تراجع الكلى</li>"
-    "<li>لاحقًا، انقطاع البول تمامًا</li>"
-    "</ul>"
-    "<p>قد تبدو العلامات وكأنها تتحسن بعد اليوم الأول، وهو هدوء خادع بينما تتضرر الكلى.</p>"),
-   ("ماذا تفعلين الآن",
-    "<ol>"
-    "<li><strong>اتصلي بطبيب طوارئ بيطري فورًا.</strong> لا تنتظري ظهور العلامات. العلاج الذي يبدأ في الساعات الأولى له أفضل نتيجة بفارق كبير.</li>"
-    "<li>أحضري النبتة أو صورة لها ليتأكد الطبيب من النوع.</li>"
-    "<li>أزيلي كل الزنابق من أي منزل فيه قطة. ولا تحتفظي بها كزهور مقطوفة أيضًا.</li>"
-    "</ol>"),
-  ],
-  "faqs": [
-   ("هل يمكن أن تسمم حبوب اللقاح وحدها القطة؟", "نعم. قد تحصل القطة على جرعة سامة بمجرد الاحتكاك بالزهرة ثم تنظيف حبوب اللقاح من فرائها. لهذا لا يمكن أن يجتمع الزنبق والقطط بأمان في منزل واحد."),
-   ("شربت قطتي من ماء الزهور. هل هذا خطير؟", "نعم، ماء مزهرية الزنابق الحقيقية سام. اتصلي بطبيب طوارئ بيطري فورًا."),
-   ("أي أنواع الزنبق آمنة للقطط؟", "لا زنبق حقيقيًا آمنًا. بعض الأنواع الشبيهة المسماة زنبقًا أقل خطرًا، لكن لأن الخلط في التعرف عليها سهل والزنابق الحقيقية قاتلة، فالقاعدة الآمنة هي إبعاد كل الزنابق عن منزل القطة."),
-  ],
-  "related": ["why-is-my-cat-drinking-so-much-water", "is-chocolate-safe-for-cats", "early-signs-of-kidney-disease-in-cats"],
- },
- "early-signs-of-kidney-disease-in-cats": {
-  "verdict_label": "اكتشفيه مبكرًا",
-  "title": "العلامات المبكرة لمرض الكلى عند القطط (وما تتبعينه في المنزل)",
-  "h1": "العلامات المبكرة لمرض الكلى عند القطط",
-  "desc": "مرض الكلى من أكثر الأمراض الخطيرة شيوعًا عند القطط الكبيرة في السن. تعرّفي على العلامات المبكرة، ولماذا يسهل تفويتها، وما تتبعينه في المنزل لاكتشافها أبكر.",
-  "keywords": "العلامات المبكرة لمرض الكلى عند القطط, أعراض مرض الكلى عند القطط, الفشل الكلوي عند القطط, مرض الكلى المزمن عند القطط, قطتي تشرب ماء كثير",
-  "tldr": "مرض الكلى شائع عند القطط الكبيرة في السن ويتطور ببطء. أبكر علاماته الشرب والتبول أكثر، ثم فقدان وزن تدريجي وتراجع في الشهية. القطط تخفيه جيدًا، لذلك غالبًا ما يكون متقدمًا قبل أن يبدو واضحًا. تتبّع الماء والوزن والشهية في المنزل، مع فحوص الدم الدورية للقطط المسنّة، يكتشفه مبكرًا، حين يُحدث الغذاء والرعاية الفرق الأكبر.",
-  "sections": [
-   ("لماذا يسهل تفويت مرض الكلى",
-    "<p>مرض الكلى المزمن من أكثر الحالات الخطيرة شيوعًا عند القطط فوق السابعة، ويأتي تدريجيًا على مدى شهور أو سنوات. تفقد الكلى وظيفتها بهدوء، وتعوّض القطط ذلك ببراعة حتى إن أصحابها غالبًا لا يلاحظون شيئًا إلا بعد فقدان جزء كبير من الوظيفة.</p>"
-    "<p>هذا هو الجانب المحبط والجانب المُطمئن في آن واحد: يسهل تفويته، لكنه أيضًا قابل جدًا للاكتشاف إذا عرفتِ الإشارات المبكرة وتتبعتِها.</p>"),
-   ("أبكر العلامات، بالترتيب الذي تظهر به عادة",
-    "<ul>"
-    "<li><strong>شرب ماء أكثر.</strong> غالبًا أول علامة على الإطلاق. لم تعد الكلى قادرة على تركيز البول، فتفقد القطة ماء أكثر وتشرب أكثر لتعويضه.</li>"
-    "<li><strong>تبول أكثر.</strong> كتل أكبر أو أكثر تكرارًا في صندوق الفضلات، وهو رفيق طبيعي للشرب الزائد.</li>"
-    "<li><strong>فقدان وزن تدريجي.</strong> بطيء إلى درجة أنه غير مرئي يومًا بيوم، ولهذا يهم الوزن الشهري.</li>"
-    "<li><strong>شهية أقل أو انتقائية.</strong> تأكل أقل، أو تعرض عن طعام مفضل.</li>"
-    "<li><strong>فراء أبهت وطاقة أقل</strong> مع تقدم المرض.</li>"
-    "</ul>"
-    "<p>ثنائية الشرب الأكثر والتبول الأكثر هي التركيبة المبكرة الكلاسيكية. كل منهما وحده يسهل تجاهله، ولهذا تحديدًا تكون ملاحظتهما معًا مفيدة جدًا.</p>"),
-   ("ماذا تفعلين إذا رأيتِ هذه العلامات",
-    "<ol>"
-    "<li><strong>احجزي زيارة للطبيب البيطري.</strong> فحص بسيط للدم والبول يمكنه التأكد من مؤشرات الكلى، وغالبًا ما يكتشف المرض قبل أن تبدو القطة مريضة بوقت طويل.</li>"
-    "<li><strong>أحضري ملاحظاتكِ.</strong> مقدار تغيّر الماء والوزن، وعلى مدى كم من الوقت، يساعد الطبيب كثيرًا.</li>"
-    "<li><strong>اسألي عن الغذاء.</strong> الغذاء الداعم للكلى من أكثر الأدوات فعالية، والبدء المبكر يُحدث فرقًا حقيقيًا.</li>"
-    "</ol>"),
-   ("لماذا يغيّر التتبع المنزلي النتيجة",
-    "<p>مرض الكلى يكافئ الاكتشاف المبكر أكثر من أي مرض قطط آخر تقريبًا، وأبكر علاماته هي بالضبط ما يلتقطه سجل منزلي جيدًا: الماء والوزن والشهية. أصحاب القطط الذين يتتبعون هذه الأمور يلاحظون الانحراف قبل شهور من أن يصبح واضحًا.</p>"
-    "<p><strong>هِرّة</strong> مبنية لهذا. تسجيل يومي لا يستغرق خمس ثوانٍ ووزن شهري يتيحان لمحرك الإنذار المبكر على الجهاز رصد نمط العطش المتزايد والوزن المتناقص وتوجيهكِ إلى الطبيب البيطري. هي لا تشخّص مرض الكلى أبدًا، فذلك عمل طبيبكِ البيطري بفحص دم، لكنها تساعدكِ على الوصول إليه أبكر.</p>"),
-  ],
-  "faqs": [
-   ("في أي عمر أبدأ الانتباه لمرض الكلى؟", "يرتفع الخطر من نحو سبع سنوات، وينصح كثير من الأطباء البيطريين بفحوص دم دورية للقطط المسنّة مرة أو مرتين في السنة من ذلك العمر. وتتبع الماء والوزن في المنزل يستحق العناء في أي عمر، فهو لا يكلف شيئًا ويكتشف مشكلات أخرى أيضًا."),
-   ("هل شرب القطة ماء أكثر يعني دائمًا مرض الكلى؟", "لا. زيادة العطش قد تشير أيضًا إلى السكري أو فرط نشاط الغدة الدرقية، من بين أمور أخرى. إنها إشارة لمراجعة الطبيب البيطري لإجراء فحص بسيط، وليست تشخيصًا بذاتها."),
-   ("هل يمكن شفاء مرض الكلى عند القطط؟", "مرض الكلى المزمن لا يمكن عكسه، لكنه يمكن التعامل معه جيدًا لفترة طويلة، خاصة عند اكتشافه مبكرًا مع الغذاء والرعاية. ولهذا تهم ملاحظة العلامات الأولى إلى هذا الحد."),
-  ],
-  "related": ["why-is-my-cat-drinking-so-much-water", "cat-not-eating-what-to-do", "are-lilies-poisonous-to-cats"],
- },
-}
-
 # ---------------------------------------------------------------------------
 # Veterinary sources. Every URL below was verified live before being added.
 # Cited on the highest-risk articles: food toxicity, breathing changes,
@@ -1075,177 +866,52 @@ def sources_block(slug):
     )
 
 
-def sources_block_ar(slug):
-    keys = ARTICLE_SOURCES.get(slug)
-    if not keys:
-        return None
-    lis = "\n".join(
-        '<li><a href="%s" target="_blank" rel="noopener">%s</a></li>' % SOURCES[k]
-        for k in keys
-    )
-    return (
-        '<div class="srcs"><h2>المصادر</h2>\n'
-        "<p>يستند هذا الدليل إلى المراجع البيطرية التالية (الروابط بالإنجليزية):</p>\n"
-        '<ul dir="ltr" style="text-align:left">\n%s\n</ul></div>' % lis
-    )
-
-
-# Arabic UI strings (nav, chrome, CTA, disclaimer, footer). One place to edit.
-AR_UI = {
- "guide_name": "دليل العناية بالقطط",
- "brand": "هِرّة",
- "crumb_app": "هِرّة",
- "reviewed": "حُدّث بتاريخ %s &middot; لا يغني عن الرعاية البيطرية المتخصصة",
- "short_answer": "الإجابة المختصرة",
- "disclaimer": (
-  '<div class="disc"><strong>عند الشك، اتصلي بالطبيب البيطري.</strong> هذا الدليل معلومات '
-  "عامة لأصحاب القطط، وليس استشارة بيطرية، ولا يغني عن الرعاية البيطرية المتخصصة ولا عن "
-  "الفحص أو التشخيص أو العلاج. إذا كانت قطتكِ في حالة ضيق، تواصلي مع طبيب "
-  "بيطري أو أقرب عيادة طوارئ فورًا.</div>"
- ),
- "cta": (
-  '<div class="cta"><h3>لاحظي التغيّرات الهادئة مبكرًا</h3>'
-  "<p>هِرّة تطبيق مجاني وخاص لصحة القطط. تسجيل يومي لا يستغرق خمس ثوانٍ يتعلّم النمط الطبيعي "
-  "لقطتكِ ويرصد الانحراف في الوزن والعطش والشهية وصندوق الفضلات الذي يفوت أصحاب القطط، "
-  "وفاحص «هل هذا آمن؟» المجاني يبحث عن الأطعمة في ثوانٍ. هِرّة لا تشخّص أبدًا. هي تساعدكِ "
-  "على الملاحظة، وتوجّهكِ إلى الطبيب البيطري أبكر.</p>"
-  + AR_APPSTORE_BADGE +
-  '<div style="margin-top:12px;font-size:13px;color:var(--mist)">مجانًا على App Store &middot; آيفون &middot; دون حساب</div></div>'
- ),
- "faq_heading": "أسئلة شائعة",
- "related_heading": "أدلة ذات صلة",
- "footer": (
-  '<footer><div class="wrap">\n'
-  '<div>رعاية، لا إنذار. &nbsp;&middot;&nbsp; <a href="https://aykizintelligence.com/">Aykiz Intelligence</a></div>\n'
-  '<div><a href="/hirra/">تطبيق هِرّة</a> &nbsp;&middot;&nbsp; <a href="/hirra/guide/ar/">دليل العناية بالقطط</a> '
-  '&nbsp;&middot;&nbsp; <a href="/hirra/guide/">الدليل بالإنجليزية</a> &nbsp;&middot;&nbsp; '
-  '<a href="/hirra/privacy/">الخصوصية</a></div>\n'
-  "</div></footer>\n</body>\n</html>"
- ),
-}
-
-# RTL overrides appended to the shared CSS on Arabic pages. Font stack mirrors
-# the /hirra/ page's RTL mode ('IBM Plex Sans Arabic').
-AR_CSS = """
-body{font-family:'IBM Plex Sans Arabic','Nunito Sans',sans-serif}
-h1,h2,h3{font-family:'IBM Plex Sans Arabic',sans-serif;font-weight:700;letter-spacing:0}
-h1{line-height:1.3}
-nav.top .brand{font-family:'IBM Plex Sans Arabic',sans-serif;letter-spacing:.04em}
-.badge,.verdict,.faq summary,.cardlink .t,.cta h3{font-family:'IBM Plex Sans Arabic',sans-serif}
-.kicker,.tldr .lab{font-family:'IBM Plex Sans Arabic',sans-serif;letter-spacing:.05em}
-ul,ol{padding-left:0;padding-right:22px}
-.tldr{border-left:1px solid var(--line);border-right:4px solid var(--teal)}
-.faq summary::before{margin-right:0;margin-left:10px}
-"""
-
 # ------------------------------------------------------------------ template
 
 CSS = """
-:root{--ink:#06181C;--ink2:#0B2228;--card:#0E2A31;--line:#1C3A42;--cream:#EEF4F5;--mist:#A9C2C8;--teal:#33B3A6;--emerald:#10B981;--amber:#F59E0B;--rose:#F43F5E;--maxw:720px}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--ink);color:var(--cream);font-family:'Nunito Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;line-height:1.7;font-size:18px;-webkit-font-smoothing:antialiased}
-a{color:var(--teal);text-decoration:none}
-a:hover{text-decoration:underline}
-.wrap{max-width:var(--maxw);margin:0 auto;padding:0 22px}
-h1,h2,h3{font-family:'Nunito','Nunito Sans',sans-serif;line-height:1.25;color:#fff;font-weight:800}
-h1{font-size:clamp(28px,5vw,40px);margin:0 0 6px}
-h2{font-size:clamp(22px,3.5vw,28px);margin:38px 0 12px}
-h3{font-size:20px;margin:26px 0 8px}
-p{margin:0 0 16px}
-ul,ol{margin:0 0 16px;padding-left:22px}
-li{margin:0 0 8px}
-strong{color:#fff}
-nav.top{position:sticky;top:0;z-index:10;background:rgba(6,24,28,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-nav.top .wrap{display:flex;align-items:center;justify-content:space-between;height:58px}
-nav.top .brand{display:flex;align-items:center;gap:10px;color:#fff;font-family:'Nunito',sans-serif;font-weight:800;letter-spacing:.14em;font-size:15px}
-nav.top .brand img{width:28px;height:28px;border-radius:7px}
-.badge{display:inline-flex;align-items:center;gap:8px;font-family:'Nunito',sans-serif;font-weight:700;font-size:14px;color:var(--ink);background:var(--cream);padding:9px 15px;border-radius:100px;transition:transform .2s,box-shadow .2s}
-.badge:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(0,0,0,.4);text-decoration:none}
-.crumb{font-size:14px;color:var(--mist);margin:22px 0 14px}
-.crumb a{color:var(--mist)}
-.kicker{font-family:'Nunito',sans-serif;font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:12px;color:var(--teal);margin:0 0 10px}
-.updated{font-size:13px;color:var(--mist);margin:0 0 26px}
-.tldr{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:14px;padding:18px 20px;margin:0 0 30px}
-.tldr .lab{font-family:'Nunito',sans-serif;font-weight:800;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);margin:0 0 6px}
-.tldr p{margin:0;font-size:18px}
-.verdict{display:inline-flex;align-items:center;gap:8px;font-family:'Nunito',sans-serif;font-weight:800;font-size:14px;padding:7px 14px;border-radius:100px;margin:0 0 18px}
-.v-danger{background:rgba(244,63,94,.14);color:#ff8095;border:1px solid rgba(244,63,94,.4)}
-.v-caution{background:rgba(245,158,11,.14);color:#f5b642;border:1px solid rgba(245,158,11,.4)}
-.v-safe{background:rgba(16,185,129,.14);color:#34d399;border:1px solid rgba(16,185,129,.4)}
-.v-info{background:rgba(51,179,166,.14);color:#5fd0c4;border:1px solid rgba(51,179,166,.4)}
-.disc{background:var(--ink2);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:34px 0;font-size:15px;color:var(--mist)}
-.disc strong{color:var(--cream)}
-.cta{background:linear-gradient(180deg,var(--card),var(--ink2));border:1px solid var(--line);border-radius:18px;padding:26px 24px;margin:38px 0;text-align:center}
-.cta h3{margin:0 0 8px}
-.cta p{color:var(--mist);font-size:16px;max-width:460px;margin:0 auto 16px}
-.faq{margin:34px 0}
-.faq details{border-bottom:1px solid var(--line);padding:14px 0}
-.faq summary{font-family:'Nunito',sans-serif;font-weight:700;color:#fff;cursor:pointer;font-size:18px;list-style:none}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary::before{content:"+";color:var(--teal);margin-right:10px;font-weight:800}
-.faq details[open] summary::before{content:"\\2013"}
-.faq details p{margin:12px 0 2px;color:var(--mist)}
-.rel{margin:40px 0}
-.rel h2{margin-bottom:14px}
-.rel a{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:0 0 10px;color:var(--cream);font-weight:600}
-.rel a:hover{border-color:var(--teal);text-decoration:none}
-.rel a span{display:block;font-size:13px;color:var(--mist);font-weight:400;margin-top:2px}
-footer{border-top:1px solid var(--line);margin-top:50px;padding:26px 0;color:var(--mist);font-size:14px}
-footer .wrap{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:center}
-footer a{color:var(--mist)}
-/* hub */
-.hero{padding:44px 0 8px}
-.hero p.lead{font-size:19px;color:var(--mist);max-width:600px}
-.group{margin:34px 0}
-.group h2{border-bottom:1px solid var(--line);padding-bottom:8px}
-.cardlink{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:0 0 12px;color:var(--cream)}
-.cardlink:hover{border-color:var(--teal);text-decoration:none;transform:translateY(-1px)}
-.cardlink .dot{width:10px;height:10px;border-radius:50%;margin-top:8px;flex:none}
-.d-danger{background:var(--rose)}.d-caution{background:var(--amber)}.d-safe{background:var(--emerald)}.d-info{background:var(--teal)}
-.cardlink .t{display:block;font-family:'Nunito',sans-serif;font-weight:700;font-size:18px;color:#fff}
-.cardlink .s{display:block;font-size:14px;color:var(--mist);margin-top:3px}
-.cardlink>span:last-child{flex:1;min-width:0}
-.share{margin:34px 0 6px;padding:20px 0 0;border-top:1px solid var(--line)}
-.share-h{font-family:'Nunito',sans-serif;font-weight:800;font-size:14px;letter-spacing:.12em;
- text-transform:uppercase;color:var(--mist);margin:0 0 12px}
-.share-row{display:flex;flex-wrap:wrap;gap:9px}
-.sbtn{display:inline-flex;align-items:center;gap:8px;font-family:'Nunito',sans-serif;
- font-weight:700;font-size:14px;line-height:1;padding:10px 15px;border-radius:100px;
- color:var(--cream);background:var(--card);border:1px solid var(--line);cursor:pointer;
- text-decoration:none;transition:background .18s,border-color .18s,color .18s,transform .18s}
-.sbtn:hover{background:#123239;border-color:var(--teal);color:#fff;text-decoration:none;transform:translateY(-1px)}
-.sbtn:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
-.sbtn svg{flex:none}
-/* display:inline-flex would otherwise beat the UA [hidden] rule, leaving the
-   native share button visible on desktops that have no navigator.share */
-.sbtn[hidden]{display:none}
-.sbtn.ok{color:var(--emerald);border-color:var(--emerald)}
-.snative{color:#04222a;background:var(--teal);border-color:var(--teal)}
-.snative:hover{background:#3fc6b8;border-color:#3fc6b8;color:#04222a}
-@media(max-width:560px){body{font-size:17px}
- .share-row{gap:8px}.sbtn{padding:9px 13px;font-size:13px}}
-@media(prefers-reduced-motion:reduce){.sbtn{transition:none}.sbtn:hover{transform:none}}
+.crumb{font-size:14px;color:var(--ink-mute);margin:0 0 20px}
+.crumb a{color:var(--ink-mute);text-decoration:none}
+.crumb a:hover{color:var(--ink)}
+.updated{font-size:14px;color:var(--ink-mute) !important;margin:12px 0 0}
+.verdict{display:inline-flex;align-items:center;gap:8px;font-size:15px;font-weight:600;color:var(--ink);margin:24px 0 0}
+.verdict::before,.dot{content:"";width:8px;height:8px;border-radius:50%;flex:none;background:var(--accent)}
+.v-danger::before,.d-danger{background:#B42318}
+.v-caution::before,.d-caution{background:#B54708}
+.v-safe::before,.d-safe{background:#2F8C84}
+.v-info::before,.d-info{background:#807A86}
+.tldr{margin:16px 0 0;padding:4px 0 4px 18px;border-left:2px solid var(--accent)}
+.tldr .lab{font-size:13px;color:var(--ink-mute);margin:0}
+.tldr p:last-child{margin:4px 0 0;color:var(--ink);font-size:18px}
+.disc{margin:40px 0 0;padding:16px 18px;border:1px solid var(--rule);border-radius:8px;font-size:15px;color:var(--ink-soft)}
+.faq details{border-bottom:1px solid var(--rule);padding:14px 0}
+.faq details:first-of-type{border-top:1px solid var(--rule);margin-top:16px}
+.faq summary{cursor:pointer;font-weight:500;color:var(--ink)}
+.faq details p{margin:10px 0 0}
+.srcs{font-size:15px}
+.rel a,.cardlink{display:flex;gap:12px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--rule);text-decoration:none;color:var(--ink)}
+.rel h2+a,.group h2+.cardlink{border-top:1px solid var(--rule);margin-top:16px}
+.rel a{display:block}
+.rel a span,.cardlink .s{display:block;font-size:14px;color:var(--ink-mute);margin-top:2px}
+.cardlink .t{display:block;font-weight:500}
+.cardlink:hover .t,.rel a:hover{text-decoration:underline;text-decoration-color:var(--rule)}
+.cardlink .dot{position:relative;top:-2px}
 """
 
 HEAD = """<!doctype html>
-<html lang="{LANG}" dir="{DIR}">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="apple-itunes-app" content="app-id=6782975522">
 <title>{TITLE}</title>
 <meta name="description" content="{DESC}">
 <link rel="canonical" href="{CANON}">
 {HREFLANG}<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="author" content="Aykiz Intelligence">
-<meta name="keywords" content="{KEYWORDS}">
-<meta name="theme-color" content="#06181C">
-<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#F6F2EB">
 <link rel="icon" type="image/png" sizes="512x512" href="/hirra/assets/favicon-round.png">
 <link rel="apple-touch-icon" href="/hirra/assets/icon-1024.png">
 <meta property="og:type" content="{OGTYPE}">
-<meta property="og:site_name" content="Hirra by Aykiz Intelligence">
+<meta property="og:site_name" content="Aykiz Intelligence">
 <meta property="og:url" content="{CANON}">
 <meta property="og:title" content="{OGTITLE}">
 <meta property="og:description" content="{DESC}">
@@ -1254,131 +920,45 @@ HEAD = """<!doctype html>
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="{OGALT}">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:site" content="@aykizintel">
-<meta name="twitter:title" content="{OGTITLE}">
-<meta name="twitter:description" content="{DESC}">
-<meta name="twitter:image" content="{OGIMAGE}">
-<meta name="twitter:image:alt" content="{OGALT}">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="{FONTLINK}" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/Aykiz-Light.subset.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/site.css?v=20261206">
 <style>{CSS}</style>
 {JSONLD}
 </head>
 <body>
-<nav class="top"><div class="wrap">
-<a class="brand" href="/hirra/"><img src="/hirra/assets/icon-1024.png" alt="{BRANDALT}" width="28" height="28"> {BRAND}</a>
-{BADGE}
-</div></nav>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="mark" href="/" aria-label="Aykiz Intelligence home"><span class="mark-word">aykız</span><span class="mark-sub">Intelligence</span></a>
+    <nav aria-label="Primary"><a href="/products/">Products</a></nav>
+  </div>
+</header>
+<main id="main">
 """
 
 def finish(head, body):
-    """Join a page and drop the share script in just before </body>."""
-    return head + "\n".join(body) + FOOTER.replace("</body>", SHARE_JS + "\n</body>")
+    return head + "\n".join(body) + FOOTER
 
 
-FOOTER = """<footer><div class="wrap">
-<div>Care, not alarm. &nbsp;&middot;&nbsp; <a href="https://aykizintelligence.com/">Aykiz Intelligence</a></div>
-<div><a href="/hirra/">Hirra app</a> &nbsp;&middot;&nbsp; <a href="/hirra/guide/">Cat care guide</a> &nbsp;&middot;&nbsp; <a href="/hirra/privacy/">Privacy</a></div>
-</div></footer>
+FOOTER = """
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <span>© 2026 Aykiz Intelligence</span>
+    <nav aria-label="Footer">
+      <a href="/hirra/">Hirra</a>
+      <a href="/hirra/privacy/">Privacy</a>
+      <a href="/hirra/support/">Support</a>
+    </nav>
+  </div>
+</footer>
 </body>
-</html>"""
+</html>
+"""
 
 
 def esc(s):
     return s.replace("&", "&amp;").replace('"', "&quot;")
-
-
-SHARE_LABELS = {
-    "en": ("Share this", "Copy link", "Link copied", "Share"),
-    "ar": ("شاركي هذا", "نسخ الرابط", "تم نسخ الرابط", "مشاركة"),
-}
-
-
-def share_block(url, title, lang="en"):
-    """Share row: native sheet on mobile, copy-link, and the networks cat
-    owners actually pass these links around on. No third-party scripts, no
-    trackers, so it costs nothing in load time or privacy."""
-    heading, copy_label, copied, native = SHARE_LABELS[lang]
-    import urllib.parse as up
-    u, t = up.quote(url, safe=""), up.quote(title, safe="")
-    nets = [
-        ("WhatsApp", "https://wa.me/?text=%s%%20%s" % (t, u),
-         "M19.1 4.9A9.8 9.8 0 0 0 2.9 16.6L2 21.5l5-1.3a9.8 9.8 0 0 0 14.1-8.7 9.7 9.7 0 0 0-2-6.6zM12 19.9a8.1 8.1 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.1 8.1 0 1 1 12 19.9zm4.5-6.1c-.2-.1-1.5-.700-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.6.1a6.6 6.6 0 0 1-3.3-2.9c-.2-.4.2-.4.6-1.2a.6.6 0 0 0 0-.6c0-.1-.6-1.4-.8-1.9s-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.6 4c2.2.9 2.2.6 2.6.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3z"),
-        ("Facebook", "https://www.facebook.com/sharer/sharer.php?u=%s" % u,
-         "M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.3v7A10 10 0 0 0 22 12z"),
-        ("X", "https://twitter.com/intent/tweet?text=%s&url=%s" % (t, u),
-         "M18.2 2.2h3.3l-7.2 8.3 8.5 11.3h-6.7l-5.2-6.9-6 6.9H1.6l7.7-8.9L1.2 2.2H8l4.7 6.3zm-1.2 17.7h1.8L7.1 4H5.1z"),
-        ("Reddit", "https://www.reddit.com/submit?url=%s&title=%s" % (u, t),
-         "M22 12a2 2 0 0 0-3.4-1.4 9.8 9.8 0 0 0-5.1-1.6l.9-4.1 2.9.6a1.7 1.7 0 1 0 .2-1.4l-3.6-.8a.7.7 0 0 0-.8.5l-1.1 5.2a9.8 9.8 0 0 0-5.2 1.6A2 2 0 1 0 4.4 14a4 4 0 0 0 0 .6c0 3.1 3.4 5.6 7.6 5.6s7.6-2.5 7.6-5.6a4 4 0 0 0 0-.6A2 2 0 0 0 22 12zM7.5 13.4a1.4 1.4 0 1 1 1.4 1.4 1.4 1.4 0 0 1-1.4-1.4zm7.9 3.9a5.2 5.2 0 0 1-3.4 1 5.2 5.2 0 0 1-3.4-1 .4.4 0 0 1 .5-.6 4.4 4.4 0 0 0 2.9.8 4.4 4.4 0 0 0 2.9-.8.4.4 0 1 1 .5.6zm-.3-2.5a1.4 1.4 0 1 1 1.4-1.4 1.4 1.4 0 0 1-1.4 1.4z"),
-        ("LinkedIn", "https://www.linkedin.com/sharing/share-offsite/?url=%s" % u,
-         "M20.4 20.4h-3.6v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9v5.7H9.4V9h3.4v1.6h.1a3.8 3.8 0 0 1 3.4-1.9c3.6 0 4.3 2.4 4.3 5.5zM5.3 7.4a2.1 2.1 0 1 1 2.1-2.1 2.1 2.1 0 0 1-2.1 2.1zM7.1 20.4H3.5V9h3.6zM22.2 0H1.8A1.8 1.8 0 0 0 0 1.8v20.4A1.8 1.8 0 0 0 1.8 24h20.4a1.8 1.8 0 0 0 1.8-1.8V1.8A1.8 1.8 0 0 0 22.2 0z"),
-    ]
-    out = ['<div class="share" data-url="%s" data-title="%s">' % (esc(url), esc(title))]
-    out.append('<p class="share-h">%s</p>' % heading)
-    out.append('<div class="share-row">')
-    out.append(
-        '<button type="button" class="sbtn snative" hidden aria-label="%s">'
-        '<svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true">'
-        '<path d="M18 8a3 3 0 1 0-2.8-4H15a3 3 0 0 0 .2 1.1L8.8 8.7a3 3 0 1 0 0 6.6l6.4 3.6a3 3 0 1 0 .9-1.7l-6.4-3.6a3 3 0 0 0 0-1.2l6.4-3.6A3 3 0 0 0 18 8z"/>'
-        "</svg> %s</button>" % (native, native)
-    )
-    for name, href, path in nets:
-        out.append(
-            '<a class="sbtn" href="%s" target="_blank" rel="noopener nofollow" '
-            'aria-label="%s %s">'
-            '<svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true">'
-            '<path d="%s"/></svg><span>%s</span></a>' % (href, native, name, path, name)
-        )
-    out.append(
-        '<button type="button" class="sbtn scopy" data-copied="%s" aria-label="%s">'
-        '<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" '
-        'stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
-        '<rect x="9" y="9" width="11" height="11" rx="2"/>'
-        '<path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span>%s</span></button>'
-        % (copied, copy_label, copy_label)
-    )
-    out.append("</div></div>")
-    return "".join(out)
-
-
-SHARE_JS = """<script>
-(function(){
-  document.querySelectorAll('.share').forEach(function(box){
-    var url=box.dataset.url,title=box.dataset.title;
-    var nat=box.querySelector('.snative');
-    if(nat&&navigator.share){
-      nat.hidden=false;
-      nat.addEventListener('click',function(){
-        navigator.share({title:title,url:url}).catch(function(){});
-      });
-    }
-    var cp=box.querySelector('.scopy');
-    if(cp){
-      cp.addEventListener('click',function(){
-        var span=cp.querySelector('span'),old=span.textContent;
-        var done=function(){
-          span.textContent=cp.dataset.copied;cp.classList.add('ok');
-          setTimeout(function(){span.textContent=old;cp.classList.remove('ok');},2000);
-        };
-        var legacy=function(){
-          var t=document.createElement('textarea');
-          t.value=url;t.setAttribute('readonly','');t.style.position='absolute';
-          t.style.left='-9999px';document.body.appendChild(t);t.select();
-          var ok=false;try{ok=document.execCommand('copy');}catch(e){}
-          document.body.removeChild(t);
-          if(ok){done();}else{span.textContent=url;}
-        };
-        // writeText can reject on permission or a non-secure context, so the
-        // legacy path has to run on rejection too, not only when it is absent.
-        if(navigator.clipboard&&navigator.clipboard.writeText){
-          navigator.clipboard.writeText(url).then(done).catch(legacy);
-        }else{legacy();}
-      });
-    }
-  });
-})();
-</script>"""
 
 
 def render(tpl, **kw):
@@ -1396,20 +976,8 @@ def by_slug(slug):
 
 
 def hreflang(slug=None):
-    # Emits the en/ar/x-default trio for pages that exist in both languages:
-    # the two hubs (slug=None) and any article with an entry in AR_ARTICLES.
-    # English articles without an Arabic twin get no hreflang at all.
-    if slug is None:
-        en, ar = SITE + BASE, SITE + AR_BASE
-    elif slug in AR_ARTICLES:
-        en, ar = SITE + BASE + slug + "/", SITE + AR_BASE + slug + "/"
-    else:
-        return ""
-    return (
-        '<link rel="alternate" hreflang="en" href="%s">\n'
-        '<link rel="alternate" hreflang="ar" href="%s">\n'
-        '<link rel="alternate" hreflang="x-default" href="%s">\n'
-    ) % (en, ar, en)
+    # English only. Kept so the templates need no change.
+    return ""
 
 
 def article_jsonld(a):
@@ -1442,11 +1010,10 @@ def render_article(a):
     canon = SITE + BASE + a["slug"] + "/"
     vcls = {"danger": "v-danger", "caution": "v-caution", "safe": "v-safe", "info": "v-info"}[a["verdict"]]
     body = []
-    body.append('<div class="wrap">')
+    body.append('<div class="wrap prose">')
     body.append('<div class="crumb"><a href="/hirra/">Hirra</a> &rsaquo; <a href="/hirra/guide/">Cat care guide</a> &rsaquo; %s</div>' % a["cat"])
-    body.append('<p class="kicker">%s</p>' % a["cat"])
     body.append("<h1>%s</h1>" % a["h1"])
-    body.append('<p class="updated">Updated %s &middot; Not a substitute for professional veterinary care</p>' % UPDATED)
+    body.append('<p class="updated">Updated %s. Not a substitute for veterinary care.</p>' % UPDATED)
     body.append('<span class="verdict %s">%s</span>' % (vcls, a["verdict_label"]))
     body.append('<div class="tldr"><p class="lab">Short answer</p><p>%s</p></div>' % a["tldr"])
     for h2, html in a["sections"]:
@@ -1458,16 +1025,6 @@ def render_article(a):
         "information for cat owners. It is not veterinary advice, and it is not a substitute "
         "for professional veterinary care, diagnosis, or treatment. If your cat is in "
         "distress, contact a veterinarian or your nearest emergency clinic straight away.</div>"
-    )
-    # CTA
-    body.append(
-        '<div class="cta"><h3>Notice the quiet changes early</h3>'
-        "<p>Hirra is a free, private cat-health app. A five-second daily check-in learns your "
-        "cat's normal and flags the drifts in weight, thirst, appetite, and litter that owners "
-        'miss, and its free "Is This Safe?" checker looks up foods in seconds. It never '
-        "diagnoses. It helps you notice, and points you to a vet sooner.</p>"
-        + APPSTORE_BADGE +
-        '<div style="margin-top:12px;font-size:13px;color:var(--mist)">Free on the App Store &middot; iPhone &middot; No account</div></div>'
     )
     # FAQ
     body.append('<div class="faq"><h2>Common questions</h2>')
@@ -1486,28 +1043,20 @@ def render_article(a):
         for r in rel:
             body.append('<a href="/hirra/guide/%s/">%s<span>%s</span></a>' % (r["slug"], r["h1"], r["cat"]))
         body.append("</div>")
-    body.append(share_block(canon, a["h1"], "en"))
     body.append("</div>")
 
     head = render(
         HEAD,
-        LANG="en",
-        DIR="ltr",
-        FONTLINK=EN_FONTS,
-        BRAND="HIRRA",
-        BRANDALT="Hirra app icon",
         HREFLANG=hreflang(a["slug"]),
         TITLE=esc(a["title"] + " | Hirra"),
         DESC=esc(a["desc"]),
         CANON=canon,
-        KEYWORDS=esc(a["keywords"]),
         OGTYPE="article",
         OGTITLE=esc(a["h1"]),
         OGIMAGE=OG + a["slug"] + ".png" + OGV,
         OGALT=esc(a["h1"] + " " + a["verdict_label"] + ". Hirra cat care guide."),
         CSS=CSS,
         JSONLD=article_jsonld(a),
-        BADGE=APPSTORE_BADGE,
     )
     return finish(head, body)
 
@@ -1518,15 +1067,12 @@ def render_hub():
     for a in ARTICLES:
         groups.setdefault(a["cat"], []).append(a)
     order = ["Food safety", "Household safety", "Symptoms", "Care basics"]
-    body = ['<div class="wrap">']
-    body.append('<div class="hero">')
-    body.append('<p class="kicker">Hirra cat care guide</p>')
+    body = ['<div class="wrap prose">']
+    body.append('<div class="crumb"><a href="/hirra/">Hirra</a> &rsaquo; Cat care guide</div>')
     body.append("<h1>Cat health and food safety, in plain language</h1>")
     body.append(
-        '<p class="lead">Clear, calm answers to the questions cat owners actually search: is this '
-        "food safe, and what does this symptom mean. Written to help you notice early and know "
-        "when to call a vet.</p>")
-    body.append("</div>")
+        '<p class="lede">Plain answers to common questions about what cats can eat and what '
+        "symptoms mean, and when to call a vet.</p>")
     for g in order:
         if g not in groups:
             continue
@@ -1539,19 +1085,12 @@ def render_hub():
                 % (a["slug"], dcls, a["h1"], a["tldr"][:110].rsplit(" ", 1)[0] + "...")
             )
         body.append("</div>")
-    # CTA
-    body.append(
-        '<div class="cta"><h3>Get Hirra free</h3>'
-        "<p>A private cat-health app that learns your cat's normal and flags the quiet "
-        "changes early. Free daily check-in and food checker, no account.</p>"
-        + APPSTORE_BADGE + "</div>")
     body.append(
         '<div class="disc"><strong>A note on these guides.</strong> Everything here is general '
         "information for cat owners, written to help you notice changes and talk to a "
         "professional sooner. It is not veterinary advice, and it is not a substitute for "
         "professional veterinary care, diagnosis, or treatment.</div>"
     )
-    body.append(share_block(canon, "Hirra cat care guide", "en"))
     body.append("</div>")
 
     items = ",".join(
@@ -1562,7 +1101,7 @@ def render_hub():
         '<script type="application/ld+json">\n{'
         '"@context":"https://schema.org","@graph":['
         '{"@type":"Organization","@id":"https://aykizintelligence.com/#organization","name":"Aykiz Intelligence",'
-        '"url":"https://aykizintelligence.com/","sameAs":["https://apps.apple.com/us/app/hirra-cat-health-tracker/id6782975522"]},'
+        '"url":"https://aykizintelligence.com/"},'
         '{"@type":"WebSite","@id":"https://aykizintelligence.com/#website","url":"https://aykizintelligence.com/",'
         '"name":"Aykiz Intelligence","publisher":{"@id":"https://aykizintelligence.com/#organization"}},'
         '{"@type":"MobileApplication","@id":"https://aykizintelligence.com/hirra/#app","name":"Hirra: Cat Health Tracker",'
@@ -1577,203 +1116,32 @@ def render_hub():
     ) % (APPSTORE, canon, canon, items)
     head = render(
         HEAD,
-        LANG="en",
-        DIR="ltr",
-        FONTLINK=EN_FONTS,
-        BRAND="HIRRA",
-        BRANDALT="Hirra app icon",
         HREFLANG=hreflang(None),
         TITLE="Cat Care Guide: Food Safety and Symptoms | Hirra",
         DESC="Plain-language answers on what foods are safe for cats and what common symptoms mean, from the makers of Hirra, a private cat-health app.",
         CANON=canon,
-        KEYWORDS="cat care guide, cat food safety, cat symptoms, is it safe for cats, cat health",
         OGTYPE="website",
         OGTITLE="Hirra cat care guide",
         OGIMAGE=OG + "guide.png" + OGV,
         OGALT="Hirra cat care guide. Cat health and food safety, in plain language.",
         CSS=CSS,
         JSONLD=jsonld,
-        BADGE=APPSTORE_BADGE,
     )
     return finish(head, body)
 
 
-# ------------------------------------------------------- Arabic rendering
+RETIRED_AR = ["", "is-chocolate-safe-for-cats", "are-lilies-poisonous-to-cats",
+              "cat-not-eating-what-to-do", "early-signs-of-kidney-disease-in-cats",
+              "why-is-my-cat-drinking-so-much-water"]
 
 
-def ar_article_jsonld(slug, ar):
-    canon = SITE + AR_BASE + slug + "/"
-    faq = ",".join(
-        '{"@type":"Question","name":"%s","acceptedAnswer":{"@type":"Answer","text":"%s"}}'
-        % (esc(q), esc(ans)) for q, ans in ar["faqs"]
-    )
-    return (
-        '<script type="application/ld+json">\n{'
-        '"@context":"https://schema.org","@graph":['
-        '{"@type":"Article","@id":"%s#article","headline":"%s","description":"%s",'
-        '"inLanguage":"ar","datePublished":"%s","dateModified":"%s",'
-        '"author":{"@type":"Organization","name":"Aykiz Intelligence","url":"https://aykizintelligence.com/"},'
-        '"publisher":{"@type":"Organization","name":"Aykiz Intelligence","url":"https://aykizintelligence.com/"},'
-        '"mainEntityOfPage":"%s","image":"https://aykizintelligence.com/hirra/assets/og-hirra.png"},'
-        '{"@type":"FAQPage","inLanguage":"ar","mainEntity":[%s]},'
-        '{"@type":"BreadcrumbList","itemListElement":['
-        '{"@type":"ListItem","position":1,"name":"%s","item":"%s/hirra/"},'
-        '{"@type":"ListItem","position":2,"name":"%s","item":"%s"},'
-        '{"@type":"ListItem","position":3,"name":"%s","item":"%s"}]}'
-        ']}\n</script>'
-    ) % (
-        canon, esc(ar["h1"]), esc(ar["desc"]), AR_UPDATED, AR_UPDATED, canon, faq,
-        AR_UI["crumb_app"], SITE, AR_UI["guide_name"], SITE + AR_BASE, esc(ar["h1"]), canon,
-    )
-
-
-def render_article_ar(slug):
-    en = by_slug(slug)
-    ar = AR_ARTICLES[slug]
-    canon = SITE + AR_BASE + slug + "/"
-    cat = AR_CATS[en["cat"]]
-    vcls = {"danger": "v-danger", "caution": "v-caution", "safe": "v-safe", "info": "v-info"}[en["verdict"]]
-    body = []
-    body.append('<div class="wrap">')
-    body.append(
-        '<div class="crumb"><a href="/hirra/">%s</a> &rsaquo; <a href="/hirra/guide/ar/">%s</a> &rsaquo; %s</div>'
-        % (AR_UI["crumb_app"], AR_UI["guide_name"], cat)
-    )
-    body.append('<p class="kicker">%s</p>' % cat)
-    body.append("<h1>%s</h1>" % ar["h1"])
-    body.append('<p class="updated">%s</p>' % (AR_UI["reviewed"] % AR_UPDATED))
-    body.append('<span class="verdict %s">%s</span>' % (vcls, ar["verdict_label"]))
-    body.append('<div class="tldr"><p class="lab">%s</p><p>%s</p></div>' % (AR_UI["short_answer"], ar["tldr"]))
-    for h2, html in ar["sections"]:
-        body.append("<h2>%s</h2>" % h2)
-        body.append(html)
-    body.append(AR_UI["disclaimer"])
-    body.append(AR_UI["cta"])
-    body.append('<div class="faq"><h2>%s</h2>' % AR_UI["faq_heading"])
-    for q, ans in ar["faqs"]:
-        body.append("<details><summary>%s</summary><p>%s</p></details>" % (q, ans))
-    body.append("</div>")
-    srcs = sources_block_ar(slug)
-    if srcs:
-        body.append(srcs)
-    rel = [s for s in ar.get("related", []) if s in AR_ARTICLES]
-    if rel:
-        body.append('<div class="rel"><h2>%s</h2>' % AR_UI["related_heading"])
-        for s in rel:
-            r_en, r_ar = by_slug(s), AR_ARTICLES[s]
-            body.append('<a href="/hirra/guide/ar/%s/">%s<span>%s</span></a>' % (s, r_ar["h1"], AR_CATS[r_en["cat"]]))
-        body.append("</div>")
-    body.append(share_block(canon, ar["h1"], "ar"))
-    body.append("</div>")
-
-    head = render(
-        HEAD,
-        LANG="ar",
-        DIR="rtl",
-        FONTLINK=AR_FONTS,
-        BRAND=AR_UI["brand"],
-        BRANDALT="أيقونة تطبيق هِرّة",
-        HREFLANG=hreflang(slug),
-        TITLE=esc(ar["title"] + " | هِرّة"),
-        DESC=esc(ar["desc"]),
-        CANON=canon,
-        KEYWORDS=esc(ar["keywords"]),
-        OGTYPE="article",
-        OGTITLE=esc(ar["h1"]),
-        OGIMAGE=OG + "ar-" + slug + ".png" + OGV,
-        OGALT=esc(ar["h1"] + " " + ar["verdict_label"]),
-        CSS=CSS + AR_CSS,
-        JSONLD=ar_article_jsonld(slug, ar),
-        BADGE=AR_APPSTORE_BADGE,
-    )
-    return head + "\n".join(body) + AR_UI["footer"].replace("</body>", SHARE_JS + "\n</body>")
-
-
-def render_hub_ar():
-    canon = SITE + AR_BASE
-    ordered = [a["slug"] for a in ARTICLES if a["slug"] in AR_ARTICLES]
-    groups = {}
-    for s in ordered:
-        groups.setdefault(AR_CATS[by_slug(s)["cat"]], []).append(s)
-    body = ['<div class="wrap">']
-    body.append('<div class="hero">')
-    body.append('<p class="kicker">دليل هِرّة للعناية بالقطط</p>')
-    body.append("<h1>صحة القطط وأمان الأطعمة، بلغة واضحة</h1>")
-    body.append(
-        '<p class="lead">إجابات هادئة وواضحة عن الأسئلة التي يبحث عنها أصحاب القطط فعلًا: هل هذا '
-        "الطعام آمن، وماذا يعني هذا العَرَض. كُتبت لمساعدتكِ على الملاحظة مبكرًا ومعرفة متى "
-        "تتصلين بالطبيب البيطري.</p>")
-    body.append(
-        '<p class="lead">خمسة أدلة متاحة بالعربية حتى الآن، و<a href="/hirra/guide/">الدليل الكامل '
-        'متاح بالإنجليزية</a>. تعرّفي أيضًا على <a href="/hirra/">تطبيق هِرّة</a>.</p>')
-    body.append("</div>")
-    for g in AR_CAT_ORDER:
-        if g not in groups:
-            continue
-        body.append('<div class="group"><h2>%s</h2>' % g)
-        for s in groups[g]:
-            en, ar = by_slug(s), AR_ARTICLES[s]
-            dcls = {"danger": "d-danger", "caution": "d-caution", "safe": "d-safe", "info": "d-info"}[en["verdict"]]
-            body.append(
-                '<a class="cardlink" href="/hirra/guide/ar/%s/"><span class="dot %s"></span>'
-                '<span><span class="t">%s</span><span class="s">%s</span></span></a>'
-                % (s, dcls, ar["h1"], ar["tldr"][:110].rsplit(" ", 1)[0] + "...")
-            )
-        body.append("</div>")
-    body.append(
-        '<div class="cta"><h3>احصلي على هِرّة مجانًا</h3>'
-        "<p>تطبيق خاص لصحة القطط يتعلّم النمط الطبيعي لقطتكِ ويرصد التغيّرات الهادئة مبكرًا. "
-        "تسجيل يومي وفاحص أطعمة مجانيان، دون حساب.</p>"
-        + AR_APPSTORE_BADGE + "</div>")
-    body.append(
-        '<div class="disc"><strong>ملاحظة حول هذه الأدلة.</strong> كل ما هنا معلومات عامة '
-        "لأصحاب القطط، كُتبت لتساعدكِ على ملاحظة التغيّرات والتحدّث إلى مختص في وقت أبكر. "
-        "وهي ليست استشارة بيطرية، ولا تغني عن الرعاية البيطرية المتخصصة ولا عن الفحص أو "
-        "التشخيص أو العلاج.</div>"
-    )
-    body.append(share_block(canon, "دليل العناية بالقطط من هِرّة", "ar"))
-    body.append("</div>")
-
-    items = ",".join(
-        '{"@type":"ListItem","position":%d,"url":"%s%s%s/","name":"%s"}'
-        % (i + 1, SITE, AR_BASE, s, esc(AR_ARTICLES[s]["h1"])) for i, s in enumerate(ordered)
-    )
-    jsonld = (
-        '<script type="application/ld+json">\n{'
-        '"@context":"https://schema.org","@graph":['
-        '{"@type":"Organization","@id":"https://aykizintelligence.com/#organization","name":"Aykiz Intelligence",'
-        '"url":"https://aykizintelligence.com/","sameAs":["https://apps.apple.com/us/app/hirra-cat-health-tracker/id6782975522"]},'
-        '{"@type":"WebSite","@id":"https://aykizintelligence.com/#website","url":"https://aykizintelligence.com/",'
-        '"name":"Aykiz Intelligence","publisher":{"@id":"https://aykizintelligence.com/#organization"}},'
-        '{"@type":"CollectionPage","@id":"%s#page","name":"%s","url":"%s","inLanguage":"ar",'
-        '"about":"صحة القطط وأمان الأطعمة وإرشادات الأعراض لأصحاب القطط",'
-        '"isPartOf":{"@id":"https://aykizintelligence.com/#website"},'
-        '"publisher":{"@id":"https://aykizintelligence.com/#organization"},'
-        '"translationOfWork":{"@id":"%s#page"},'
-        '"mainEntity":{"@type":"ItemList","itemListElement":[%s]}}'
-        ']}\n</script>'
-    ) % (canon, AR_UI["guide_name"], canon, SITE + BASE, items)
-    head = render(
-        HEAD,
-        LANG="ar",
-        DIR="rtl",
-        FONTLINK=AR_FONTS,
-        BRAND=AR_UI["brand"],
-        BRANDALT="أيقونة تطبيق هِرّة",
-        HREFLANG=hreflang(None),
-        TITLE="دليل العناية بالقطط: أمان الأطعمة والأعراض | هِرّة",
-        DESC="إجابات واضحة بالعربية عن أمان الأطعمة للقطط ومعنى الأعراض الشائعة، من صُنّاع هِرّة، تطبيق خاص لصحة القطط.",
-        CANON=canon,
-        KEYWORDS="دليل العناية بالقطط, صحة القطط, أمان الأطعمة للقطط, أعراض القطط, هل هو آمن للقطط",
-        OGTYPE="website",
-        OGTITLE="دليل العناية بالقطط من هِرّة",
-        OGIMAGE=OG + "guide-ar.png" + OGV,
-        OGALT="دليل العناية بالقطط من هِرّة",
-        CSS=CSS + AR_CSS,
-        JSONLD=jsonld,
-        BADGE=AR_APPSTORE_BADGE,
-    )
-    return head + "\n".join(body) + AR_UI["footer"].replace("</body>", SHARE_JS + "\n</body>")
+def redirect_stub(path):
+    url = SITE + path
+    return ('<!doctype html><html lang="en"><head><meta charset="utf-8">'
+            '<title>Moved</title><link rel="canonical" href="%s">'
+            '<meta name="robots" content="noindex">'
+            '<meta http-equiv="refresh" content="0; url=%s"></head>'
+            '<body><p>Moved to <a href="%s">%s</a>.</p></body></html>\n') % (url, path, path, url)
 
 
 def main():
@@ -1789,21 +1157,14 @@ def main():
         with open(os.path.join(d, "index.html"), "w") as f:
             f.write(render_article(a))
         print("wrote %s/index.html" % a["slug"])
-    # Arabic hub
+    # The Arabic mirror was retired; its old URLs redirect to the English pages.
     ar_dir = os.path.join(here, "ar")
-    os.makedirs(ar_dir, exist_ok=True)
-    with open(os.path.join(ar_dir, "index.html"), "w") as f:
-        f.write(render_hub_ar())
-    print("wrote ar/index.html (Arabic hub)")
-    # Arabic articles
-    for a in ARTICLES:
-        if a["slug"] not in AR_ARTICLES:
-            continue
-        d = os.path.join(ar_dir, a["slug"])
+    for slug in RETIRED_AR:
+        d = os.path.join(ar_dir, slug) if slug else ar_dir
         os.makedirs(d, exist_ok=True)
         with open(os.path.join(d, "index.html"), "w") as f:
-            f.write(render_article_ar(a["slug"]))
-        print("wrote ar/%s/index.html" % a["slug"])
+            f.write(redirect_stub(BASE + (slug + "/" if slug else "")))
+    print("wrote %d ar/ redirects" % len(RETIRED_AR))
     # sitemap fragment
     print("\n--- paste into ../../sitemap.xml ---")
     print("""  <url>
@@ -1819,21 +1180,6 @@ def main():
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>""" % (SITE, BASE, a["slug"], UPDATED))
-    print("""  <url>
-    <loc>%s%s</loc>
-    <lastmod>%s</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>""" % (SITE, AR_BASE, AR_UPDATED))
-    for a in ARTICLES:
-        if a["slug"] not in AR_ARTICLES:
-            continue
-        print("""  <url>
-    <loc>%s%s%s/</loc>
-    <lastmod>%s</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>""" % (SITE, AR_BASE, a["slug"], AR_UPDATED))
 
 
 if __name__ == "__main__":

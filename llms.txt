@@ -1,29 +1,24 @@
 # Aykiz Intelligence
 
-> Aykiz Intelligence is a software company in Dhaka, Bangladesh, founded and led by Miraz Uddin Mullick. It designs, builds and runs mobile apps, web platforms and applied AI, including its own products: Wasilah, Drafy, Crisp, Verbatim, Misbah, and Hirra. The name Aykiz means "moon girl".
+> Aykiz Intelligence is a small software company in Dhaka, Bangladesh. We make apps and web tools, and look after them. Contact: hello@aykizintelligence.com.
 
-Key facts:
+## Products
 
-- Founded and led by Miraz Uddin Mullick.
-- Miraz has around nine years in brand and digital marketing across agency and in-house leadership (dentsu, US-Bangla Airlines, Hajee Air) and a computer science background.
-- Every Aykiz product is free to use. One app, Hirra, keeps its health core free and adds an optional Hirra Plus subscription for AI features.
-- The company is based in Dhaka, Bangladesh. Contact: hello@aykizintelligence.com.
+Overview: [Products](https://aykizintelligence.com/products/).
 
-## Apps
-
-Overview of everything: [Products](https://aykizintelligence.com/products/).
-
-- [Wasilah](https://wasilah.site/): a free Islamic companion app for Muslims in Bangladesh and Bengali-speaking Muslims worldwide. Prayer times, Adhan, Qibla, Quran, Hadith, duas, and a Zakat calculator in BDT. The latest version adds Wasilah Deen Intelligence: ask about salah, fasting, duas, the Quran, or daily practice and get answers with references, with personal-ruling questions pointed to a qualified scholar; three questions a day, free for everyone. Live on the App Store and Google Play.
-- [Drafy](https://aykizintelligence.com/drafy/): a free static QR code generator with no paywall and no tracking. Eight QR types. Live on the [App Store](https://apps.apple.com/app/drafy-qr-code-generator/id6777504506) since June 2026 and also works as a web app. A Google Play release is in closed testing.
-- [Crisp](https://aykizintelligence.com/crisp/): a free in-browser PDF toolkit. Merge, split, sign, crop, compress, stamp, and convert photos to PDF. Files are processed on-device and never uploaded.
-- [Verbatim](https://aykizintelligence.com/verbatim/): free private speech-to-text transcription that runs entirely in the browser with on-device Whisper. No uploads, no accounts.
-- [aylight](https://aykizintelligence.com/aylight/): a small, quiet web browser for Mac, Windows and Linux, built on Chromium. Tabs that restore, an address bar that completes from your own history, sign-ins that persist. Free, source on GitHub.
-- [Misbah](https://aykizintelligence.com/misbah/): "Light in the Dark", a calm one-touch 2D game where oil is sight. No ads, no tracking, fully offline. Live on [Google Play](https://play.google.com/store/apps/details?id=com.mumullickm.misbah) since June 2026 and on the [App Store](https://apps.apple.com/app/id6781614427) since July 2026, and playable on the web. Web prototype at https://islamic-games-rho.vercel.app.
-- [Hirra](https://aykizintelligence.com/hirra/): an AI-first cat health app for the Gulf and wider MENA, live on the [App Store](https://apps.apple.com/us/app/hirra-cat-health-tracker/id6782975522). A private health record with low-friction daily logging and a rules-based early-warning engine that flags weight loss and thirst drift early, routing owners to a vet without ever diagnosing. The core is free; an optional Hirra Plus subscription adds AI vet triage, a weekly health digest, and a vet-ready PDF. Arabic-first and English. By Aykiz Intelligence.
+- [ayroam](https://ayroam.com): travel booking from Bangladesh. Web and app.
+- [sndbox](https://sndbox.dev): a test internet for AI agents. In development.
+- [Wasilah](https://wasilah.site/): Islamic companion app for Bangladesh. Prayer times, Qibla, Quran, Hadith, duas. App Store and Google Play.
+- [Hirra](https://aykizintelligence.com/hirra/): cat health app. A private health record with daily logging that flags early changes and points owners to a vet. App Store.
+- [Misbah](https://aykizintelligence.com/misbah/): a calm one-touch game. App Store, Google Play and the web.
+- [Verbatim](https://aykizintelligence.com/verbatim/): speech to text in the browser. Audio stays on the device.
+- [Crisp](https://aykizintelligence.com/crisp/): PDF tools in the browser. Files stay on the device.
+- [Drafy](https://aykizintelligence.com/drafy/): QR code generator. Web and App Store.
+- [aylight](https://aykizintelligence.com/aylight/): a small web browser for Mac, Windows and Linux. Source on GitHub.
 
 ## Guides
 
-- [Hirra cat care guide](https://aykizintelligence.com/hirra/guide/): free, plain-language answers to the questions cat owners search most, from the makers of the Hirra cat health app. Covers food safety (is chocolate, onion and garlic, grapes and raisins, milk, tuna, or xylitol safe for cats, and which human foods are safe), household safety (are lilies poisonous to cats, are essential oils and diffusers safe for cats), symptoms (why a cat is drinking so much water, a cat that is not eating, losing weight while still eating, breathing fast, vomiting, or peeing outside the litter box), and care basics (cat vaccination schedule, how often a cat should see the vet, what to feed a kitten). Every guide is non-diagnostic and routes owners to a licensed veterinarian.
+- [Hirra cat care guide](https://aykizintelligence.com/hirra/guide/): plain answers to common questions about cat food safety, household safety, symptoms and care basics. Non-diagnostic; it points owners to a vet.
 - [Are Essential Oils and Diffusers Safe for Cats?](https://aykizintelligence.com/hirra/guide/are-essential-oils-safe-for-cats/)
 - [Are Lilies Poisonous to Cats? Yes, and It Is an Emergency](https://aykizintelligence.com/hirra/guide/are-lilies-poisonous-to-cats/)
 - [Cat Breathing Fast: When It Is an Emergency](https://aykizintelligence.com/hirra/guide/cat-breathing-fast-what-to-do/)
@@ -45,23 +40,5 @@ Overview of everything: [Products](https://aykizintelligence.com/products/).
 - [Early Signs Your Cat Is Sick: The Checklist Vets Wish Owners Kept](https://aykizintelligence.com/hirra/guide/signs-your-cat-is-sick/)
 - [What to Feed a Kitten: A Simple Starter Guide](https://aykizintelligence.com/hirra/guide/what-to-feed-a-kitten/)
 - [Why Is My Cat Drinking So Much Water? Common Causes](https://aykizintelligence.com/hirra/guide/why-is-my-cat-drinking-so-much-water/)
-- [Hirra cat care guide in Arabic (دليل العناية بالقطط)](https://aykizintelligence.com/hirra/guide/ar/): Arabic mirror of the five highest-intent guides, written in Modern Standard Arabic for Gulf cat owners. Same vetted, non-diagnostic content as the English originals.
-- [هل الشوكولاتة سامة للقطط؟](https://aykizintelligence.com/hirra/guide/ar/is-chocolate-safe-for-cats/)
-- [لماذا تشرب قطتي الكثير من الماء؟](https://aykizintelligence.com/hirra/guide/ar/why-is-my-cat-drinking-so-much-water/)
-- [قطتي لا تأكل، ماذا أفعل؟](https://aykizintelligence.com/hirra/guide/ar/cat-not-eating-what-to-do/)
-- [هل الزنبق سام للقطط؟](https://aykizintelligence.com/hirra/guide/ar/are-lilies-poisonous-to-cats/)
-- [العلامات المبكرة لمرض الكلى عند القطط](https://aykizintelligence.com/hirra/guide/ar/early-signs-of-kidney-disease-in-cats/)
-
-## Services
-
-- [Cadence](https://aykizintelligence.com/cadence/): a done-for-you short-form content service for brands, run by Aykiz Intelligence. The studio produces and schedules videos and static posts on a client's brand so their social account stays consistent. Cadence Monthly is 12 short videos and 12 static posts a month; the first month runs on a plan the client approves. This is a paid service, separate from the studio's free apps.
-
-## People
-
-- [Miraz Mullick, founder](https://aykizintelligence.com/founder/): growth and brand marketing technologist who builds and ships the products he markets. Profiles: [LinkedIn](https://www.linkedin.com/in/mumullickm/), [GitHub](https://github.com/mumullickm), [Behance](https://www.behance.net/mumullickm).
-
-## More
-
-- [Selected work](https://aykizintelligence.com/work/): mobile products, websites, brand systems, and marketing campaigns.
 
 Full guide texts: https://aykizintelligence.com/llms-full.txt

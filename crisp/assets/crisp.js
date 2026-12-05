@@ -180,7 +180,7 @@
   (function initSign() {
     const modal = $('signModal'), pad = $('sigPad'), ctx = pad.getContext('2d');
     let drawing = false, has = false, last = null;
-    ctx.lineWidth = 2.6; ctx.lineJoin = ctx.lineCap = 'round'; ctx.strokeStyle = '#1a2e4f';
+    ctx.lineWidth = 2.6; ctx.lineJoin = ctx.lineCap = 'round'; ctx.strokeStyle = '#0B0712';
     const pos = e => { const r = pad.getBoundingClientRect(); const t = e.touches ? e.touches[0] : e; return { x: (t.clientX - r.left) * pad.width / r.width, y: (t.clientY - r.top) * pad.height / r.height }; };
     const start = e => { e.preventDefault(); drawing = true; has = true; last = pos(e); };
     const move = e => { if (!drawing) return; e.preventDefault(); const p = pos(e); ctx.beginPath(); ctx.moveTo(last.x, last.y); ctx.lineTo(p.x, p.y); ctx.stroke(); last = p; };
