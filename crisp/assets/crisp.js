@@ -18,10 +18,10 @@
 
   /* ---- intake ---------------------------------------------------------- */
   drop.addEventListener('click', () => file.click());
-  file.addEventListener('change', e => { addFiles(e.target.files); file.value = ''; });
+  file.addEventListener('change', e => { addFiles([...e.target.files]); file.value = ''; });
   ['dragenter', 'dragover'].forEach(ev => drop.addEventListener(ev, e => { e.preventDefault(); drop.classList.add('over'); }));
   ['dragleave', 'drop'].forEach(ev => drop.addEventListener(ev, e => { e.preventDefault(); if (ev === 'dragleave' && drop.contains(e.relatedTarget)) return; drop.classList.remove('over'); }));
-  drop.addEventListener('drop', e => { if (e.dataTransfer?.files?.length) addFiles(e.dataTransfer.files); });
+  drop.addEventListener('drop', e => { if (e.dataTransfer?.files?.length) addFiles([...e.dataTransfer.files]); });
 
   async function addFiles(list) {
     busy('Reading…');
