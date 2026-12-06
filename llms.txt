@@ -4,7 +4,7 @@
 
 ## Products
 
-Overview: [Products](https://aykizintelligence.com/products/).
+Overview: [Products](https://aykizintelligence.com/#products).
 
 - [ayroam](https://ayroam.com): travel booking from Bangladesh. Web and app.
 - [sndbox](https://sndbox.dev): a test internet for AI agents. In development.
