@@ -1,11 +1,11 @@
-:root{--ink:#F6F2EB;--ink-soft:#B9B3BF;--ink-mute:#8A8393;--rule:rgba(246,242,235,.14);--accent:#6BC5BD}
+:root{--ink:var(--t-ink);--ink-soft:var(--t-soft);--ink-mute:var(--t-mute);--rule:rgba(var(--rgb-ink),.14);--accent:var(--t-focus)}
 .page h1{text-wrap:balance}
 .page h3{font-weight:500;font-size:18px;line-height:1.35;color:var(--ink);margin-top:28px}
 .page main ol{margin-top:14px;padding-left:20px}
 .page main strong{color:var(--ink);font-weight:600}
 .page main .muted,.page main .muted a{color:var(--ink-mute)}
 .page main .small{font-size:14px}
-.page code{font:14px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--ink);background:rgba(246,242,235,.07);padding:2px 6px;border-radius:4px;overflow-wrap:anywhere}
+.page code{font:14px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--ink);background:rgba(var(--rgb-ink),.07);padding:2px 6px;border-radius:4px;overflow-wrap:anywhere}
 .page table{border-collapse:collapse;width:100%;margin-top:16px;font-size:16px}
 .page th,.page td{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid var(--rule);vertical-align:top}
 .page th{color:var(--ink);font-weight:500}
@@ -34,7 +34,7 @@
 .faq details{border-bottom:1px solid var(--rule);padding:14px 0}
 .faq details:first-of-type{border-top:1px solid var(--rule);margin-top:16px}
 .faq summary{cursor:pointer;font-weight:500;color:var(--ink);padding:4px 0}
-.faq summary:focus-visible{outline:2px solid #6BC5BD;outline-offset:4px;border-radius:4px}
+.faq summary:focus-visible{outline:2px solid var(--t-focus);outline-offset:4px;border-radius:4px}
 .page .faq details p{margin-top:10px}
 .srcs{font-size:15px}
 .page main .rel a,.page main .cardlink{display:flex;gap:12px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--rule);text-decoration:none;color:var(--ink)}
@@ -42,5 +42,5 @@
 .page main .rel a{display:block}
 .rel a span,.cardlink .s{display:block;font-size:14px;color:var(--ink-mute);margin-top:2px}
 .cardlink .t{display:block;font-weight:500}
-.page main .cardlink:hover .t,.page main .rel a:hover{text-decoration:underline;text-decoration-color:rgba(246,242,235,.35);text-underline-offset:4px}
+.page main .cardlink:hover .t,.page main .rel a:hover{text-decoration:underline;text-decoration-color:rgba(var(--rgb-ink),.35);text-underline-offset:4px}
 .cardlink .dot{position:relative;top:-2px}

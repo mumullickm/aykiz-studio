@@ -1,14 +1,14 @@
 /* Drafy web - blueprint drafting room. Tokens mirror the app exactly. */
 :root {
-  --navy: #0B0712;
-  --navy2: #0B0712;
-  --ink: #F6F2EB;
-  --ink-dim: #B9B3BF;
-  --amber: #F6F2EB;
-  --paper: #F6F2EB;
-  --line: rgba(246, 242, 235, 0.14);
-  --line-2: rgba(246, 242, 235, 0.26);
-  --panel: rgba(246, 242, 235, 0.03);
+  --navy: var(--t-ground);
+  --navy2: var(--t-ground);
+  --ink: var(--t-ink);
+  --ink-dim: var(--t-soft);
+  --amber: var(--t-ink);
+  --paper: var(--t-ink);
+  --line: rgba(var(--rgb-ink),0.14);
+  --line-2: rgba(var(--rgb-ink),0.26);
+  --panel: rgba(var(--rgb-ink),0.03);
   --mono: ui-monospace, SFMono-Regular, Menlo, monospace;
   --sans: 'Aykiz Rounded', -apple-system, system-ui, sans-serif;
 }
@@ -111,15 +111,15 @@ html, body {
   display: inline-flex; align-items: center; gap: 11px;
   border: 1px solid var(--line-2); border-radius: 10px; padding: 9px 16px;
   text-decoration: none; color: var(--ink);
-  background: rgba(246, 242, 235, 0.04); transition: 0.16s;
+  background: rgba(var(--rgb-ink),0.04); transition: 0.16s;
 }
-.storebtn:hover { border-color: var(--amber); background: rgba(246, 242, 235, 0.08); }
+.storebtn:hover { border-color: var(--amber); background: rgba(var(--rgb-ink),0.08); }
 .storebtn svg { width: 22px; height: 22px; fill: var(--ink); flex: none; }
 .storebtn .t { display: grid; line-height: 1.12; text-align: left; }
 .storebtn .t small { font-family: var(--mono); font-size: 9px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-dim); }
 .storebtn .t b { font-size: 15px; font-weight: 700; letter-spacing: -0.01em; }
 .storebtn.soon { cursor: default; }
-.storebtn.soon:hover { border-color: var(--line-2); background: rgba(246, 242, 235, 0.04); }
+.storebtn.soon:hover { border-color: var(--line-2); background: rgba(var(--rgb-ink),0.04); }
 .storebtn .soontag {
   font-family: var(--mono); font-size: 9px; letter-spacing: 0.1em; text-transform: uppercase;
   color: var(--navy); background: var(--amber); padding: 3px 7px; border-radius: 4px; align-self: center;
@@ -189,7 +189,7 @@ input[type=text], input[type=url], input[type=tel], input[type=email], input[typ
   font-family: var(--sans);
   font-size: 14px;
   color: var(--ink);
-  background: rgba(246, 242, 235, 0.04);
+  background: rgba(var(--rgb-ink),0.04);
   border: 1px solid var(--line-2);
   border-radius: 5px;
   padding: 10px 12px;
@@ -197,7 +197,7 @@ input[type=text], input[type=url], input[type=tel], input[type=email], input[typ
   outline: none;
   transition: border-color 0.15s;
 }
-input::placeholder, textarea::placeholder { color: #8A8393; opacity: 1; }
+input::placeholder, textarea::placeholder { color: var(--t-mute); opacity: 1; }
 input:focus, textarea:focus, select:focus { border-color: var(--amber); }
 textarea { resize: vertical; min-height: 72px; }
 .check { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--ink-dim); font-family: var(--mono); }
@@ -252,7 +252,7 @@ input[type=color] {
 #stage {
   width: min(300px, 100%); aspect-ratio: 1; background: #FBF9F5;
   border-radius: 6px; overflow: hidden; display: grid; place-items: center;
-  box-shadow: none;
+  box-shadow: 0 0 0 1px var(--line);
 }
 #stage svg { width: 100%; height: 100%; display: block; }
 #stage .empty {
@@ -328,9 +328,8 @@ input[type=color] {
   * { animation: none !important; transition: none !important; }
 }
 
-.more { display: flex; flex-wrap: wrap; gap: 0 24px; margin: 28px 0 0; font-size: 14px; color: #8A8393; }
-.more a { color: #B9B3BF; text-decoration: none; padding: 12px 0; }
-.more a:hover { color: #F6F2EB; }
+.more { display: flex; flex-wrap: wrap; gap: 0 24px; margin: 28px 0 0; font-size: 14px; color: var(--t-mute); }
+.more a { color: var(--t-soft); text-decoration: none; padding: 12px 0; }
+.more a:hover { color: var(--t-ink); }
 .hero p a { color: inherit; }
-:root { color-scheme: dark; }
-button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible { outline: 2px solid #6BC5BD; outline-offset: 2px; }
+button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible { outline: 2px solid var(--t-focus); outline-offset: 2px; }

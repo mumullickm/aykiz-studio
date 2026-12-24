@@ -5,30 +5,30 @@
 
 :root {
   /* ---- Color: deep cool near-black, AA-checked pairings ---- */
-  --bg:           #0B0712; /* page base (gradient top) */
-  --bg-deep:      #0B0712; /* gradient bottom, footer */
-  --surface-1:    #15101D; /* cards, panels - barely lifted */
-  --surface-2:    #1C1626; /* inputs, raised controls */
-  --hairline:     rgba(246, 242, 235, 0.24); /* 1px borders, dividers */
-  --hairline-soft:rgba(246, 242, 235, 0.12); /* fainter dividers */
+  --bg:           var(--t-ground); /* page base (gradient top) */
+  --bg-deep:      var(--t-ground); /* gradient bottom, footer */
+  --surface-1:    var(--t-surface); /* cards, panels - barely lifted */
+  --surface-2:    var(--t-surface-2); /* inputs, raised controls */
+  --hairline:     rgba(var(--rgb-ink),0.24); /* 1px borders, dividers */
+  --hairline-soft:rgba(var(--rgb-ink),0.12); /* fainter dividers */
 
-  --ink:          #F6F2EB; /* primary text - soft off-white */
-  --ink-soft:     #B9B3BF; /* secondary text */
-  --ink-faint:    #A29BAA; /* captions, meta, disabled */
+  --ink:          var(--t-ink); /* primary text - soft off-white */
+  --ink-soft:     var(--t-soft); /* secondary text */
+  --ink-faint:    var(--t-label); /* captions, meta, disabled */
 
-  --accent:       #F6F2EB; /* the one luminous accent */
-  --accent-strong:#FFFFFF; /* hover / pressed / borders */
-  --accent-ink:   #0B0712; /* text on accent fills */
-  --accent-glow:  rgba(246, 242, 235, 0.10);
+  --accent:       var(--t-ink); /* the one luminous accent */
+  --accent-strong:var(--t-strong); /* hover / pressed / borders */
+  --accent-ink:   var(--t-ground); /* text on accent fills */
+  --accent-glow:  rgba(var(--rgb-ink),0.10);
 
   /* WebGL aurora only - gentle, desaturated */
-  --aurora-1: #F6F2EB; /* mint */
-  --aurora-2: #B9B3BF; /* soft blue */
-  --aurora-3: #8A8393; /* faint violet */
+  --aurora-1: var(--t-ink); /* mint */
+  --aurora-2: var(--t-soft); /* soft blue */
+  --aurora-3: var(--t-mute); /* faint violet */
 
-  --danger:  #F6F2EB; /* quiet error */
-  --danger-soft: rgba(246, 242, 235, 0.06);
-  --success: #F6F2EB; /* success / done */
+  --danger:  var(--t-ink); /* quiet error */
+  --danger-soft: rgba(var(--rgb-ink),0.06);
+  --success: var(--t-ink); /* success / done */
 
   /* ---- Type ---- */
   --font-display: 'Aykiz Rounded', -apple-system, system-ui, sans-serif;
@@ -45,9 +45,9 @@
   --r-sm: 8px; --r-md: 12px; --r-lg: 18px; --r-xl: 28px; --r-pill: 999px;
 
   /* ---- Elevation (soft, dark-friendly) ---- */
-  --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.4);
-  --shadow-2: 0 8px 30px rgba(0, 0, 0, 0.45);
-  --shadow-pop: 0 20px 60px rgba(0, 0, 0, 0.55);
+  --shadow-1: 0 1px 2px var(--t-shadow);
+  --shadow-2: 0 8px 30px var(--t-shadow);
+  --shadow-pop: 0 20px 60px var(--t-shadow);
 
   /* ---- Motion ---- */
   --ease-out:    cubic-bezier(0.22, 1, 0.36, 1);

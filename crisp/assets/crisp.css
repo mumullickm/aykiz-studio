@@ -1,14 +1,14 @@
 /* Crisp web - clean document tools. Dark surface: soft white on ink, per the Crisp brand. */
 :root {
-  --paper: #0B0712;
-  --white: #15101D;
-  --ink: #F6F2EB;
-  --ink-dim: #B9B3BF;
-  --fold: #A29BAA;        /* accessible slate for label text */
-  --fold-soft: #4A4450;   /* brand fold tint, decorative only */
-  --line: rgba(246, 242, 235, 0.14);
-  --line-2: rgba(246, 242, 235, 0.24);
-  --warn: #F6F2EB;
+  --paper: var(--t-ground);
+  --white: var(--t-surface);
+  --ink: var(--t-ink);
+  --ink-dim: var(--t-soft);
+  --fold: var(--t-label);        /* accessible slate for label text */
+  --fold-soft: var(--t-tint);   /* brand fold tint, decorative only */
+  --line: rgba(var(--rgb-ink),0.14);
+  --line-2: rgba(var(--rgb-ink),0.24);
+  --warn: var(--t-ink);
   --mono: ui-monospace, SFMono-Regular, Menlo, "JetBrains Mono", monospace;
   --sans: 'Aykiz Rounded', -apple-system, system-ui, sans-serif;
   --disp: 'Aykiz Rounded', -apple-system, system-ui, sans-serif;
@@ -85,9 +85,9 @@ body {
 /* dropzone */
 .drop {
   border: 1.5px dashed var(--line-2); border-radius: 10px; padding: 30px 20px; text-align: center;
-  transition: 0.16s; cursor: pointer; display: block; background: rgba(246, 242, 235, 0.02);
+  transition: 0.16s; cursor: pointer; display: block; background: rgba(var(--rgb-ink),0.02);
 }
-.drop:hover, .drop.over { border-color: var(--ink); background: rgba(246, 242, 235, 0.05); }
+.drop:hover, .drop.over { border-color: var(--ink); background: rgba(var(--rgb-ink),0.05); }
 .drop .ic { width: 36px; height: 36px; margin: 0 auto 12px; display: block; stroke: var(--fold); fill: none; }
 .drop h2 { font-family: var(--disp); font-size: 18px; font-weight: 600; letter-spacing: -0.02em; margin: 0 0 6px; color: var(--ink); }
 .drop p { font-size: 13px; color: var(--ink-dim); margin: 0; }
@@ -131,7 +131,7 @@ body {
 .card:hover { box-shadow: 0 8px 22px rgba(11, 7, 18, 0.12); }
 .card.sel { border-color: var(--ink); box-shadow: 0 0 0 2px var(--ink); }
 .card.drag { opacity: 0.4; }
-.card .canvaswrap { width: 100%; height: 100%; display: grid; place-items: center; background: #1C1626; }
+.card .canvaswrap { width: 100%; height: 100%; display: grid; place-items: center; background: var(--t-surface-2); }
 .card canvas, .card img { max-width: 100%; max-height: 100%; display: block; }
 .card .ph { width: 42px; height: 42px; stroke: var(--fold-soft); fill: none; }
 .card.look-grayscale img { filter: grayscale(1); }
@@ -148,12 +148,12 @@ body {
 .card.sel .tick { background: var(--ink); border-color: var(--ink); }
 .card .tick svg { width: 12px; height: 12px; stroke: var(--white); fill: none; opacity: 0; }
 .card.sel .tick svg { opacity: 1; }
-.card .nm { position: absolute; bottom: 0; left: 0; right: 0; font-family: var(--mono); font-size: 9px; color: var(--ink); background: linear-gradient(transparent, rgba(11, 7, 18, 0.92)); padding: 16px 6px 5px 30px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.card .nm { position: absolute; bottom: 0; left: 0; right: 0; font-family: var(--mono); font-size: 9px; color: var(--ink); background: linear-gradient(transparent, rgba(var(--rgb-ground),0.92)); padding: 16px 6px 5px 30px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 
 /* export bar */
 .export { display: flex; align-items: center; gap: 10px; margin-top: 24px; flex-wrap: wrap; }
 .btn-primary { font-family: var(--disp); font-size: 15px; font-weight: 600; letter-spacing: -0.01em; padding: 13px 24px; border-radius: 8px; cursor: pointer; transition: 0.16s; background: var(--ink); color: var(--white); border: 1px solid var(--ink); }
-.btn-primary:hover:not(:disabled) { background: #FFFFFF; }
+.btn-primary:hover:not(:disabled) { background: var(--t-strong); }
 .btn-primary:disabled { opacity: 0.4; cursor: default; }
 .btn-ghost { font-family: var(--mono); font-size: 12px; letter-spacing: 0.04em; color: var(--ink); background: var(--white); border: 1px solid var(--line-2); border-radius: 8px; padding: 13px 16px; cursor: pointer; }
 .btn-ghost:hover:not(:disabled) { border-color: var(--ink); }
@@ -218,7 +218,7 @@ body {
 
 .sigpad { width: 100%; height: 200px; border: 1px dashed var(--line-2); border-radius: 8px; background: #FBF9F5; touch-action: none; cursor: crosshair; display: block; }
 
-.cropstage { position: relative; width: 100%; max-height: 60vh; display: grid; place-items: center; background: #1C1626; border: 1px solid var(--line-2); border-radius: 8px; overflow: hidden; user-select: none; }
+.cropstage { position: relative; width: 100%; max-height: 60vh; display: grid; place-items: center; background: var(--t-surface-2); border: 1px solid var(--line-2); border-radius: 8px; overflow: hidden; user-select: none; }
 .cropstage img, .cropstage canvas { max-width: 100%; max-height: 60vh; display: block; }
 .cropstage .shade { position: absolute; inset: 0; background: rgba(11, 7, 18, 0.42); pointer-events: none; }
 .croprect { position: absolute; border: 2px solid #0B0712; outline: 1px solid #F6F2EB; box-shadow: 0 0 0 9999px rgba(11, 7, 18, 0.42); cursor: move; }
@@ -227,12 +227,11 @@ body {
 @media (max-width: 520px) { .titleblock { grid-template-columns: 1fr 1fr; } .field input { max-width: 130px; } }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
 
-.more { display: flex; flex-wrap: wrap; gap: 0 24px; margin: 28px 0 0; font-size: 14px; color: #8A8393; }
-.more a { color: #B9B3BF; text-decoration: none; padding: 12px 0; }
-.more a:hover { color: #F6F2EB; }
-:root { color-scheme: dark; }
-::placeholder { color: #8A8393; opacity: 1; }
-button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid #6BC5BD; outline-offset: 2px; }
+.more { display: flex; flex-wrap: wrap; gap: 0 24px; margin: 28px 0 0; font-size: 14px; color: var(--t-mute); }
+.more a { color: var(--t-soft); text-decoration: none; padding: 12px 0; }
+.more a:hover { color: var(--t-ink); }
+::placeholder { color: var(--t-mute); opacity: 1; }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--t-focus); outline-offset: 2px; }
 .card .tick { z-index: 1; }
 .fname label { white-space: nowrap; }
 @media (max-width: 400px) { .seg button { padding: 8px 9px; letter-spacing: 0; } .fname input { min-width: 0; width: 100%; max-width: 130px; } }
