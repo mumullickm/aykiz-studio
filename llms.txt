@@ -1,6 +1,6 @@
 # Aykiz Intelligence
 
-> Aykiz Intelligence is a small software company in Dhaka, Bangladesh. We make apps and web tools, and look after them. Contact: hello@aykizintelligence.com.
+> Aykiz Intelligence is a software company in Dhaka, Bangladesh. We make apps and web tools, and look after them. Contact: hello@aykizintelligence.com.
 
 ## Products
 
