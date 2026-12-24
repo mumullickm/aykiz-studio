@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://aykizintelligence.com/</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -251,6 +251,16 @@
   <url>
     <loc>https://aykizintelligence.com/terms/</loc>
     <lastmod>2026-11-09</lastmod>
+    <changefreq>yearly</changefreq>
+  </url>
+  <url>
+    <loc>https://aykizintelligence.com/trust/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>yearly</changefreq>
+  </url>
+  <url>
+    <loc>https://aykizintelligence.com/security/</loc>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>yearly</changefreq>
   </url>
 </urlset>
