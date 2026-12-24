@@ -16,6 +16,12 @@ Overview: [Products](https://aykizintelligence.com/#products).
 - [Drafy](https://aykizintelligence.com/drafy/): QR code generator. Web and App Store.
 - [aylight](https://aykizintelligence.com/aylight/): a small web browser for Mac, Windows and Linux. Source on GitHub.
 
+## Policies
+
+- [AI policy and governance](https://aykizintelligence.com/ai/): how we build and use AI, and who is accountable for it.
+- [Trust centre](https://aykizintelligence.com/trust/): independent security checks of this website.
+- [Security](https://aykizintelligence.com/security/): how to report a security problem.
+
 ## Guides
 
 - [Hirra cat care guide](https://aykizintelligence.com/hirra/guide/): plain answers to common questions about cat food safety, household safety, symptoms and care basics. Non-diagnostic; it points owners to a vet.
