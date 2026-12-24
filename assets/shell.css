@@ -1,6 +1,6 @@
 @font-face{font-family:'Aykiz Rounded';src:url('fonts/aykiz-rounded.woff2') format('woff2');font-weight:400 600;font-display:swap}
-:root{color-scheme:dark;--rgb-ink:246,242,235;--rgb-ground:11,7,18;--rgb-surface:21,16,29;--t-ground:#0B0712;--t-surface:#15101D;--t-surface-2:#1C1626;--t-ink:#F6F2EB;--t-soft:#B9B3BF;--t-mute:#8A8393;--t-label:#A29BAA;--t-tint:#4A4450;--t-strong:#FFFFFF;--t-focus:#6BC5BD;--t-shadow:rgba(0,0,0,.45);--t-mark:none}
-:root[data-theme=cream]{color-scheme:light;--rgb-ink:11,7,18;--rgb-ground:246,242,235;--rgb-surface:251,249,245;--t-ground:#F6F2EB;--t-surface:#FBF9F5;--t-surface-2:#E9E4DB;--t-ink:#0B0712;--t-soft:#4A4450;--t-mute:#6B6570;--t-label:#5A5461;--t-tint:#B9B3BF;--t-strong:#2A2433;--t-focus:#27766F;--t-shadow:rgba(11,7,18,.1);--t-mark:invert(1)}
+:root{color-scheme:dark;--rgb-ink:246,242,235;--rgb-ground:11,7,18;--rgb-surface:21,16,29;--t-ground:#0B0712;--t-surface:#15101D;--t-surface-2:#1C1626;--t-ink:#F6F2EB;--t-soft:#B9B3BF;--t-mute:#8A8393;--t-label:#A29BAA;--t-tint:#4A4450;--t-strong:#FFFFFF;--t-focus:#6BC5BD;--t-shadow:rgba(0,0,0,.45);--t-mark:none;--t-mode:#F5C542}
+:root[data-theme=cream]{color-scheme:light;--rgb-ink:11,7,18;--rgb-ground:246,242,235;--rgb-surface:251,249,245;--t-ground:#F6F2EB;--t-surface:#FBF9F5;--t-surface-2:#E9E4DB;--t-ink:#0B0712;--t-soft:#4A4450;--t-mute:#6B6570;--t-label:#5A5461;--t-tint:#B9B3BF;--t-strong:#2A2433;--t-focus:#27766F;--t-shadow:rgba(11,7,18,.1);--t-mark:invert(1);--t-mode:#0B0712}
 .site-top,.site-foot{--pad:clamp(24px,5vw,72px);font-family:'Aykiz Rounded',-apple-system,system-ui,sans-serif;font-weight:400;letter-spacing:normal;text-align:left;-webkit-font-smoothing:antialiased}
 .site-top,.site-top *,.site-foot,.site-foot *{box-sizing:border-box;margin:0}
 .site-top a,.site-foot a{color:inherit;text-decoration:none;border:0}
@@ -26,19 +26,17 @@
 .mark .cream{display:none}
 :root[data-theme=cream] .mark .cream{display:block}
 :root[data-theme=cream] .mark .dark{display:none}
-.mode{display:none;align-items:center;justify-content:center;width:44px;height:44px;margin:0 -11px 0 0;padding:0;border:0;border-radius:8px;background:none;color:var(--t-ink);cursor:pointer;-webkit-tap-highlight-color:transparent}
-:root[data-theme] .site-top .mode{display:inline-flex;margin:0 -11px 0 0}
-.mode svg{display:block;opacity:.82;transition:opacity .2s,transform .45s cubic-bezier(.2,.8,.2,1)}
-.mode:hover svg,.mode:focus-visible svg{opacity:1;transform:rotate(-12deg)}
+.mode{display:none;align-items:center;justify-content:center;width:44px;height:44px;padding:0;border:0;border-radius:8px;background:none;color:var(--t-mode);cursor:pointer;-webkit-tap-highlight-color:transparent}
+:root[data-theme] .site-foot .mode{display:inline-flex;margin:0 -12px}
+.mode svg{display:block;width:20px;height:20px;transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.mode:hover svg,.mode:focus-visible svg{transform:rotate(-14deg)}
 .mode .moon,:root[data-theme=cream] .mode .sun{display:none}
 :root[data-theme=cream] .mode .moon{display:block}
-.mode:focus-visible{outline:2px solid var(--t-focus);outline-offset:0}
-.copy{margin-left:auto;padding:12px 0;white-space:nowrap}
-@media (max-width:1023px){.site-foot .copy{flex-basis:100%;margin-left:0}}
-@media (max-width:699px){.site-foot nav{column-gap:20px}}
-@media (max-width:479px){.site-foot nav{column-gap:15px}}
-@media (max-width:389px){.site-foot nav{column-gap:13px}}
-@media (max-width:374px){.site-foot nav{column-gap:10px}}
-@media (max-width:349px){.site-foot nav{column-gap:18px;max-width:270px}}
-@media (max-width:699px){.site-foot .copy{padding:4px 0 10px}}
+.mode:focus-visible{outline:2px solid var(--t-focus);outline-offset:-4px}
+.copy{padding:12px 0;white-space:nowrap}
+@media (max-width:767px){.site-foot nav{column-gap:20px}}
+@media (max-width:699px){.site-foot .copy{flex-basis:100%;padding:10px 0 2px}}
+@media (max-width:479px){.site-foot nav{column-gap:14px}}
+@media (max-width:409px){.site-foot nav{column-gap:10px}}
+@media (max-width:389px){.site-foot nav{column-gap:20px;max-width:272px}}
 @media (prefers-reduced-motion:reduce){.mode svg{transition:none}}

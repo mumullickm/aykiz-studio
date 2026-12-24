@@ -18,7 +18,7 @@ Overview: [Products](https://aykizintelligence.com/#products).
 
 ## Policies
 
-- [AI policy and governance](https://aykizintelligence.com/ai/): how we build and use AI, and who is accountable for it.
+- [AI policy and governance](https://aykizintelligence.com/ai/): how we build and use AI, and who is accountable for it. AI contact: ai@aykizintelligence.com.
 - [Trust centre](https://aykizintelligence.com/trust/): independent security checks of this website.
 - [Security](https://aykizintelligence.com/security/): how to report a security problem.
 
