@@ -46,10 +46,9 @@ img, svg { max-width: 100%; }
 
 /* header */
 .top { padding: 28px 0; }
-.top .wrap { display: flex; align-items: baseline; justify-content: space-between; gap: 20px; }
-.mark { display: inline-flex; align-items: baseline; gap: 8px; text-decoration: none; }
-.mark-word { font-family: var(--f-display); font-weight: 500; font-size: 21px; letter-spacing: -0.01em; }
-.mark-sub { font-family: var(--f-display); font-weight: 300; font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--ink-mute); }
+.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+.mark { display: inline-flex; align-items: center; text-decoration: none; }
+.mark img { display: block; width: 117px; height: 36px; }
 .top nav { display: flex; gap: 22px; font-size: 15px; }
 .top nav a { text-decoration: none; color: var(--ink-soft); }
 .top nav a:hover, .top nav a[aria-current="page"] { color: var(--ink); }
