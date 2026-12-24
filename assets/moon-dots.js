@@ -29,4 +29,5 @@ if(now-last>2600)hasT=0;has+=(hasT-has)*.05;mx+=(tx-mx)*.09;my+=(ty-my)*.09;
 gl.uniform2f(U.uMouse,mx,my);gl.uniform1f(U.uHas,has);gl.uniform1f(U.uTime,reduce?0:(now-t0)/1000);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT);gl.drawArrays(gl.TRIANGLES,0,3);
 if(!reduce)kick()}
 document.addEventListener('visibilitychange',kick);
+if(document.fonts)document.fonts.ready.then(function(){if(ready){tx=0;size();kick()}});
 })();
