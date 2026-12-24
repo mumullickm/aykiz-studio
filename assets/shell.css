@@ -1,0 +1,25 @@
+@font-face{font-family:'Aykiz Rounded';src:url('fonts/aykiz-rounded.woff2') format('woff2');font-weight:400 600;font-display:swap}
+.site-top,.site-foot{--pad:clamp(24px,5vw,72px);font-family:'Aykiz Rounded',-apple-system,system-ui,sans-serif;font-weight:400;letter-spacing:normal;text-align:left;-webkit-font-smoothing:antialiased}
+.site-top,.site-top *,.site-foot,.site-foot *{box-sizing:border-box;margin:0}
+.site-top a,.site-foot a{color:inherit;text-decoration:none;border:0}
+.site-foot a:not(.tc):focus-visible,.site-top a:focus-visible{outline:2px solid #6BC5BD;outline-offset:3px;border-radius:4px}
+.site-top{padding:24px var(--pad) 21px}
+.mark{display:inline-block;padding:4px 0}
+.mark img{display:block;width:117px;height:39px}
+.site-foot{padding:10px var(--pad) 14px;display:flex;flex-wrap:wrap;column-gap:28px;font-size:14px;line-height:20px;color:#8A8393}
+.site-foot nav{display:flex;flex-wrap:wrap;column-gap:28px}
+.site-foot a{padding:12px 0;transition:color .2s}
+.site-foot a:hover,.site-foot a[aria-current]{color:#F6F2EB}
+@media (max-width:599px){.site-top{padding:16px var(--pad) 13px}.site-foot{font-size:13px}}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:var(--pad);top:8px;z-index:2;background:#F6F2EB;color:#0B0712;padding:12px 16px;border-radius:6px}
+.pill{position:relative;isolation:isolate;overflow:hidden;display:block;height:20px;padding:0 9px;border:1px solid rgba(107,197,189,.35);border-radius:999px;background:#000;color:#6BC5BD;font-size:12px;font-weight:500;line-height:18px;white-space:nowrap;transition:border-color .2s}
+.pill::after{content:'';position:absolute;inset:0;z-index:-1;pointer-events:none;border-radius:inherit;background:linear-gradient(100deg,transparent 35%,rgba(107,197,189,.12) 43%,rgba(255,255,255,.26) 50%,rgba(107,197,189,.12) 57%,transparent 65%) 100% 0/300% 100% no-repeat;opacity:0}
+.tc:hover .pill,.tc:focus-visible .pill,.tc[aria-current] .pill{border-color:rgba(107,197,189,.7)}
+.tc:focus-visible{outline:none}
+.tc:focus-visible .pill{outline:2px solid #6BC5BD;outline-offset:3px}
+@media (prefers-reduced-motion:no-preference){.pill::after{opacity:1;animation:trust-wipe 3.2s cubic-bezier(.4,0,.2,1) infinite}}
+@media (prefers-reduced-motion:reduce){.pill{transition:none}}
+@keyframes trust-wipe{0%{background-position:100% 0}50%,100%{background-position:0 0}}
+@media (max-width:479px){.site-foot nav{column-gap:20px}}
+@media (max-width:359px){.site-foot nav{column-gap:14px}}

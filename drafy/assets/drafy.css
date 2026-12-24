@@ -1,16 +1,16 @@
 /* Drafy web - blueprint drafting room. Tokens mirror the app exactly. */
 :root {
-  --navy: #F6F2EB;
-  --navy2: #F6F2EB;
-  --ink: #0B0712;
-  --ink-dim: #4A4450;
-  --amber: #2F8C84;
-  --paper: #0B0712;
-  --line: rgba(11, 7, 18, 0.16);
-  --line-2: rgba(11, 7, 18, 0.28);
-  --panel: rgba(233, 228, 219, 0.62);
-  --mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
-  --sans: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --navy: #0B0712;
+  --navy2: #0B0712;
+  --ink: #F6F2EB;
+  --ink-dim: #B9B3BF;
+  --amber: #F6F2EB;
+  --paper: #F6F2EB;
+  --line: rgba(246, 242, 235, 0.14);
+  --line-2: rgba(246, 242, 235, 0.26);
+  --panel: rgba(246, 242, 235, 0.03);
+  --mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+  --sans: 'Aykiz Rounded', -apple-system, system-ui, sans-serif;
 }
 
 * { box-sizing: border-box; }
@@ -44,9 +44,7 @@ html, body {
 .wrap {
   position: relative;
   z-index: 1;
-  max-width: 1180px;
-  margin: 0 auto;
-  padding: 0 24px 80px;
+  max-width: calc(1140px + 2 * clamp(24px, 5vw, 72px)); margin: 0; padding: 0 clamp(24px, 5vw, 72px) 56px;
 }
 
 /* ---- masthead ---------------------------------------------------------- */
@@ -72,7 +70,7 @@ html, body {
 }
 
 /* ---- hero -------------------------------------------------------------- */
-.hero { padding: 26px 4px 30px 27px; max-width: 740px; }
+.hero { padding: 22px 0 30px; max-width: 740px; }
 .hero .ey {
   font-family: var(--mono);
   font-size: 12px;
@@ -91,7 +89,7 @@ html, body {
 .hero p {
   font-size: 17px;
   line-height: 1.55;
-  color: #0B0712;
+  color: var(--ink-dim);
   margin: 0;
   max-width: 56ch;
 }
@@ -113,15 +111,15 @@ html, body {
   display: inline-flex; align-items: center; gap: 11px;
   border: 1px solid var(--line-2); border-radius: 10px; padding: 9px 16px;
   text-decoration: none; color: var(--ink);
-  background: rgba(11, 7, 18, 0.025); transition: 0.16s;
+  background: rgba(246, 242, 235, 0.04); transition: 0.16s;
 }
-.storebtn:hover { border-color: var(--amber); background: rgba(47, 140, 132, 0.06); }
+.storebtn:hover { border-color: var(--amber); background: rgba(246, 242, 235, 0.08); }
 .storebtn svg { width: 22px; height: 22px; fill: var(--ink); flex: none; }
 .storebtn .t { display: grid; line-height: 1.12; text-align: left; }
 .storebtn .t small { font-family: var(--mono); font-size: 9px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-dim); }
 .storebtn .t b { font-size: 15px; font-weight: 700; letter-spacing: -0.01em; }
 .storebtn.soon { cursor: default; }
-.storebtn.soon:hover { border-color: var(--line-2); background: rgba(11, 7, 18, 0.025); }
+.storebtn.soon:hover { border-color: var(--line-2); background: rgba(246, 242, 235, 0.04); }
 .storebtn .soontag {
   font-family: var(--mono); font-size: 9px; letter-spacing: 0.1em; text-transform: uppercase;
   color: var(--navy); background: var(--amber); padding: 3px 7px; border-radius: 4px; align-self: center;
@@ -191,7 +189,7 @@ input[type=text], input[type=url], input[type=tel], input[type=email], input[typ
   font-family: var(--sans);
   font-size: 14px;
   color: var(--ink);
-  background: rgba(11, 7, 18, 0.03);
+  background: rgba(246, 242, 235, 0.04);
   border: 1px solid var(--line-2);
   border-radius: 5px;
   padding: 10px 12px;
@@ -199,7 +197,7 @@ input[type=text], input[type=url], input[type=tel], input[type=email], input[typ
   outline: none;
   transition: border-color 0.15s;
 }
-input::placeholder, textarea::placeholder { color: #4A4450; }
+input::placeholder, textarea::placeholder { color: #8A8393; opacity: 1; }
 input:focus, textarea:focus, select:focus { border-color: var(--amber); }
 textarea { resize: vertical; min-height: 72px; }
 .check { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--ink-dim); font-family: var(--mono); }
@@ -254,14 +252,14 @@ input[type=color] {
 #stage {
   width: min(300px, 100%); aspect-ratio: 1; background: #FBF9F5;
   border-radius: 6px; overflow: hidden; display: grid; place-items: center;
-  box-shadow: 0 18px 50px rgba(251, 249, 245, 0.35);
+  box-shadow: none;
 }
 #stage svg { width: 100%; height: 100%; display: block; }
 #stage .empty {
   font-family: var(--mono); font-size: 12px; color: #0B0712;
   text-align: center; padding: 0 20px; line-height: 1.5;
 }
-#stage .empty.err { color: #2F8C84; }
+#stage .empty.err { color: #1F6B64; }
 
 #contrast {
   font-family: var(--mono); font-size: 11px; letter-spacing: 0.08em;
@@ -294,7 +292,7 @@ input[type=color] {
   font-size: clamp(22px, 3.4vw, 30px); line-height: 1.15; letter-spacing: -0.02em;
   color: var(--ink); font-weight: 700; margin: 0 0 14px;
 }
-.about > p { font-size: 15px; line-height: 1.65; color: #0B0712; margin: 0 0 30px; max-width: 70ch; }
+.about > p { font-size: 15px; line-height: 1.65; color: var(--ink-dim); margin: 0 0 30px; max-width: 70ch; }
 .about > p strong { color: var(--ink); font-weight: 600; }
 .faq { display: grid; grid-template-columns: 1fr 1fr; gap: 22px 36px; }
 .qa h3 { font-size: 15px; color: var(--ink); font-weight: 600; margin: 0 0 6px; letter-spacing: -0.01em; }
@@ -330,8 +328,9 @@ input[type=color] {
   * { animation: none !important; transition: none !important; }
 }
 
-/* quiet footer */
-.foot { margin: 48px 6px 0; padding: 20px 0 8px; border-top: 1px solid var(--line); display: flex; gap: 20px; font-size: 14px; }
-.foot a { color: var(--ink-dim); text-decoration: none; }
-.foot a:hover { color: var(--ink); }
+.more { display: flex; flex-wrap: wrap; gap: 0 24px; margin: 28px 0 0; font-size: 14px; color: #8A8393; }
+.more a { color: #B9B3BF; text-decoration: none; padding: 12px 0; }
+.more a:hover { color: #F6F2EB; }
 .hero p a { color: inherit; }
+:root { color-scheme: dark; }
+button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible { outline: 2px solid #6BC5BD; outline-offset: 2px; }

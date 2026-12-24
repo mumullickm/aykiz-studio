@@ -868,34 +868,6 @@ def sources_block(slug):
 
 # ------------------------------------------------------------------ template
 
-CSS = """
-.crumb{font-size:14px;color:var(--ink-mute);margin:0 0 20px}
-.crumb a{color:var(--ink-mute);text-decoration:none}
-.crumb a:hover{color:var(--ink)}
-.updated{font-size:14px;color:var(--ink-mute) !important;margin:12px 0 0}
-.verdict{display:inline-flex;align-items:center;gap:8px;font-size:15px;font-weight:600;color:var(--ink);margin:24px 0 0}
-.verdict::before,.dot{content:"";width:8px;height:8px;border-radius:50%;flex:none;background:var(--accent)}
-.v-danger::before,.d-danger{background:var(--ink)}
-.v-caution::before,.d-caution{background:transparent;box-shadow:inset 0 0 0 1.5px var(--ink)}
-.v-safe::before,.d-safe{background:var(--accent)}
-.v-info::before,.d-info{background:var(--ink-mute)}
-.tldr{margin:16px 0 0;padding:4px 0 4px 18px;border-left:2px solid var(--accent)}
-.tldr .lab{font-size:13px;color:var(--ink-mute);margin:0}
-.tldr p:last-child{margin:4px 0 0;color:var(--ink);font-size:18px}
-.disc{margin:40px 0 0;padding:16px 18px;border:1px solid var(--rule);border-radius:8px;font-size:15px;color:var(--ink-soft)}
-.faq details{border-bottom:1px solid var(--rule);padding:14px 0}
-.faq details:first-of-type{border-top:1px solid var(--rule);margin-top:16px}
-.faq summary{cursor:pointer;font-weight:500;color:var(--ink)}
-.faq details p{margin:10px 0 0}
-.srcs{font-size:15px}
-.rel a,.cardlink{display:flex;gap:12px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--rule);text-decoration:none;color:var(--ink)}
-.rel h2+a,.group h2+.cardlink{border-top:1px solid var(--rule);margin-top:16px}
-.rel a{display:block}
-.rel a span,.cardlink .s{display:block;font-size:14px;color:var(--ink-mute);margin-top:2px}
-.cardlink .t{display:block;font-weight:500}
-.cardlink:hover .t,.rel a:hover{text-decoration:underline;text-decoration-color:var(--rule)}
-.cardlink .dot{position:relative;top:-2px}
-"""
 
 HEAD = """<!doctype html>
 <html lang="en">
@@ -907,7 +879,7 @@ HEAD = """<!doctype html>
 <link rel="canonical" href="{CANON}">
 {HREFLANG}<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="author" content="Aykiz Intelligence">
-<meta name="theme-color" content="#F6F2EB">
+<meta name="theme-color" content="#0B0712">
 <link rel="icon" type="image/png" sizes="512x512" href="/hirra/assets/favicon-round.png">
 <link rel="apple-touch-icon" href="/hirra/assets/icon-1024.png">
 <meta property="og:type" content="{OGTYPE}">
@@ -920,19 +892,15 @@ HEAD = """<!doctype html>
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="{OGALT}">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="/assets/fonts/Aykiz-Light.subset.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/site.css?v=20261206">
-<style>{CSS}</style>
+<link rel="preload" href="/assets/fonts/aykiz-rounded.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/shell.css?v=20261225">
+<link rel="stylesheet" href="/assets/night.css?v=20261225">
+<link rel="stylesheet" href="/site.css?v=20261225">
 {JSONLD}
 </head>
-<body>
+<body class="page">
 <a class="skip" href="#main">Skip to content</a>
-<header class="top">
-  <div class="wrap">
-    <a class="mark" href="/" aria-label="Aykiz Intelligence home"><span class="mark-word">aykız</span><span class="mark-sub">Intelligence</span></a>
-    <nav aria-label="Primary"><a href="/products/">Products</a></nav>
-  </div>
-</header>
+<header class="site-top"><a class="mark" href="/"><img src="/assets/aykiz-intelligence-cream.svg" alt="Aykiz Intelligence" width="117" height="39" /></a></header>
 <main id="main">
 """
 
@@ -942,16 +910,7 @@ def finish(head, body):
 
 FOOTER = """
 </main>
-<footer class="foot">
-  <div class="wrap">
-    <span>© 2026 Aykiz Intelligence</span>
-    <nav aria-label="Footer">
-      <a href="/hirra/">Hirra</a>
-      <a href="/hirra/privacy/">Privacy</a>
-      <a href="/hirra/support/">Support</a>
-    </nav>
-  </div>
-</footer>
+<footer class="site-foot"><a href="mailto:hello@aykizintelligence.com">hello@aykizintelligence.com</a><nav aria-label="Footer"><a class="tc" href="/trust/"><span class="pill">Trust centre</span></a><a href="/security/">Security</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></nav></footer>
 </body>
 </html>
 """
@@ -1055,7 +1014,6 @@ def render_article(a):
         OGTITLE=esc(a["h1"]),
         OGIMAGE=OG + a["slug"] + ".png" + OGV,
         OGALT=esc(a["h1"] + " " + a["verdict_label"] + ". Hirra cat care guide."),
-        CSS=CSS,
         JSONLD=article_jsonld(a),
     )
     return finish(head, body)
@@ -1124,7 +1082,6 @@ def render_hub():
         OGTITLE="Hirra cat care guide",
         OGIMAGE=OG + "guide.png" + OGV,
         OGALT="Hirra cat care guide. Cat health and food safety, in plain language.",
-        CSS=CSS,
         JSONLD=jsonld,
     )
     return finish(head, body)

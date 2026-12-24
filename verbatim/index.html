@@ -15,7 +15,7 @@
 <link rel="icon" type="image/png" sizes="16x16" href="favicon-round-16.png" />
 <link rel="apple-touch-icon" href="apple-touch-icon.png" />
 <link rel="manifest" href="site.webmanifest" />
-<meta name="theme-color" content="#F6F2EB" />
+<meta name="theme-color" content="#0B0712" />
 
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Aykiz Intelligence" />
@@ -82,24 +82,16 @@
     ]
   }
   </script>
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;450;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="tokens.css?v=20261206" />
-<link rel="stylesheet" href="verbatim.css?v=20261206" />
+<link rel="preload" href="/assets/fonts/aykiz-rounded.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="/assets/shell.css?v=20261225" />
+<link rel="stylesheet" href="tokens.css?v=20261225" />
+<link rel="stylesheet" href="verbatim.css?v=20261225" />
 </head>
 <body>
 
 <!-- ============ Header ============ -->
-<header class="header">
-  <div class="header__inner">
-    <a class="wordmark" href="#top" aria-label="Verbatim home">
-      <svg class="wordmark__mark" viewBox="0 0 44 44" fill="none" aria-hidden="true"><path d="M4 22 C9 9 16 9 22 22 C28 35 35 35 40 22" stroke="currentColor" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      Verbatim
-    </a>
-  </div>
-</header>
+<header class="site-top header"><a class="mark" href="/"><img src="/assets/aykiz-intelligence-cream.svg" alt="Aykiz Intelligence" width="117" height="39" /></a></header>
 
 <!-- ============ Hero + tool ============ -->
 <main id="top">
@@ -264,14 +256,8 @@
 </main>
 
 <!-- ============ Footer ============ -->
-<footer class="footer">
-  <div class="wrap">
-    <div class="footer__bottom">
-      <span><a href="https://aykizintelligence.com/">Aykiz Intelligence</a></span>
-      <span>Runs on <a href="https://github.com/huggingface/transformers.js" rel="noopener">transformers.js</a></span>
-    </div>
-  </div>
-</footer>
+<p class="more">Runs on <a href="https://github.com/huggingface/transformers.js" rel="noopener">transformers.js</a></p>
+<footer class="site-foot"><a href="mailto:hello@aykizintelligence.com">hello@aykizintelligence.com</a><nav aria-label="Footer"><a class="tc" href="/trust/"><span class="pill">Trust centre</span></a><a href="/security/">Security</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></nav></footer>
 
 <!-- ============ Drag overlay ============ -->
 <div class="dropzone-overlay" id="dropOverlay" aria-hidden="true">
