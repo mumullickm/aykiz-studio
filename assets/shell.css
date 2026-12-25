@@ -40,3 +40,4 @@
 @media (max-width:409px){.site-foot nav{column-gap:10px}}
 @media (max-width:389px){.site-foot nav{column-gap:20px;max-width:272px}}
 @media (prefers-reduced-motion:reduce){.mode svg{transition:none}}
+@media (min-width:700px) and (max-width:900px){.site-foot nav{column-gap:20px}}
