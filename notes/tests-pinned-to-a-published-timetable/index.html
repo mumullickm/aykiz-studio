@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Tests that pin to a published timetable · Aykiz Intelligence</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="description" content="How our open source prayer times server is tested against a timetable somebody else published, and what the tests do not cover." />
+<meta name="theme-color" content="#0B0712" />
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-round.png" />
+<link rel="icon" href="/favicon.ico" sizes="48x48" />
+<link rel="apple-touch-icon" href="/assets/icon-512.png" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Aykiz Intelligence" />
+<meta property="og:url" content="https://aykizintelligence.com/notes/tests-pinned-to-a-published-timetable/" />
+<meta property="og:title" content="Tests that pin to a published timetable · Aykiz Intelligence" />
+<meta property="og:description" content="How our open source prayer times server is tested against a timetable somebody else published, and what the tests do not cover." />
+<meta property="og:image" content="https://aykizintelligence.com/assets/og-card.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="preload" href="/assets/fonts/aykiz-rounded.woff2" as="font" type="font/woff2" crossorigin />
+<script src="/assets/theme.js?v=20261226"></script>
+<link rel="stylesheet" href="/assets/shell.css?v=20261228" />
+<link rel="stylesheet" href="/assets/night.css?v=20261226" />
+<link rel="canonical" href="https://aykizintelligence.com/notes/tests-pinned-to-a-published-timetable/" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "@id": "https://aykizintelligence.com/notes/tests-pinned-to-a-published-timetable/#article",
+  "headline": "Tests that pin to a published timetable",
+  "description": "How our open source prayer times server is tested against a timetable somebody else published, and what the tests do not cover.",
+  "url": "https://aykizintelligence.com/notes/tests-pinned-to-a-published-timetable/",
+  "inLanguage": "en",
+  "datePublished": "2026-12-25",
+  "dateModified": "2026-12-25",
+  "author": {
+    "@id": "https://aykizintelligence.com/#organization"
+  },
+  "publisher": {
+    "@id": "https://aykizintelligence.com/#organization"
+  },
+  "isPartOf": {
+    "@id": "https://aykizintelligence.com/#website"
+  },
+  "mainEntityOfPage": "https://aykizintelligence.com/notes/tests-pinned-to-a-published-timetable/"
+}
+</script>
+</head>
+<body class="page">
+<a class="skip" href="#main">Skip to content</a>
+<canvas id="c" aria-hidden="true"></canvas>
+<header class="site-top"><a class="mark" href="/"><img class="dark" src="/assets/aykiz-intelligence-cream.svg" alt="Aykiz Intelligence" width="117" height="39" /><img class="cream" src="/assets/aykiz-intelligence.svg" alt="Aykiz Intelligence" width="117" height="39" loading="lazy" /></a></header>
+<main id="main">
+<p class="when"><a href="/notes/">Notes</a></p>
+<h1>Tests that pin to a published timetable</h1>
+<p class="when">25 December 2026. For: wasilah-mcp, our open source server for prayer times, Qibla, Hijri dates and related data.</p>
+<p><strong>The result.</strong> The server's tests do not check that the code agrees with itself. They check that it agrees with a timetable somebody else published. On 25 December 2026 all 31 checks pass.</p>
+<h2>What the server is</h2>
+<p>wasilah-mcp lets an AI assistant answer questions such as "What time is Maghrib in Dhaka today?" It offers nine tools: prayer times, the next prayer, the Qibla direction, the Hijri date and calendar, Quran audio, the 99 Names, district offsets for Bangladesh, and the tasbeeh phrases.</p>
+<p>It is about 2,750 lines of plain JavaScript. It has no runtime dependencies and makes no outside calls. City lookups use a small database bundled with the code. Everything else is calculated on the server.</p>
+<h2>The problem with testing a calculation</h2>
+<p>A prayer time is the output of astronomy plus a convention: which sun angle counts as dawn, and which shadow length counts as Asr. Code can be internally consistent and still be a minute or two away from what people in a city actually pray by.</p>
+<p>A test that says "the function returns what the function returned last week" would never catch that.</p>
+<h2>What we pin to instead</h2>
+<p>The Islamic Foundation Bangladesh publishes a timetable. For Dhaka on 30 July 2026 it gives Fajr at 4:04 and Asr at 4:43 in the afternoon. Our tests ask the server for the same place, date and convention, and require those exact minutes.</p>
+<p>The test file opens with a rule for whoever touches it next: if a test fails, the engine has drifted from the authority. Do not fix the test by changing the expected value.</p>
+<h2>Testing through the front door</h2>
+<p>The tests do not call internal functions. Each one sends a real request to the server's public endpoint, the same way an assistant would, and reads the text that comes back. No server has to be started for this. The code that handles a request is called directly.</p>
+<p>So a test covers the whole path: the request format, the tool, the calculation and the wording of the answer.</p>
+<h2>What is not tested</h2>
+<ul class="plain">
+<li>Branch coverage is not measured.</li>
+<li>Until the day this note was written, the tests ran only on the developer's machine. They now run automatically on every push and pull request.</li>
+<li>A calculated Hijri date can differ from a moon-sighting announcement by a day. The server says so when it uses the calculated calendar. No test can settle that.</li>
+</ul>
+<h2>What we would tell another small project</h2>
+<ul class="plain">
+<li>If an authority publishes the right answer, test against the authority.</li>
+<li>Write the reason into the test file, so the next person does not "fix" it.</li>
+<li>Test through the same door your users come in by.</li>
+<li>Say plainly what the tests do not cover.</li>
+</ul>
+<h2>Check it yourself</h2>
+<p>The <a href="https://github.com/mumullickm/wasilah-mcp" target="_blank" rel="noopener">code and both test files</a> are public, and the project holds a passing <a href="https://www.bestpractices.dev/en/projects/18694/passing" target="_blank" rel="noopener">OpenSSF Best Practices badge</a> with every answer visible.</p>
+</main>
+<footer class="site-foot"><span class="copy">© 2026 Aykiz Intelligence</span><nav aria-label="Footer"><a class="tc" href="/trust/"><span class="pill">Trust centre</span></a><a href="/working-with-us/">Working with us</a><a href="/security/">Security</a><a href="/ai/">AI policy</a><a href="/accessibility/">Accessibility</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><button class="mode" type="button" aria-label="Switch to cream theme" aria-pressed="false"><svg class="sun" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.200 7.700c2.500-.1 4.400 1.800 4.300 4.300-.1 2.400-2 4.300-4.500 4.300-2.400 0-4.300-2-4.200-4.500.1-2.300 1.900-4.100 4.700-4.200M12 2.300l.1 2.300M12.100 19.500l-.2 2.300M2.200 12.100l2.400-.2M19.400 11.900l2.400.2M5.200 5.100l1.700 1.600M17.300 17.200l1.500 1.700M18.900 5l-1.700 1.800M6.800 17.300l-1.700 1.600"/></svg><svg class="moon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.300 14.600c-1.300.6-2.600.8-4 .7-4.300-.4-7.300-3.900-7.100-8 .1-1.400.5-2.700 1.200-3.900-4 .9-6.900 4.300-7.100 8.500-.2 4.900 3.600 8.900 8.400 9.200 3.900.2 7.200-2.300 8.700-6.700z"/></svg></button></nav></footer>
+<script src="/assets/moon-data.js?v=20261225"></script>
+<script src="/assets/moon-dots.js?v=20261227"></script>
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "eebf402d4b0a4b1b8dcf055e594604f4"}'></script>
+</body>
+</html>

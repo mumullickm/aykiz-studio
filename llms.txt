@@ -27,6 +27,7 @@ Overview: [Products](https://aykizintelligence.com/#products).
 - [What we do not meet: our MVSP self-assessment](https://aykizintelligence.com/notes/mvsp-self-assessment/): why we published the controls we do not meet, and what the exercise found.
 - [The OpenSSF Best Practices badge: five gaps, one day](https://aykizintelligence.com/notes/openssf-best-practices-badge/): the five gaps between an open source project and a passing badge.
 - [100% on internet.nl with a static website](https://aykizintelligence.com/notes/internet-nl-100-percent/): what is in place behind the score, and why email stops at 97%.
+- [Tests that pin to a published timetable](https://aykizintelligence.com/notes/tests-pinned-to-a-published-timetable/): how the open source prayer times server is tested against a published timetable.
 - [Trust centre](https://aykizintelligence.com/trust/): independent security checks of this website.
 - [Security](https://aykizintelligence.com/security/): how to report a security problem.
 
