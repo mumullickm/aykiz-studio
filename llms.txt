@@ -20,6 +20,7 @@ Overview: [Products](https://aykizintelligence.com/#products).
 
 - [AI policy and governance](https://aykizintelligence.com/ai/): how we build and use AI, and who is accountable for it. AI contact: ai@aykizintelligence.com.
 - [Accessibility](https://aykizintelligence.com/accessibility/): what works on this website today, what does not yet, and how to tell us.
+- [MVSP self-assessment](https://aykizintelligence.com/mvsp/): our own check against the Minimum Viable Secure Product controls, with what we meet and what we do not. Not a certification.
 - [Trust centre](https://aykizintelligence.com/trust/): independent security checks of this website.
 - [Security](https://aykizintelligence.com/security/): how to report a security problem.
 

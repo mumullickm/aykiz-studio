@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>MVSP self-assessment · Aykiz Intelligence</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="description" content="Our own check of this website against the Minimum Viable Secure Product controls, including the ones we do not meet." />
+<meta name="theme-color" content="#0B0712" />
+<link rel="icon" type="image/png" sizes="192x192" href="../assets/favicon-round.png" />
+<link rel="icon" href="../favicon.ico" sizes="48x48" />
+<link rel="apple-touch-icon" href="../assets/icon-512.png" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Aykiz Intelligence" />
+<meta property="og:url" content="https://aykizintelligence.com/mvsp/" />
+<meta property="og:title" content="MVSP self-assessment · Aykiz Intelligence" />
+<meta property="og:description" content="Our own check against the Minimum Viable Secure Product controls, including the ones we do not meet." />
+<meta property="og:image" content="https://aykizintelligence.com/assets/og-card.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="preload" href="../assets/fonts/aykiz-rounded.woff2" as="font" type="font/woff2" crossorigin />
+<script src="../assets/theme.js?v=20261226"></script>
+<link rel="stylesheet" href="../assets/shell.css?v=20261227" />
+<link rel="stylesheet" href="../assets/night.css?v=20261226" />
+<link rel="canonical" href="https://aykizintelligence.com/mvsp/" />
+</head>
+<body class="page">
+<a class="skip" href="#main">Skip to content</a>
+<canvas id="c" aria-hidden="true"></canvas>
+<header class="site-top"><a class="mark" href="../"><img class="dark" src="../assets/aykiz-intelligence-cream.svg" alt="Aykiz Intelligence" width="117" height="39" /><img class="cream" src="../assets/aykiz-intelligence.svg" alt="Aykiz Intelligence" width="117" height="39" loading="lazy" /></a></header>
+<main id="main">
+<h1>MVSP self-assessment</h1>
+<p class="lede">Our own check against a public security baseline, including what we do not meet.</p>
+<p><a href="https://mvsp.dev/" target="_blank" rel="noopener">Minimum Viable Secure Product</a> (MVSP) is a public list of security controls for software products. This page is a self-assessment. It is not a certification, and nobody outside Aykiz Intelligence has reviewed it.</p>
+<p>It covers this website and the three tools that run on it in your browser: Crisp, Drafy and Verbatim. Our apps are not covered here. We used the controls published at mvsp.dev on 25 December 2026.</p>
+<h2>Where we stand</h2>
+<p>Of 25 controls, we meet <strong>7</strong>, partly meet <strong>7</strong> and do not meet <strong>6</strong>. The other <strong>5</strong> do not apply to a website without accounts.</p>
+<h2>Met</h2>
+<dl class="faq">
+<div><dt>1.2 Customer testing</dt><dd>This website is public, and our <a href="../security/">disclosure policy</a> authorises good-faith security testing of it. It holds no customer data.</dd></div>
+<div><dt>1.3 Self-assessment</dt><dd>This page. We will repeat it at least once a year against the latest MVSP release.</dd></div>
+<div><dt>2.2 HTTPS only</dt><dd>All traffic is redirected to HTTPS, only TLS 1.3 is accepted, and a long-lived Strict-Transport-Security header is sent. The live test results are on the <a href="../trust/">trust centre</a>.</dd></div>
+<div><dt>2.3 Security headers</dt><dd>A Content Security Policy is set, and other websites cannot place this one in a frame. The live header test results are on the trust centre.</dd></div>
+<div><dt>2.8 Encryption</dt><dd>Data in transit is encrypted with TLS 1.3. The website stores no sensitive data. Files you open in Crisp, Drafy and Verbatim stay in your browser.</dd></div>
+<div><dt>3.1 List of data</dt><dd>Our <a href="../privacy/">privacy page</a> lists everything the website collects.</dd></div>
+<div><dt>3.5 Build and release process</dt><dd>The website is kept in version control with its full history. There is no build step: the published files are the files in the repository. The repository holds no credentials.</dd></div>
+</dl>
+<h2>Partly met</h2>
+<dl class="faq">
+<div><dt>1.1 External vulnerability reports</dt><dd>We publish a disclosure policy with a scope, a safe harbour and a contact, and point to it from security.txt. We do not yet have a written internal procedure for triaging and fixing reports.</dd></div>
+<div><dt>1.6 Compliance</dt><dd>Aykiz Intelligence is a licensed software development company. We hold no industry security certification.</dd></div>
+<div><dt>2.5 Security libraries</dt><dd>The tools are written in plain JavaScript without a framework that escapes output for us. Text shown back to you is escaped by our own code. This has not been independently audited.</dd></div>
+<div><dt>2.6 Dependency patching</dt><dd>The tools bundle a small number of open source libraries. One of them is behind its current release. The safeguard its authors published for the known issue in that version is switched on, but the library has not been updated yet.</dd></div>
+<div><dt>3.3 Vulnerability prevention</dt><dd>We know the common kinds of vulnerabilities and how to prevent them, but we have no written development guideline, and automated code scanning does not yet run on this website.</dd></div>
+<div><dt>3.4 Time to fix vulnerabilities</dt><dd>We fix security problems on a best effort basis. We have not made a written promise to fix within 90 days. No vulnerability has been reported to us so far.</dd></div>
+<div><dt>4.2 Logical access</dt><dd>Only one account can publish this website. Regular access reviews and multi-factor sign-in are not documented here.</dd></div>
+</dl>
+<h2>Not met</h2>
+<dl class="faq">
+<div><dt>1.4 External testing</dt><dd>No security company has run a penetration test of this website. The tests on our trust centre are public automated tests.</dd></div>
+<div><dt>1.5 Training</dt><dd>We have no formal security training programme.</dd></div>
+<div><dt>1.7 Incident handling</dt><dd>We have not made a written promise to notify affected people within 72 hours of a breach. The website holds no sensitive data, but the control asks for the promise.</dd></div>
+<div><dt>3.2 Data flow diagram</dt><dd>We do not yet keep a diagram of how data moves through the website.</dd></div>
+<div><dt>4.3 Sub-processors</dt><dd>Our privacy page names the companies that host this website. We do not assess them against MVSP each year. Neither holds customer data for us.</dd></div>
+<div><dt>4.4 Backup and disaster recovery</dt><dd>The website is kept in more than one place, so it can be restored. We have no written recovery plan and have not tested one.</dd></div>
+</dl>
+<h2>Does not apply</h2>
+<dl class="faq">
+<div><dt>1.8 Data handling</dt><dd>We keep no production data on storage media of our own.</dd></div>
+<div><dt>2.1 Single sign-on</dt><dd>The website has no accounts.</dd></div>
+<div><dt>2.4 Password policy</dt><dd>The website has no passwords.</dd></div>
+<div><dt>2.7 Logging</dt><dd>The website has no users and no sign-in, so there are no such events to log.</dd></div>
+<div><dt>4.1 Physical access</dt><dd>We run no data centre. The website is hosted by the companies named on our privacy page.</dd></div>
+</dl>
+<h2>Tell us</h2>
+<p>If you think an answer on this page is wrong, write to <!--email_off--><a href="mailto:ai@aykizintelligence.com">ai@aykizintelligence.com</a><!--/email_off-->.</p>
+<p class="note">Last updated 25 December 2026</p>
+</main>
+<footer class="site-foot"><span class="copy">© 2026 Aykiz Intelligence</span><nav aria-label="Footer"><a class="tc" href="../trust/"><span class="pill">Trust centre</span></a><a href="../security/">Security</a><a href="../ai/">AI policy</a><a href="../accessibility/">Accessibility</a><a href="../privacy/">Privacy</a><a href="../terms/">Terms</a><button class="mode" type="button" aria-label="Switch to cream theme" aria-pressed="false"><svg class="sun" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.200 7.700c2.500-.1 4.400 1.800 4.300 4.300-.1 2.400-2 4.300-4.500 4.300-2.400 0-4.300-2-4.200-4.500.1-2.300 1.900-4.100 4.700-4.200M12 2.300l.1 2.300M12.100 19.500l-.2 2.300M2.200 12.100l2.400-.2M19.400 11.900l2.400.2M5.200 5.100l1.700 1.600M17.300 17.200l1.500 1.700M18.900 5l-1.700 1.800M6.800 17.300l-1.700 1.600"/></svg><svg class="moon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.300 14.600c-1.300.6-2.600.8-4 .7-4.300-.4-7.300-3.900-7.100-8 .1-1.400.5-2.700 1.200-3.900-4 .9-6.900 4.300-7.100 8.500-.2 4.900 3.600 8.900 8.400 9.200 3.900.2 7.200-2.300 8.700-6.700z"/></svg></button></nav></footer>
+<script src="../assets/moon-data.js?v=20261225"></script>
+<script src="../assets/moon-dots.js?v=20261227"></script>
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "eebf402d4b0a4b1b8dcf055e594604f4"}'></script>
+</body>
+</html>
