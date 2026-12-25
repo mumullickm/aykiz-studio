@@ -1,6 +1,6 @@
 (() => {
   const { PDFDocument, degrees, rgb, StandardFonts } = PDFLib;
-  pdfjsLib.GlobalWorkerOptions.workerSrc = 'assets/pdf.worker.min.js';
+  pdfjsLib.GlobalWorkerOptions.workerSrc = 'assets/pdf.worker.min.mjs';
 
   const $ = id => document.getElementById(id);
   const drop = $('drop'), file = $('file'), grid = $('pages'), stat = $('stat');
