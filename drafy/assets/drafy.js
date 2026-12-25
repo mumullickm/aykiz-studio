@@ -237,7 +237,7 @@
     $$('.typechip').forEach((chip) => {
       chip.addEventListener('click', () => {
         state.type = chip.dataset.type;
-        $$('.typechip').forEach((c) => c.classList.toggle('on', c === chip));
+        $$('.typechip').forEach((c) => { c.classList.toggle('on', c === chip); c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
         $$('.fields').forEach((p) => (p.hidden = p.dataset.type !== state.type));
         update();
       });
@@ -279,7 +279,7 @@
         const btn = e.target.closest('button');
         if (!btn) return;
         state[key] = btn.dataset.val;
-        $$('button', seg).forEach((b) => b.classList.toggle('on', b === btn));
+        $$('button', seg).forEach((b) => { b.classList.toggle('on', b === btn); b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
         update();
       });
     });

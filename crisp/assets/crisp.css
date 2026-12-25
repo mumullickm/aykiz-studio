@@ -231,7 +231,7 @@ body {
 .more a { color: var(--t-soft); text-decoration: none; padding: 12px 0; }
 .more a:hover { color: var(--t-ink); }
 ::placeholder { color: var(--t-mute); opacity: 1; }
-button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--t-focus); outline-offset: 2px; }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, .drop:focus-visible { outline: 2px solid var(--t-focus); outline-offset: 2px; }
 .card .tick { z-index: 1; }
 .fname label { white-space: nowrap; }
 @media (max-width: 400px) { .seg button { padding: 8px 9px; letter-spacing: 0; } .fname input { min-width: 0; width: 100%; max-width: 130px; } }

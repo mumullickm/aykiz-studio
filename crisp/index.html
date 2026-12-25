@@ -29,7 +29,7 @@
   <link rel="preload" href="/assets/fonts/aykiz-rounded.woff2" as="font" type="font/woff2" crossorigin />
   <script src="/assets/theme.js?v=20261226"></script>
 <link rel="stylesheet" href="/assets/shell.css?v=20261227" />
-  <link rel="stylesheet" href="assets/crisp.css?v=20261226" />
+  <link rel="stylesheet" href="assets/crisp.css?v=20261228" />
 
   <script type="application/ld+json">
   {
@@ -81,6 +81,7 @@
   </script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <header class="site-top"><a class="mark" href="/"><img class="dark" src="/assets/aykiz-intelligence-cream.svg" alt="Aykiz Intelligence" width="117" height="39" /><img class="cream" src="/assets/aykiz-intelligence.svg" alt="Aykiz Intelligence" width="117" height="39" loading="lazy" /></a></header>
   <div class="wrap">
 
@@ -89,23 +90,23 @@
       <p>PDF tools that run in your browser.</p>
     </section>
 
-    <main class="sheet">
+    <main class="sheet" id="main">
       <div class="section">
         <span class="lbl">01 · Add pages</span>
-        <label class="drop" id="drop">
-          <svg class="ic" viewBox="0 0 24 24" stroke-width="1.5"><path d="M12 16V4m0 0L8 8m4-4l4 4"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg>
+        <label class="drop" id="drop" tabindex="0" role="button">
+          <svg class="ic" aria-hidden="true" viewBox="0 0 24 24" stroke-width="1.5"><path d="M12 16V4m0 0L8 8m4-4l4 4"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg>
           <h2>Drop PDFs or photos here</h2>
           <p>or click to choose files</p>
           <p class="hint">PDF · JPG · PNG · WebP</p>
         </label>
-        <input type="file" id="file" accept="image/jpeg,image/png,image/webp,application/pdf" multiple />
+        <input type="file" id="file" aria-label="Choose PDFs or photos" accept="image/jpeg,image/png,image/webp,application/pdf" multiple />
         <div class="toolbar" id="toolbar" hidden>
           <button class="tbtn" id="selAll">Select all</button>
-          <button class="tbtn" id="rotSel" disabled><svg viewBox="0 0 24 24" stroke-width="1.7"><path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 4v5h-5"/></svg>Rotate</button>
-          <button class="tbtn" id="dupSel" disabled><svg viewBox="0 0 24 24" stroke-width="1.7"><rect x="9" y="9" width="11" height="11" rx="1.5"/><path d="M5 15V5a1 1 0 0 1 1-1h10"/></svg>Duplicate</button>
-          <button class="tbtn" id="signBtn"><svg viewBox="0 0 24 24" stroke-width="1.7"><path d="M3 19c3-1 5-9 8-9s2 5 4 5 3-3 5-3"/></svg>Sign</button>
-          <button class="tbtn" id="reverseBtn"><svg viewBox="0 0 24 24" stroke-width="1.7"><path d="M7 10l5-5 5 5M7 14l5 5 5-5"/></svg>Reverse</button>
-          <button class="tbtn danger" id="delSel" disabled><svg viewBox="0 0 24 24" stroke-width="1.7"><path d="M5 5l14 14M19 5L5 19"/></svg>Delete</button>
+          <button class="tbtn" id="rotSel" disabled><svg aria-hidden="true" viewBox="0 0 24 24" stroke-width="1.7"><path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 4v5h-5"/></svg>Rotate</button>
+          <button class="tbtn" id="dupSel" disabled><svg aria-hidden="true" viewBox="0 0 24 24" stroke-width="1.7"><rect x="9" y="9" width="11" height="11" rx="1.5"/><path d="M5 15V5a1 1 0 0 1 1-1h10"/></svg>Duplicate</button>
+          <button class="tbtn" id="signBtn"><svg aria-hidden="true" viewBox="0 0 24 24" stroke-width="1.7"><path d="M3 19c3-1 5-9 8-9s2 5 4 5 3-3 5-3"/></svg>Sign</button>
+          <button class="tbtn" id="reverseBtn"><svg aria-hidden="true" viewBox="0 0 24 24" stroke-width="1.7"><path d="M7 10l5-5 5 5M7 14l5 5 5-5"/></svg>Reverse</button>
+          <button class="tbtn danger" id="delSel" disabled><svg aria-hidden="true" viewBox="0 0 24 24" stroke-width="1.7"><path d="M5 5l14 14M19 5L5 19"/></svg>Delete</button>
         </div>
       </div>
 
@@ -114,33 +115,33 @@
         <div class="opts">
           <div class="g">
             <span class="lbl" style="margin:0">Scan look <span class="sub">(photos)</span></span>
-            <div class="seg" data-key="look">
-              <button class="on" data-val="original">Original</button>
-              <button data-val="grayscale">Grayscale</button>
-              <button data-val="bw">Sharp B&amp;W</button>
+            <div class="seg" data-key="look" role="group" aria-label="Scan look">
+              <button class="on" aria-pressed="true" data-val="original">Original</button>
+              <button aria-pressed="false" data-val="grayscale">Grayscale</button>
+              <button aria-pressed="false" data-val="bw">Sharp B&amp;W</button>
             </div>
           </div>
           <div class="g">
             <span class="lbl" style="margin:0">Photo page size</span>
-            <div class="seg" data-key="size">
-              <button class="on" data-val="auto">Fit image</button>
-              <button data-val="a4">A4</button>
-              <button data-val="letter">Letter</button>
+            <div class="seg" data-key="size" role="group" aria-label="Photo page size">
+              <button class="on" aria-pressed="true" data-val="auto">Fit image</button>
+              <button aria-pressed="false" data-val="a4">A4</button>
+              <button aria-pressed="false" data-val="letter">Letter</button>
             </div>
           </div>
           <div class="g">
             <span class="lbl" style="margin:0">Compress PDF <span class="sub">(flattens to images)</span></span>
-            <div class="seg" data-key="compress">
-              <button class="on" data-val="none">Off</button>
-              <button data-val="light">Light</button>
-              <button data-val="strong">Strong</button>
+            <div class="seg" data-key="compress" role="group" aria-label="Compress PDF">
+              <button class="on" aria-pressed="true" data-val="none">Off</button>
+              <button aria-pressed="false" data-val="light">Light</button>
+              <button aria-pressed="false" data-val="strong">Strong</button>
             </div>
           </div>
           <div class="g">
             <span class="lbl" style="margin:0">Export images as</span>
-            <div class="seg" data-key="imgfmt">
-              <button class="on" data-val="jpg">JPG</button>
-              <button data-val="png">PNG</button>
+            <div class="seg" data-key="imgfmt" role="group" aria-label="Export images as">
+              <button class="on" aria-pressed="true" data-val="jpg">JPG</button>
+              <button aria-pressed="false" data-val="png">PNG</button>
             </div>
           </div>
         </div>
@@ -172,7 +173,7 @@
         <button class="btn-ghost" id="saveSel" disabled>Save selected</button>
         <button class="btn-ghost" id="saveImg" disabled>Export images</button>
         <button class="btn-ghost" id="clearAll" hidden>Clear</button>
-        <span class="stat" id="stat"></span>
+        <span class="stat" id="stat" role="status"></span>
       </div>
     </main>
 
@@ -181,14 +182,14 @@
     <p class="more"><a href="privacy.html">Crisp privacy</a><a href="support.html">Support</a></p>
   </div>
 
-<footer class="site-foot"><span class="copy">© 2026 Aykiz Intelligence</span><nav aria-label="Footer"><a class="tc" href="/trust/"><span class="pill">Trust centre</span></a><a href="/security/">Security</a><a href="/ai/">AI policy</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><button class="mode" type="button" aria-label="Switch to cream theme" aria-pressed="false"><svg class="sun" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.200 7.700c2.500-.1 4.400 1.800 4.300 4.300-.1 2.400-2 4.300-4.500 4.300-2.400 0-4.300-2-4.200-4.500.1-2.300 1.900-4.100 4.700-4.200M12 2.300l.1 2.300M12.100 19.500l-.2 2.300M2.200 12.100l2.400-.2M19.400 11.900l2.400.2M5.200 5.100l1.700 1.600M17.300 17.200l1.500 1.700M18.900 5l-1.700 1.800M6.800 17.300l-1.700 1.600"/></svg><svg class="moon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.300 14.600c-1.300.6-2.600.8-4 .7-4.300-.4-7.300-3.900-7.100-8 .1-1.400.5-2.700 1.200-3.900-4 .9-6.900 4.300-7.100 8.500-.2 4.900 3.600 8.900 8.400 9.200 3.900.2 7.200-2.300 8.700-6.700z"/></svg></button></nav></footer>
+<footer class="site-foot"><span class="copy">© 2026 Aykiz Intelligence</span><nav aria-label="Footer"><a class="tc" href="/trust/"><span class="pill">Trust centre</span></a><a href="/security/">Security</a><a href="/ai/">AI policy</a><a href="/accessibility/">Accessibility</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><button class="mode" type="button" aria-label="Switch to cream theme" aria-pressed="false"><svg class="sun" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.200 7.700c2.500-.1 4.400 1.800 4.300 4.300-.1 2.400-2 4.300-4.500 4.300-2.400 0-4.300-2-4.200-4.500.1-2.300 1.900-4.100 4.700-4.200M12 2.300l.1 2.300M12.100 19.500l-.2 2.300M2.200 12.100l2.400-.2M19.400 11.900l2.400.2M5.200 5.100l1.700 1.600M17.300 17.200l1.500 1.700M18.900 5l-1.700 1.800M6.800 17.300l-1.700 1.600"/></svg><svg class="moon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.300 14.600c-1.300.6-2.600.8-4 .7-4.300-.4-7.300-3.900-7.100-8 .1-1.400.5-2.700 1.200-3.900-4 .9-6.900 4.300-7.100 8.500-.2 4.900 3.600 8.900 8.400 9.200 3.900.2 7.200-2.300 8.700-6.700z"/></svg></button></nav></footer>
 
   <!-- Sign modal -->
-  <div class="modal" id="signModal" hidden>
+  <div class="modal" id="signModal" role="dialog" aria-modal="true" aria-labelledby="signTitle" hidden>
     <div class="modalcard">
-      <h3>Sign</h3>
+      <h3 id="signTitle">Sign</h3>
       <p class="modalsub">Draw your signature, or upload an image of one. It is placed entirely on your device.</p>
-      <canvas id="sigPad" class="sigpad" width="600" height="220"></canvas>
+      <canvas id="sigPad" class="sigpad" aria-label="Signature drawing area" width="600" height="220"></canvas>
       <div class="modalrow">
         <button class="btn-ghost" id="sigClear">Clear</button>
         <label class="btn-ghost" for="sigFile">Upload image</label>
@@ -215,9 +216,9 @@
   </div>
 
   <!-- Crop modal -->
-  <div class="modal" id="cropModal" hidden>
+  <div class="modal" id="cropModal" role="dialog" aria-modal="true" aria-labelledby="cropTitle" hidden>
     <div class="modalcard">
-      <h3>Crop page</h3>
+      <h3 id="cropTitle">Crop page</h3>
       <p class="modalsub">Drag a box over the area to keep. The rest is trimmed on export.</p>
       <div class="cropstage" id="cropStage"></div>
       <div class="modalrow end">
@@ -230,7 +231,7 @@
 
   <script src="assets/pdf-lib.min.js"></script>
   <script src="assets/pdf.min.js"></script>
-  <script src="assets/crisp.js?v=20261207"></script>
+  <script src="assets/crisp.js?v=20261228"></script>
   <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "eebf402d4b0a4b1b8dcf055e594604f4"}'></script>
 </body>
 </html>

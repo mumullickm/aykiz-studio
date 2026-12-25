@@ -105,6 +105,7 @@
   </script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <header class="site-top"><a class="mark" href="/"><img class="dark" src="/assets/aykiz-intelligence-cream.svg" alt="Aykiz Intelligence" width="117" height="39" /><img class="cream" src="/assets/aykiz-intelligence.svg" alt="Aykiz Intelligence" width="117" height="39" loading="lazy" /></a></header>
   <div class="wrap">
 
@@ -113,82 +114,81 @@
       <p>A QR code generator. Also on the <a href="https://apps.apple.com/app/drafy-qr-code-generator/id6777504506">App Store</a>.</p>
     </section>
 
-    <main class="sheet">
+    <main class="sheet" id="main">
       <span class="cm1"></span><span class="cm2"></span>
 
       <div class="controls">
         <!-- type -->
         <div class="section">
           <span class="lbl">01 · Payload</span>
-          <div class="types">
-            <button class="typechip on" data-type="link">Link</button>
-            <button class="typechip" data-type="text">Text</button>
-            <button class="typechip" data-type="wifi">Wi-Fi</button>
-            <button class="typechip" data-type="email">Email</button>
-            <button class="typechip" data-type="sms">SMS</button>
-            <button class="typechip" data-type="phone">Phone</button>
-            <button class="typechip" data-type="geo">Geo</button>
-            <button class="typechip" data-type="vcard">Card</button>
+          <div class="types" role="group" aria-label="Payload type">
+            <button class="typechip on" data-type="link" aria-pressed="true">Link</button>
+            <button class="typechip" aria-pressed="false" data-type="text">Text</button>
+            <button class="typechip" aria-pressed="false" data-type="wifi">Wi-Fi</button>
+            <button class="typechip" aria-pressed="false" data-type="email">Email</button>
+            <button class="typechip" aria-pressed="false" data-type="sms">SMS</button>
+            <button class="typechip" aria-pressed="false" data-type="phone">Phone</button>
+            <button class="typechip" aria-pressed="false" data-type="geo">Geo</button>
+            <button class="typechip" aria-pressed="false" data-type="vcard">Card</button>
           </div>
         </div>
 
         <!-- fields -->
         <div class="section">
           <div class="fields" data-type="link">
-            <div class="f full"><label>URL</label><input type="url" data-field="url" placeholder="https://example.com" /></div>
+            <div class="f full"><label for="f1">URL</label><input id="f1" type="url" data-field="url" placeholder="https://example.com" /></div>
           </div>
 
           <div class="fields" data-type="text" hidden>
-            <div class="f full"><label>Text</label><textarea data-field="text" placeholder="Any text you like"></textarea></div>
+            <div class="f full"><label for="f2">Text</label><textarea id="f2" data-field="text" placeholder="Any text you like"></textarea></div>
           </div>
 
           <div class="fields" data-type="wifi" hidden>
-            <div class="f full"><label>Network name (SSID)</label><input type="text" data-field="ssid" placeholder="MyNetwork" /></div>
+            <div class="f full"><label for="f3">Network name (SSID)</label><input id="f3" type="text" data-field="ssid" placeholder="MyNetwork" /></div>
             <div class="row">
-              <div class="f"><label>Password</label><input type="text" data-field="pass" placeholder="password" /></div>
-              <div class="f"><label>Security</label>
-                <select data-field="auth"><option value="WPA">WPA / WPA2</option><option value="WEP">WEP</option><option value="nopass">None</option></select>
+              <div class="f"><label for="f4">Password</label><input id="f4" type="text" data-field="pass" placeholder="password" /></div>
+              <div class="f"><label for="f5">Security</label><select id="f5" data-field="auth"><option value="WPA">WPA / WPA2</option><option value="WEP">WEP</option><option value="nopass">None</option></select>
               </div>
             </div>
             <label class="check"><input type="checkbox" data-field="hidden" /> Hidden network</label>
           </div>
 
           <div class="fields" data-type="email" hidden>
-            <div class="f full"><label>To</label><input type="email" data-field="to" placeholder="name@example.com" /></div>
-            <div class="f full"><label>Subject</label><input type="text" data-field="subject" placeholder="Optional" /></div>
-            <div class="f full"><label>Body</label><textarea data-field="body" placeholder="Optional"></textarea></div>
+            <div class="f full"><label for="f6">To</label><input id="f6" type="email" data-field="to" placeholder="name@example.com" /></div>
+            <div class="f full"><label for="f7">Subject</label><input id="f7" type="text" data-field="subject" placeholder="Optional" /></div>
+            <div class="f full"><label for="f8">Body</label><textarea id="f8" data-field="body" placeholder="Optional"></textarea></div>
           </div>
 
           <div class="fields" data-type="sms" hidden>
-            <div class="f full"><label>Number</label><input type="tel" data-field="number" placeholder="+880..." /></div>
-            <div class="f full"><label>Message</label><textarea data-field="message" placeholder="Optional"></textarea></div>
+            <div class="f full"><label for="f9">Number</label><input id="f9" type="tel" data-field="number" placeholder="+880..." /></div>
+            <div class="f full"><label for="f10">Message</label><textarea id="f10" data-field="message" placeholder="Optional"></textarea></div>
           </div>
 
           <div class="fields" data-type="phone" hidden>
-            <div class="f full"><label>Number</label><input type="tel" data-field="number" placeholder="+880..." /></div>
+            <div class="f full"><label for="f11">Number</label><input id="f11" type="tel" data-field="number" placeholder="+880..." /></div>
           </div>
 
           <div class="fields" data-type="geo" hidden>
             <div class="row">
-              <div class="f"><label>Latitude</label><input type="text" data-field="lat" placeholder="23.8103" /></div>
-              <div class="f"><label>Longitude</label><input type="text" data-field="lng" placeholder="90.4125" /></div>
+              <div class="f"><label for="f12">Latitude</label><input id="f12" type="text" data-field="lat" placeholder="23.8103" /></div>
+              <div class="f"><label for="f13">Longitude</label><input id="f13" type="text" data-field="lng" placeholder="90.4125" /></div>
             </div>
           </div>
 
           <div class="fields" data-type="vcard" hidden>
             <div class="row">
-              <div class="f"><label>First name</label><input type="text" data-field="first" placeholder="Jane" /></div>
-              <div class="f"><label>Last name</label><input type="text" data-field="last" placeholder="Doe" /></div>
+              <div class="f"><label for="f14">First name</label><input id="f14" type="text" data-field="first" placeholder="Jane" /></div>
+              <div class="f"><label for="f15">Last name</label><input id="f15" type="text" data-field="last" placeholder="Doe" /></div>
             </div>
             <div class="row">
-              <div class="f"><label>Organisation</label><input type="text" data-field="org" placeholder="Aykiz Intelligence" /></div>
-              <div class="f"><label>Title</label><input type="text" data-field="title" placeholder="Founder" /></div>
+              <div class="f"><label for="f16">Organisation</label><input id="f16" type="text" data-field="org" placeholder="Aykiz Intelligence" /></div>
+              <div class="f"><label for="f17">Title</label><input id="f17" type="text" data-field="title" placeholder="Founder" /></div>
             </div>
             <div class="row">
-              <div class="f"><label>Phone</label><input type="tel" data-field="phone" placeholder="+880..." /></div>
-              <div class="f"><label>Email</label><input type="email" data-field="email" placeholder="name@example.com" /></div>
+              <div class="f"><label for="f18">Phone</label><input id="f18" type="tel" data-field="phone" placeholder="+880..." /></div>
+              <div class="f"><label for="f19">Email</label><input id="f19" type="email" data-field="email" placeholder="name@example.com" /></div>
             </div>
-            <div class="f full"><label>Website</label><input type="url" data-field="web" placeholder="https://..." /></div>
+            <div class="f full"><label for="f20">Website</label><input id="f20" type="url" data-field="web" placeholder="https://..." /></div>
           </div>
         </div>
 
@@ -208,25 +208,25 @@
           <div class="segrow">
             <div class="g">
               <span class="lbl" style="margin:0">Cells</span>
-              <div class="seg" data-key="cell">
-                <button class="on" data-val="square">Square</button>
-                <button data-val="round">Round</button>
+              <div class="seg" data-key="cell" role="group" aria-label="Cells">
+                <button class="on" aria-pressed="true" data-val="square">Square</button>
+                <button aria-pressed="false" data-val="round">Round</button>
               </div>
             </div>
             <div class="g">
               <span class="lbl" style="margin:0">Eyes</span>
-              <div class="seg" data-key="eye">
-                <button class="on" data-val="square">Square</button>
-                <button data-val="round">Round</button>
+              <div class="seg" data-key="eye" role="group" aria-label="Eyes">
+                <button class="on" aria-pressed="true" data-val="square">Square</button>
+                <button aria-pressed="false" data-val="round">Round</button>
               </div>
             </div>
             <div class="g">
               <span class="lbl" style="margin:0">Error correction</span>
-              <div class="seg" data-key="ecc">
-                <button data-val="L">L</button>
-                <button class="on" data-val="M">M</button>
-                <button data-val="Q">Q</button>
-                <button data-val="H">H</button>
+              <div class="seg" data-key="ecc" role="group" aria-label="Error correction">
+                <button aria-pressed="false" data-val="L">L</button>
+                <button class="on" aria-pressed="true" data-val="M">M</button>
+                <button aria-pressed="false" data-val="Q">Q</button>
+                <button aria-pressed="false" data-val="H">H</button>
               </div>
             </div>
           </div>
@@ -249,8 +249,8 @@
         <div class="stagewrap">
           <div id="stage"><div class="empty">Fill a field to draft a code.</div></div>
         </div>
-        <div id="contrast" hidden>LOW CONTRAST · MAY NOT SCAN</div>
-        <div id="meta">awaiting input</div>
+        <div id="contrast" role="status" hidden>LOW CONTRAST · MAY NOT SCAN</div>
+        <div id="meta" role="status">awaiting input</div>
         <div class="export">
           <button id="dl-png">Save PNG</button>
           <button id="dl-svg">Save SVG</button>
@@ -263,10 +263,10 @@
     <p class="more"><a href="privacy.html">Drafy privacy</a><a href="support.html">Support</a></p>
   </div>
 
-<footer class="site-foot"><span class="copy">© 2026 Aykiz Intelligence</span><nav aria-label="Footer"><a class="tc" href="/trust/"><span class="pill">Trust centre</span></a><a href="/security/">Security</a><a href="/ai/">AI policy</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><button class="mode" type="button" aria-label="Switch to cream theme" aria-pressed="false"><svg class="sun" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.200 7.700c2.500-.1 4.400 1.800 4.300 4.300-.1 2.400-2 4.300-4.500 4.300-2.400 0-4.300-2-4.200-4.500.1-2.300 1.900-4.100 4.700-4.200M12 2.300l.1 2.300M12.100 19.500l-.2 2.300M2.200 12.100l2.400-.2M19.400 11.900l2.400.2M5.200 5.100l1.700 1.600M17.300 17.200l1.500 1.700M18.900 5l-1.700 1.800M6.800 17.300l-1.700 1.600"/></svg><svg class="moon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.300 14.600c-1.300.6-2.600.8-4 .7-4.300-.4-7.300-3.900-7.100-8 .1-1.400.5-2.700 1.200-3.900-4 .9-6.900 4.300-7.100 8.500-.2 4.900 3.600 8.900 8.400 9.200 3.900.2 7.200-2.300 8.700-6.700z"/></svg></button></nav></footer>
+<footer class="site-foot"><span class="copy">© 2026 Aykiz Intelligence</span><nav aria-label="Footer"><a class="tc" href="/trust/"><span class="pill">Trust centre</span></a><a href="/security/">Security</a><a href="/ai/">AI policy</a><a href="/accessibility/">Accessibility</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><button class="mode" type="button" aria-label="Switch to cream theme" aria-pressed="false"><svg class="sun" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.200 7.700c2.500-.1 4.400 1.800 4.300 4.300-.1 2.400-2 4.300-4.500 4.300-2.400 0-4.300-2-4.200-4.500.1-2.300 1.900-4.100 4.700-4.200M12 2.300l.1 2.300M12.100 19.500l-.2 2.300M2.200 12.100l2.400-.2M19.400 11.900l2.400.2M5.200 5.100l1.700 1.600M17.300 17.200l1.500 1.700M18.900 5l-1.700 1.800M6.800 17.300l-1.700 1.600"/></svg><svg class="moon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.300 14.600c-1.300.6-2.600.8-4 .7-4.300-.4-7.300-3.900-7.100-8 .1-1.400.5-2.700 1.200-3.900-4 .9-6.900 4.300-7.100 8.500-.2 4.900 3.600 8.900 8.400 9.200 3.900.2 7.200-2.300 8.700-6.700z"/></svg></button></nav></footer>
 
   <script src="assets/qrcode.js"></script>
-  <script src="assets/drafy.js?v=20261206"></script>
+  <script src="assets/drafy.js?v=20261228"></script>
   <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "eebf402d4b0a4b1b8dcf055e594604f4"}'></script>
 </body>
 </html>

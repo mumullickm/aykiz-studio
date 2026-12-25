@@ -18,6 +18,7 @@
 
   /* ---- intake ---------------------------------------------------------- */
   drop.addEventListener('click', () => file.click());
+  drop.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); file.click(); } });
   file.addEventListener('change', e => { addFiles([...e.target.files]); file.value = ''; });
   ['dragenter', 'dragover'].forEach(ev => drop.addEventListener(ev, e => { e.preventDefault(); drop.classList.add('over'); }));
   ['dragleave', 'drop'].forEach(ev => drop.addEventListener(ev, e => { e.preventDefault(); if (ev === 'dragleave' && drop.contains(e.relatedTarget)) return; drop.classList.remove('over'); }));
@@ -107,7 +108,7 @@
   /* ---- options --------------------------------------------------------- */
   document.querySelectorAll('.seg').forEach(seg => seg.addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b) return;
-    seg.querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b));
+    seg.querySelectorAll('button').forEach(x => { x.classList.toggle('on', x === b); x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
     const k = seg.dataset.key, v = b.dataset.val;
     if (k === 'look') { look = v; render(); } else if (k === 'size') size = v; else if (k === 'compress') compress = v; else if (k === 'imgfmt') imgfmt = v;
   }));
