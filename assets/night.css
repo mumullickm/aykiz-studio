@@ -80,3 +80,9 @@ a:focus-visible{outline:2px solid var(--t-focus);outline-offset:4px;border-radiu
 .page h3+p{margin-top:6px}
 .page main .hof{font-weight:600;color:#F5C542}
 :root[data-theme=cream] .page main .hof{color:#17736B}
+.page .stores{list-style:none;padding:0;margin-top:20px;display:flex;flex-wrap:wrap;gap:12px}
+.page .stores li{margin:0}
+.sb{display:inline-flex;align-items:center;gap:9px;height:46px;padding:0 14px 0 12px;border-radius:8px;background:var(--t-ink);color:var(--t-ground);font-size:17px;font-weight:600;line-height:1.1;white-space:nowrap}
+.sb svg{flex:none}
+.sb small{display:block;font-size:10px;font-weight:500;letter-spacing:.01em;line-height:1.2}
+.page .credit{margin-top:14px;font-size:13px;line-height:1.5;color:var(--t-mute)}
