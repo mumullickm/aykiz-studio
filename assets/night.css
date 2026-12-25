@@ -78,3 +78,5 @@ a:focus-visible{outline:2px solid var(--t-focus);outline-offset:4px;border-radiu
 .page h3{font-weight:500;font-size:18px;line-height:1.35;color:var(--t-ink);margin-top:28px}
 .page main strong{color:var(--t-ink);font-weight:600}
 .page h3+p{margin-top:6px}
+.page main .hof{font-weight:600;color:#F5C542}
+:root[data-theme=cream] .page main .hof{color:#17736B}
