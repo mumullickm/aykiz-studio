@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>What we do not meet: our MVSP self-assessment · Aykiz Intelligence</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="description" content="Why we published the security controls we do not meet, and what the exercise found." />
+<meta name="theme-color" content="#0B0712" />
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-round.png" />
+<link rel="icon" href="/favicon.ico" sizes="48x48" />
+<link rel="apple-touch-icon" href="/assets/icon-512.png" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Aykiz Intelligence" />
+<meta property="og:url" content="https://aykizintelligence.com/notes/mvsp-self-assessment/" />
+<meta property="og:title" content="What we do not meet: our MVSP self-assessment · Aykiz Intelligence" />
+<meta property="og:description" content="Why we published the security controls we do not meet, and what the exercise found." />
+<meta property="og:image" content="https://aykizintelligence.com/assets/og-card.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="preload" href="/assets/fonts/aykiz-rounded.woff2" as="font" type="font/woff2" crossorigin />
+<script src="/assets/theme.js?v=20261226"></script>
+<link rel="stylesheet" href="/assets/shell.css?v=20261228" />
+<link rel="stylesheet" href="/assets/night.css?v=20261226" />
+<link rel="canonical" href="https://aykizintelligence.com/notes/mvsp-self-assessment/" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "@id": "https://aykizintelligence.com/notes/mvsp-self-assessment/#article",
+  "headline": "What we do not meet: our MVSP self-assessment",
+  "description": "Why we published the security controls we do not meet, and what the exercise found.",
+  "url": "https://aykizintelligence.com/notes/mvsp-self-assessment/",
+  "inLanguage": "en",
+  "datePublished": "2026-12-25",
+  "dateModified": "2026-12-25",
+  "author": {
+    "@id": "https://aykizintelligence.com/#organization"
+  },
+  "publisher": {
+    "@id": "https://aykizintelligence.com/#organization"
+  },
+  "isPartOf": {
+    "@id": "https://aykizintelligence.com/#website"
+  },
+  "mainEntityOfPage": "https://aykizintelligence.com/notes/mvsp-self-assessment/"
+}
+</script>
+</head>
+<body class="page">
+<a class="skip" href="#main">Skip to content</a>
+<canvas id="c" aria-hidden="true"></canvas>
+<header class="site-top"><a class="mark" href="/"><img class="dark" src="/assets/aykiz-intelligence-cream.svg" alt="Aykiz Intelligence" width="117" height="39" /><img class="cream" src="/assets/aykiz-intelligence.svg" alt="Aykiz Intelligence" width="117" height="39" loading="lazy" /></a></header>
+<main id="main">
+<p class="when"><a href="/notes/">Notes</a></p>
+<h1>What we do not meet: our MVSP self-assessment</h1>
+<p class="when">25 December 2026. For: aykizintelligence.com and the three tools on it.</p>
+<p><strong>The result.</strong> Of the 25 controls in Minimum Viable Secure Product, we meet 7, partly meet 7 and do not meet 6. The other 5 do not apply to a website without accounts. We published all of it, including the six.</p>
+<h2>Why publish the misses</h2>
+<p>MVSP is a public list of security controls for software products. It has no badge and no auditor. A self-assessment is only worth reading if it is willing to say no.</p>
+<p>A page that claims every control is met tells a careful reader nothing. A page that says "no security company has run a penetration test of this website" tells them we know what the control asks for and that we are not pretending.</p>
+<h2>What we do not meet</h2>
+<ul class="plain">
+<li>No paid penetration test. The tests on our trust centre are public automated tests.</li>
+<li>No formal security training programme.</li>
+<li>No written promise to notify people within 72 hours of a breach.</li>
+<li>No data flow diagram.</li>
+<li>No yearly assessment of the companies that host the site.</li>
+<li>No written, tested recovery plan.</li>
+</ul>
+<p>Four of these cost time and no money.</p>
+<h2>What the exercise found</h2>
+<p>Two controls could not be answered from memory, so we went and looked.</p>
+<p>The first was about libraries. One of our tools, Crisp, bundled an old version of the PDF library it uses to read files. That version has a publicly known vulnerability. The safeguard its authors published for that issue was already switched on in our code, so the known route was closed. But the library was old, and we had not noticed.</p>
+<p>We updated it the same day, from version 3.11.174 to 6.5.438, and tested it on the live page: add a file, see the previews, save a PDF. An audit of the new version lists no known vulnerabilities.</p>
+<p>The second was about how the tools write text back into the page. They are plain JavaScript with no framework to escape output for us. Our own code escapes it. Nobody outside has audited that, so the answer is "partly".</p>
+<h2>What we would tell another small company</h2>
+<ul class="plain">
+<li>Answer each control from evidence, not from confidence. The two rows we could not answer were the two that needed work.</li>
+<li>"Does not apply" is a real answer. A site with no accounts has no password policy.</li>
+<li>Say "self-assessed". Never "compliant" or "certified".</li>
+<li>Put a date on it and repeat it every year.</li>
+</ul>
+<h2>Check it yourself</h2>
+<p>The full table is on our <a href="/mvsp/">MVSP page</a>, with each control and the reason for its answer.</p>
+</main>
+<footer class="site-foot"><span class="copy">© 2026 Aykiz Intelligence</span><nav aria-label="Footer"><a class="tc" href="/trust/"><span class="pill">Trust centre</span></a><a href="/working-with-us/">Working with us</a><a href="/security/">Security</a><a href="/ai/">AI policy</a><a href="/accessibility/">Accessibility</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><button class="mode" type="button" aria-label="Switch to cream theme" aria-pressed="false"><svg class="sun" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.200 7.700c2.500-.1 4.400 1.800 4.300 4.300-.1 2.400-2 4.300-4.500 4.300-2.400 0-4.300-2-4.200-4.500.1-2.300 1.900-4.100 4.700-4.200M12 2.300l.1 2.300M12.100 19.500l-.2 2.300M2.200 12.100l2.400-.2M19.400 11.900l2.400.2M5.200 5.100l1.700 1.600M17.300 17.200l1.500 1.700M18.900 5l-1.700 1.800M6.800 17.300l-1.700 1.600"/></svg><svg class="moon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.300 14.600c-1.300.6-2.600.8-4 .7-4.300-.4-7.300-3.900-7.100-8 .1-1.400.5-2.700 1.200-3.900-4 .9-6.900 4.300-7.100 8.500-.2 4.900 3.600 8.900 8.400 9.200 3.900.2 7.200-2.300 8.700-6.700z"/></svg></button></nav></footer>
+<script src="/assets/moon-data.js?v=20261225"></script>
+<script src="/assets/moon-dots.js?v=20261227"></script>
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "eebf402d4b0a4b1b8dcf055e594604f4"}'></script>
+</body>
+</html>

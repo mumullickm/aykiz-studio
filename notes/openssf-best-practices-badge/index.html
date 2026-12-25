@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>The OpenSSF Best Practices badge: five gaps, one day · Aykiz Intelligence</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="description" content="The five gaps between an open source project and a passing badge, and how we closed them." />
+<meta name="theme-color" content="#0B0712" />
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-round.png" />
+<link rel="icon" href="/favicon.ico" sizes="48x48" />
+<link rel="apple-touch-icon" href="/assets/icon-512.png" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Aykiz Intelligence" />
+<meta property="og:url" content="https://aykizintelligence.com/notes/openssf-best-practices-badge/" />
+<meta property="og:title" content="The OpenSSF Best Practices badge: five gaps, one day · Aykiz Intelligence" />
+<meta property="og:description" content="The five gaps between an open source project and a passing badge, and how we closed them." />
+<meta property="og:image" content="https://aykizintelligence.com/assets/og-card.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="preload" href="/assets/fonts/aykiz-rounded.woff2" as="font" type="font/woff2" crossorigin />
+<script src="/assets/theme.js?v=20261226"></script>
+<link rel="stylesheet" href="/assets/shell.css?v=20261228" />
+<link rel="stylesheet" href="/assets/night.css?v=20261226" />
+<link rel="canonical" href="https://aykizintelligence.com/notes/openssf-best-practices-badge/" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "@id": "https://aykizintelligence.com/notes/openssf-best-practices-badge/#article",
+  "headline": "The OpenSSF Best Practices badge: five gaps, one day",
+  "description": "The five gaps between an open source project and a passing badge, and how we closed them.",
+  "url": "https://aykizintelligence.com/notes/openssf-best-practices-badge/",
+  "inLanguage": "en",
+  "datePublished": "2026-12-25",
+  "dateModified": "2026-12-25",
+  "author": {
+    "@id": "https://aykizintelligence.com/#organization"
+  },
+  "publisher": {
+    "@id": "https://aykizintelligence.com/#organization"
+  },
+  "isPartOf": {
+    "@id": "https://aykizintelligence.com/#website"
+  },
+  "mainEntityOfPage": "https://aykizintelligence.com/notes/openssf-best-practices-badge/"
+}
+</script>
+</head>
+<body class="page">
+<a class="skip" href="#main">Skip to content</a>
+<canvas id="c" aria-hidden="true"></canvas>
+<header class="site-top"><a class="mark" href="/"><img class="dark" src="/assets/aykiz-intelligence-cream.svg" alt="Aykiz Intelligence" width="117" height="39" /><img class="cream" src="/assets/aykiz-intelligence.svg" alt="Aykiz Intelligence" width="117" height="39" loading="lazy" /></a></header>
+<main id="main">
+<p class="when"><a href="/notes/">Notes</a></p>
+<h1>The OpenSSF Best Practices badge: five gaps, one day</h1>
+<p class="when">25 December 2026. For: wasilah-mcp, our open source server for prayer times, Qibla, Hijri dates and related data.</p>
+<p><strong>The result.</strong> The project went from five unmet required criteria to a passing badge in one day. Every answer and its evidence is public on the badge entry.</p>
+<h2>The five gaps</h2>
+<p>We read the criteria before signing in. Five required ones were not met.</p>
+<ul class="plain">
+<li><strong>How to give feedback.</strong> The README said how to run the project, not how to report a bug or contribute.</li>
+<li><strong>A contribution process.</strong> There was no CONTRIBUTING file.</li>
+<li><strong>A way to report vulnerabilities.</strong> There was no security policy, and private reporting was switched off.</li>
+<li><strong>Static analysis.</strong> No code scanning ran on the repository.</li>
+<li><strong>A known vulnerability open for more than 60 days.</strong> One alert, in a development tool, had been open for 63 days.</li>
+</ul>
+<h2>The fixes</h2>
+<ul class="plain">
+<li>A short "Feedback and contributing" section in the README.</li>
+<li>A CONTRIBUTING file that says how to send a change and what it needs to be accepted: tests pass, results stay in step with the app, no new runtime dependencies.</li>
+<li>A SECURITY file with two private channels, and GitHub's private vulnerability reporting switched on.</li>
+<li>A CodeQL workflow that runs on every push, on every pull request and once a week. Its first run found nothing.</li>
+<li>The development tool updated, which closed the alert. The tests still passed.</li>
+</ul>
+<p>All five went in as one commit.</p>
+<h2>The gap we had missed</h2>
+<p>Signing in showed a sixth problem. The criteria ask for release notes, and the project had never had a release. It had a version number in two files and no tag.</p>
+<p>We could have answered "not applicable". We published a real release instead, v1.4.0, with notes written from the commit history. Then the answer was simply yes.</p>
+<h2>What surprised us</h2>
+<p>A badge needs every criterion answered, including the ones marked "suggested". An honest "no" is accepted. A blank is not. So the public entry shows four things we do not do yet: run the tests in continuous integration, dynamic analysis, strict linter warnings, and assertions during dynamic analysis.</p>
+<p>Two answers are the developer's own statement: knowing secure design, and knowing the common kinds of vulnerabilities. Only the developer can give those.</p>
+<h2>What we would tell another small project</h2>
+<ul class="plain">
+<li>Read the criteria before you create the entry. The entry is public, with its percentage, from the first minute.</li>
+<li>Fix the repository first. Then every answer can point at a file.</li>
+<li>Publish a release. It is quick, and it is the honest answer.</li>
+<li>Leave the "no" answers visible.</li>
+</ul>
+<h2>Check it yourself</h2>
+<p>The badge is on our <a href="/trust/">trust centre</a> and links to <a href="https://www.bestpractices.dev/en/projects/18694/passing" target="_blank" rel="noopener">the entry</a>.</p>
+</main>
+<footer class="site-foot"><span class="copy">© 2026 Aykiz Intelligence</span><nav aria-label="Footer"><a class="tc" href="/trust/"><span class="pill">Trust centre</span></a><a href="/working-with-us/">Working with us</a><a href="/security/">Security</a><a href="/ai/">AI policy</a><a href="/accessibility/">Accessibility</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><button class="mode" type="button" aria-label="Switch to cream theme" aria-pressed="false"><svg class="sun" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.200 7.700c2.500-.1 4.400 1.800 4.300 4.300-.1 2.400-2 4.300-4.500 4.300-2.400 0-4.300-2-4.200-4.500.1-2.300 1.900-4.100 4.700-4.200M12 2.300l.1 2.300M12.100 19.500l-.2 2.300M2.200 12.100l2.400-.2M19.400 11.900l2.400.2M5.200 5.100l1.700 1.600M17.300 17.200l1.500 1.700M18.900 5l-1.700 1.800M6.800 17.300l-1.700 1.600"/></svg><svg class="moon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.300 14.600c-1.300.6-2.600.8-4 .7-4.300-.4-7.300-3.900-7.100-8 .1-1.400.5-2.700 1.200-3.900-4 .9-6.900 4.300-7.100 8.500-.2 4.900 3.600 8.900 8.400 9.200 3.900.2 7.200-2.300 8.700-6.700z"/></svg></button></nav></footer>
+<script src="/assets/moon-data.js?v=20261225"></script>
+<script src="/assets/moon-dots.js?v=20261227"></script>
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "eebf402d4b0a4b1b8dcf055e594604f4"}'></script>
+</body>
+</html>

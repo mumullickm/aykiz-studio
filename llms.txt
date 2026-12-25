@@ -22,6 +22,11 @@ Overview: [Products](https://aykizintelligence.com/#products).
 - [Accessibility](https://aykizintelligence.com/accessibility/): what works on this website today, what does not yet, and how to tell us.
 - [MVSP self-assessment](https://aykizintelligence.com/mvsp/): our own check against the Minimum Viable Secure Product controls, with what we meet and what we do not. Not a certification.
 - [Working with us](https://aykizintelligence.com/working-with-us/): what we build, how a project runs (written scope, price and timeline first; staged delivery; handover of code, documentation and access), the baseline every project gets, what you can check before writing to us, and what we do not claim. Start at hello@aykizintelligence.com.
+- [Notes](https://aykizintelligence.com/notes/): short engineering notes: what we did, what it cost, and what we got wrong.
+- [We removed Google Analytics to get to zero trackers](https://aykizintelligence.com/notes/removing-google-analytics/): how the website went from one ad tracker to none on Blacklight.
+- [What we do not meet: our MVSP self-assessment](https://aykizintelligence.com/notes/mvsp-self-assessment/): why we published the controls we do not meet, and what the exercise found.
+- [The OpenSSF Best Practices badge: five gaps, one day](https://aykizintelligence.com/notes/openssf-best-practices-badge/): the five gaps between an open source project and a passing badge.
+- [100% on internet.nl with a static website](https://aykizintelligence.com/notes/internet-nl-100-percent/): what is in place behind the score, and why email stops at 97%.
 - [Trust centre](https://aykizintelligence.com/trust/): independent security checks of this website.
 - [Security](https://aykizintelligence.com/security/): how to report a security problem.
 
