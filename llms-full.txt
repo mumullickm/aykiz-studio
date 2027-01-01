@@ -1,6 +1,6 @@
 # Aykiz Intelligence: full content for language models
 
-> Aykiz Intelligence is a software company in Dhaka. It makes operating systems, enterprise software, AI systems, SaaS platforms, ERPs, apps and websites. Its products are ayroam, sndbox, Wasilah, Hirra, Misbah, Verbatim, Crisp, Drafy and aylight. Below is the full text of the Hirra cat care guide.
+> Aykiz Intelligence is a software company in Dhaka. It makes operating systems, enterprise software, AI systems, SaaS platforms, ERPs, apps and websites. Its products are ayroam, sndbox, Wasilah, Hirra, Misbah, Verbatim, Crisp, Drafy and aylight. Below is the full text of the Hirra cat care guide, the trust centre, the security page and the AI policy.
 
 ---
 
@@ -12,7 +12,7 @@ Source: https://aykizintelligence.com/hirra/guide/are-essential-oils-safe-for-ca
 
 # Are essential oils and diffusers safe for cats?
 
-Reviewed 2026-07-16 · Not a substitute for veterinary advice
+Updated 2026-07-16. Not a substitute for veterinary care.
 Toxic, use extreme caution
 
 Short answer
@@ -57,6 +57,13 @@ Because cats process oils so poorly, there is no essential oil that is reliably 
 
 Use them sparingly and with ventilation. Watch the cat for coughing or drooling, and stop if you see it. Never apply any scented product to a cat.
 
+## Sources
+
+This guide draws on the following veterinary references:
+
+- [Cornell Feline Health Center: Poisons](https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/poisons)
+- [International Cat Care: Cats and Poisons](https://icatcare.org/articles/cats-and-poisons)
+
 ## Related guides
 Are lilies poisonous to cats?Household safety
 Human foods and medicines that are dangerous for catsFood safety
@@ -72,7 +79,7 @@ Source: https://aykizintelligence.com/hirra/guide/are-lilies-poisonous-to-cats/
 
 # Are lilies poisonous to cats?
 
-Reviewed 2026-07-16 · Not a substitute for veterinary advice
+Updated 2026-07-16. Not a substitute for veterinary care.
 Deadly, a true emergency
 
 Short answer
@@ -120,6 +127,14 @@ Yes, the vase water from true lilies is toxic. Call an emergency vet right away.
 
 No true lily is safe. Some look-alikes named lily are less dangerous, but because misidentification is easy and true lilies are deadly, the safe rule is to keep all lilies out of a cat's home.
 
+## Sources
+
+This guide draws on the following veterinary references:
+
+- [International Cat Care: Lily Poisoning in Cats](https://icatcare.org/articles/lily-poisoning-in-cats)
+- [Cornell Feline Health Center: Poisons](https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/poisons)
+- [International Cat Care: Poisonous Plants](https://icatcare.org/articles/poisonous-plants)
+
 ## Related guides
 Are essential oils and diffusers safe for cats?Household safety
 Why is my cat drinking so much water?Symptoms
@@ -135,7 +150,7 @@ Source: https://aykizintelligence.com/hirra/guide/cat-breathing-fast-what-to-do/
 
 # My cat is breathing fast. Is it an emergency?
 
-Reviewed 2026-07-16 · Not a substitute for veterinary advice
+Updated 2026-07-16. Not a substitute for veterinary care.
 Can be an emergency
 
 Short answer
@@ -180,6 +195,13 @@ Brief fast breathing right after hard play or in heat can be normal if it settle
 
 While the cat is asleep or fully settled and not purring, count each rise of the chest for 30 seconds and double it. Hirra Plus includes a guided breathing-rate counter for this.
 
+## Sources
+
+This guide draws on the following veterinary references:
+
+- [MSD Veterinary Manual: Lung and Airway Disorders of Cats](https://www.msdvetmanual.com/cat-owners/lung-and-airway-disorders-of-cats/introduction-to-lung-and-airway-disorders-of-cats)
+- [International Cat Care: Asthma and Chronic Bronchitis in Cats](https://icatcare.org/articles/asthma-and-chronic-bronchitis-in-cats)
+
 ## Related guides
 My cat is not eating. What should I do?Symptoms
 Why is my cat drinking so much water?Symptoms
@@ -195,7 +217,7 @@ Source: https://aykizintelligence.com/hirra/guide/cat-losing-weight-but-still-ea
 
 # My cat is losing weight but still eating. Why?
 
-Reviewed 2026-07-16 · Not a substitute for veterinary advice
+Updated 2026-07-16. Not a substitute for veterinary care.
 Worth a vet's attention
 
 Short answer
@@ -231,6 +253,14 @@ Because cats are small, even losing a few percent of body weight can matter. A s
 
 Yes. Weigh yourself holding the cat, then subtract your own weight, or use a pet or baby scale. Tracking it over time is what reveals the trend. Hirra records weight and flags a concerning drift automatically.
 
+## Sources
+
+This guide draws on the following veterinary references:
+
+- [Cornell Feline Health Center: Hyperthyroidism in Cats](https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/hyperthyroidism-cats)
+- [Cornell Feline Health Center: Feline Diabetes](https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/feline-diabetes)
+- [Cornell Feline Health Center: Chronic Kidney Disease](https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/chronic-kidney-disease)
+
 ## Related guides
 Why is my cat drinking so much water?Symptoms
 My cat is not eating. What should I do?Symptoms
@@ -246,7 +276,7 @@ Source: https://aykizintelligence.com/hirra/guide/cat-not-eating-what-to-do/
 
 # My cat is not eating. What should I do?
 
-Reviewed 2026-07-16 · Not a substitute for veterinary advice
+Updated 2026-07-16. Not a substitute for veterinary care.
 Do not wait it out
 
 Short answer
@@ -283,6 +313,13 @@ Not long. A cat that eats little or nothing for about 24 hours should see a vet,
 
 A lasting drop in appetite still matters, particularly with weight loss or other changes. Track it and mention it to your vet.
 
+## Sources
+
+This guide draws on the following veterinary references:
+
+- [Cornell Feline Health Center: Hepatic Lipidosis](https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/hepatic-lipidosis)
+- [AAHA/AAFP Feline Life Stage Guidelines (2021)](https://www.aaha.org/resources/2021-aaha-aafp-feline-life-stage-guidelines/)
+
 ## Related guides
 Why is my cat drinking so much water?Symptoms
 My cat is losing weight but still eating. Why?Symptoms
@@ -298,7 +335,7 @@ Source: https://aykizintelligence.com/hirra/guide/cat-peeing-outside-litter-box/
 
 # Why is my cat peeing outside the litter box?
 
-Reviewed 2026-07-16 · Not a substitute for veterinary advice
+Updated 2026-07-16. Not a substitute for veterinary care.
 Can signal an emergency
 
 Short answer
@@ -346,6 +383,13 @@ Treat it as a life-threatening emergency and go to an emergency vet immediately.
 
 One per cat plus one extra, in quiet, easy-to-reach spots, kept clean. Too few or dirty boxes is a common cause of accidents.
 
+## Sources
+
+This guide draws on the following veterinary references:
+
+- [Cornell Feline Health Center: Feline Lower Urinary Tract Disease](https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/feline-lower-urinary-tract-disease)
+- [Cornell Feline Health Center: Chronic Kidney Disease](https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/chronic-kidney-disease)
+
 ## Related guides
 Why is my cat drinking so much water?Symptoms
 My cat is not eating. What should I do?Symptoms
@@ -361,7 +405,7 @@ Source: https://aykizintelligence.com/hirra/guide/cat-vaccination-schedule/
 
 # What vaccinations does my cat need?
 
-Reviewed 2026-07-16 · Not a substitute for veterinary advice
+Updated 2026-07-16. Not a substitute for veterinary care.
 Good to know
 
 Short answer
@@ -416,7 +460,7 @@ Source: https://aykizintelligence.com/hirra/guide/cat-vomiting-causes/
 
 # Why is my cat vomiting?
 
-Reviewed 2026-07-16 · Not a substitute for veterinary advice
+Updated 2026-07-16. Not a substitute for veterinary care.
 Depends how often
 
 Short answer
@@ -456,6 +500,14 @@ An occasional hairball can be normal, but frequent hairballs or vomiting more th
 
 A single vomit in a bright, eating, playing cat is often minor. Watch for more vomiting, lethargy, or loss of appetite, and call a vet if any appear.
 
+## Sources
+
+This guide draws on the following veterinary references:
+
+- [Cornell Feline Health Center: Vomiting](https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/vomiting)
+- [Cornell Feline Health Center: Hyperthyroidism in Cats](https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/hyperthyroidism-cats)
+- [Cornell Feline Health Center: Chronic Kidney Disease](https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/chronic-kidney-disease)
+
 ## Related guides
 My cat is not eating. What should I do?Symptoms
 Why is my cat peeing outside the litter box?Symptoms
@@ -471,7 +523,7 @@ Source: https://aykizintelligence.com/hirra/guide/early-signs-of-kidney-disease-
 
 # Early signs of kidney disease in cats
 
-Reviewed 2026-07-16 · Not a substitute for veterinary advice
+Updated 2026-07-16. Not a substitute for veterinary care.
 Catch it early
 
 Short answer
@@ -521,6 +573,13 @@ No. Increased thirst can also point to diabetes or an overactive thyroid, among 
 
 Chronic kidney disease cannot be reversed, but it can be managed well for a long time, especially when caught early with diet and care. That is why noticing the first signs matters so much.
 
+## Sources
+
+This guide draws on the following veterinary references:
+
+- [Cornell Feline Health Center: Chronic Kidney Disease](https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/chronic-kidney-disease)
+- [AAHA/AAFP Feline Life Stage Guidelines (2021)](https://www.aaha.org/resources/2021-aaha-aafp-feline-life-stage-guidelines/)
+
 ## Related guides
 Why is my cat drinking so much water?Symptoms
 My cat is losing weight but still eating. Why?Symptoms
@@ -536,7 +595,7 @@ Source: https://aykizintelligence.com/hirra/guide/how-often-should-a-cat-see-a-v
 
 # How often should a cat see the vet?
 
-Reviewed 2026-07-16 · Not a substitute for veterinary advice
+Updated 2026-07-16. Not a substitute for veterinary care.
 Good to know
 
 Short answer
@@ -583,7 +642,7 @@ Source: https://aykizintelligence.com/hirra/guide/how-to-count-cat-breathing-rat
 
 # How to count your cat's resting breathing rate
 
-Reviewed 2026-07-16 · Not a substitute for veterinary advice
+Updated 2026-07-16. Not a substitute for veterinary care.
 A useful home check
 
 Short answer
@@ -632,6 +691,13 @@ Brief fast or irregular breathing during dreaming sleep can be normal. What matt
 
 For a healthy cat, occasionally, to know its normal. For a cat with a known heart or breathing condition, follow your vet's advice, which is often once or twice a day.
 
+## Sources
+
+This guide draws on the following veterinary references:
+
+- [MSD Veterinary Manual: Lung and Airway Disorders of Cats](https://www.msdvetmanual.com/cat-owners/lung-and-airway-disorders-of-cats/introduction-to-lung-and-airway-disorders-of-cats)
+- [International Cat Care: Asthma and Chronic Bronchitis in Cats](https://icatcare.org/articles/asthma-and-chronic-bronchitis-in-cats)
+
 ## Related guides
 My cat is breathing fast. Is it an emergency?Symptoms
 Early signs your cat is sickSymptoms
@@ -647,7 +713,7 @@ Source: https://aykizintelligence.com/hirra/guide/is-chocolate-safe-for-cats/
 
 # Is chocolate safe for cats?
 
-Reviewed 2026-07-16 · Not a substitute for veterinary advice
+Updated 2026-07-16. Not a substitute for veterinary care.
 Toxic, never safe
 
 Short answer
@@ -697,6 +763,14 @@ Signs can take hours to show. Call a vet with the type and amount so they can te
 
 Yes. Cocoa powder is one of the most concentrated forms of theobromine. Milky chocolate drinks also add dairy, which most cats cannot digest well.
 
+## Sources
+
+This guide draws on the following veterinary references:
+
+- [MSD Veterinary Manual: Chocolate Toxicosis in Animals](https://www.msdvetmanual.com/toxicology/food-hazards/chocolate-toxicosis-in-animals)
+- [Cornell Feline Health Center: Poisons](https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/poisons)
+- [International Cat Care: Cats and Poisons](https://icatcare.org/articles/cats-and-poisons)
+
 ## Related guides
 Human foods and medicines that are dangerous for catsFood safety
 What human foods are safe for cats?Food safety
@@ -712,7 +786,7 @@ Source: https://aykizintelligence.com/hirra/guide/is-grapes-and-raisins-safe-for
 
 # Are grapes and raisins safe for cats?
 
-Reviewed 2026-07-16 · Not a substitute for veterinary advice
+Updated 2026-07-16. Not a substitute for veterinary care.
 Treat as an emergency
 
 Short answer
@@ -750,6 +824,14 @@ There is no known safe amount. The reaction is unpredictable, so any amount is t
 
 Call a vet anyway. Early action to protect the kidneys is far more effective than waiting for signs, which may mean damage has already begun.
 
+## Sources
+
+This guide draws on the following veterinary references:
+
+- [MSD Veterinary Manual: Grape, Raisin, and Tamarind Toxicosis](https://www.msdvetmanual.com/toxicology/food-hazards/grape-raisin-and-tamarind-vitis-spp-tamarindus-spp-toxicosis-in-dogs)
+- [Cornell Feline Health Center: Poisons](https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/poisons)
+- [MSD Veterinary Manual: Food Hazards in Pets](https://www.msdvetmanual.com/special-pet-topics/poisoning/food-hazards)
+
 ## Related guides
 Why is my cat drinking so much water?Symptoms
 Is chocolate safe for cats?Food safety
@@ -765,7 +847,7 @@ Source: https://aykizintelligence.com/hirra/guide/is-milk-and-dairy-safe-for-cat
 
 # Is milk safe for cats?
 
-Reviewed 2026-07-16 · Not a substitute for veterinary advice
+Updated 2026-07-16. Not a substitute for veterinary care.
 Best avoided
 
 Short answer
@@ -816,7 +898,7 @@ Source: https://aykizintelligence.com/hirra/guide/is-onion-and-garlic-safe-for-c
 
 # Are onions and garlic safe for cats?
 
-Reviewed 2026-07-16 · Not a substitute for veterinary advice
+Updated 2026-07-16. Not a substitute for veterinary care.
 Toxic, never safe
 
 Short answer
@@ -869,6 +951,14 @@ No. Cooking does not break down the toxic compounds. Cooked, raw, or powdered, t
 
 Garlic is not a safe or effective flea treatment for cats and can cause the anaemia described above. Use a vet-recommended flea product instead.
 
+## Sources
+
+This guide draws on the following veterinary references:
+
+- [MSD Veterinary Manual: Garlic and Onion (Allium spp) Toxicosis in Animals](https://www.msdvetmanual.com/toxicology/food-hazards/garlic-and-onion-allium-spp-toxicosis-in-animals)
+- [Cornell Feline Health Center: Poisons](https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/poisons)
+- [MSD Veterinary Manual: Food Hazards in Pets](https://www.msdvetmanual.com/special-pet-topics/poisoning/food-hazards)
+
 ## Related guides
 What human foods are safe for cats?Food safety
 Is chocolate safe for cats?Food safety
@@ -884,7 +974,7 @@ Source: https://aykizintelligence.com/hirra/guide/is-tuna-safe-for-cats/
 
 # Is tuna safe for cats?
 
-Reviewed 2026-07-16 · Not a substitute for veterinary advice
+Updated 2026-07-16. Not a substitute for veterinary care.
 Occasional treat only
 
 Short answer
@@ -934,7 +1024,7 @@ Source: https://aykizintelligence.com/hirra/guide/is-xylitol-and-human-food-safe
 
 # Human foods and medicines that are dangerous for cats
 
-Reviewed 2026-07-16 · Not a substitute for veterinary advice
+Updated 2026-07-16. Not a substitute for veterinary care.
 Several are emergencies
 
 Short answer
@@ -972,6 +1062,14 @@ Xylitol can cause a rapid, dangerous drop in blood sugar and liver damage. It hi
 
 No, never. Paracetamol is extremely toxic to cats and even one tablet can be fatal. Only a vet can prescribe safe pain relief for a cat.
 
+## Sources
+
+This guide draws on the following veterinary references:
+
+- [MSD Veterinary Manual: Xylitol Toxicosis](https://www.msdvetmanual.com/toxicology/food-hazards/xylitol-toxicosis-in-dogs)
+- [MSD Veterinary Manual: Food Hazards in Pets](https://www.msdvetmanual.com/special-pet-topics/poisoning/food-hazards)
+- [Cornell Feline Health Center: Poisons](https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/poisons)
+
 ## Related guides
 Is chocolate safe for cats?Food safety
 Are grapes and raisins safe for cats?Food safety
@@ -987,7 +1085,7 @@ Source: https://aykizintelligence.com/hirra/guide/safe-human-foods-for-cats/
 
 # What human foods are safe for cats?
 
-Reviewed 2026-07-16 · Not a substitute for veterinary advice
+Updated 2026-07-16. Not a substitute for veterinary care.
 Safe in small amounts
 
 Short answer
@@ -1042,7 +1140,7 @@ Source: https://aykizintelligence.com/hirra/guide/signs-your-cat-is-sick/
 
 # Early signs your cat is sick
 
-Reviewed 2026-07-16 · Not a substitute for veterinary advice
+Updated 2026-07-16. Not a substitute for veterinary care.
 Know the early signs
 
 Short answer
@@ -1105,6 +1203,14 @@ A few seconds a day on appetite, water, litter, and energy, plus a weigh-in abou
 
 The two quiet ones: slow weight loss, which is invisible day to day without a scale, and drinking a little more water, which is an early sign of kidney disease and diabetes. Both are easy to catch once you are tracking them.
 
+## Sources
+
+This guide draws on the following veterinary references:
+
+- [Cornell Feline Health Center: Chronic Kidney Disease](https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/chronic-kidney-disease)
+- [Cornell Feline Health Center: Feline Diabetes](https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/feline-diabetes)
+- [AAHA/AAFP Feline Life Stage Guidelines (2021)](https://www.aaha.org/resources/2021-aaha-aafp-feline-life-stage-guidelines/)
+
 ## Related guides
 My cat is losing weight but still eating. Why?Symptoms
 Why is my cat drinking so much water?Symptoms
@@ -1120,7 +1226,7 @@ Source: https://aykizintelligence.com/hirra/guide/what-to-feed-a-kitten/
 
 # What should I feed a kitten?
 
-Reviewed 2026-07-16 · Not a substitute for veterinary advice
+Updated 2026-07-16. Not a substitute for veterinary care.
 Good to know
 
 Short answer
@@ -1176,7 +1282,7 @@ Source: https://aykizintelligence.com/hirra/guide/why-is-my-cat-drinking-so-much
 
 # Why is my cat drinking so much water?
 
-Reviewed 2026-07-16 · Not a substitute for veterinary advice
+Updated 2026-07-16. Not a substitute for veterinary care.
 Worth a vet's attention
 
 Short answer
@@ -1218,7 +1324,267 @@ Not always, hot weather, dry food, or a salty treat can raise it briefly. A last
 
 Yes, and it helps a vet a lot. Noting water, appetite, litter, and weight over time reveals drift you would miss day to day. Hirra does this in a five-second daily check-in and flags the patterns that matter.
 
+## Sources
+
+This guide draws on the following veterinary references:
+
+- [Cornell Feline Health Center: Chronic Kidney Disease](https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/chronic-kidney-disease)
+- [Cornell Feline Health Center: Feline Diabetes](https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/feline-diabetes)
+- [Cornell Feline Health Center: Hyperthyroidism in Cats](https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/hyperthyroidism-cats)
+
 ## Related guides
 My cat is not eating. What should I do?Symptoms
 My cat is losing weight but still eating. Why?Symptoms
 Are grapes and raisins safe for cats?Food safety
+
+---
+
+Source: https://aykizintelligence.com/trust/
+
+> Aykiz Intelligence is a licensed software development company. Independent security checks of this website, each linked to the live public result.
+
+# Trust centre
+
+Aykiz Intelligence is a licensed software development company.
+
+Checked on 25 December 2026
+
+## Tested by independent public checks
+
+- Qualys
+- Snyk
+- Google
+- Sucuri
+- Verisign
+- VirusTotal
+- Norton
+
+## On the public record
+
+Public listings and pledges. Each one links to the page that shows it.
+
+- internet.nl: Scored 100%, listed in the Hall of Fame
+- IPv6: Reachable over IPv6
+- Green Web Foundation: Green hosting
+- Cloud Security Alliance: AI pledge, signed 25 Dec 2026
+- Software Heritage Permanent code archive: Our open source code is kept here
+- OpenSSF Best Practices badge: Passing, for our open source code
+- Dun & Bradstreet D-U-N-S® Number: 732335856
+
+## The results, in full
+
+Run by the testers, not by us. Each one opens the live result.
+
+- internet.nl: 100%, Website test, Hall of Fame
+- internet.nl: 97%, Email test
+- Qualys: A, SSL Labs, all 4 servers, TLS 1.3 only
+- Mozilla: A+, Observatory, score 105
+- Snyk: A+, Security Headers
+- Sucuri: Clean, SiteCheck, no malware, not on any blocklist
+- Verisign: Signed, DNSSEC, chain verifies
+- hstspreload.org: Pending, HSTS preload, submitted
+- VirusTotal: 0/92, VirusTotal, no vendor flags aykizintelligence.com
+- Google: Clear, Safe Browsing, no unsafe content
+- Norton: Safe, Norton Safe Web
+- The Markup: 0, Blacklight, no ad trackers, no third-party cookies
+
+## Where our apps are published
+
+We publish our apps on the App Store and on Google Play.
+
+- Download on the App Store
+- Get it on Google Play
+
+App Store is a service mark of Apple Inc., registered in the U.S. and other countries. Google Play and the Google Play logo are trademarks of Google LLC.
+
+## Also in place
+
+- Certificate authorities are limited by a CAA record.
+- SMTP TLS reporting is published.
+- An MTA-STS policy is published in testing mode.
+- No advertising trackers and no Google Analytics on this website. A Global Privacy Control file is published. Privacy
+- An accessibility statement says what works on this website and what does not yet.
+- An MVSP self-assessment lists the security controls we meet and the ones we do not yet.
+- Our notes explain how some of these results were reached.
+
+## Security contact
+
+Found a security problem? Write to ai@aykizintelligence.com. Our disclosure policy explains what to send and what happens next.
+
+## Questions
+
+### Is Aykiz Intelligence a licensed company?
+
+Yes. Aykiz Intelligence is a licensed software development company.
+
+### Who checks the security of this website?
+
+Independent public tests. internet.nl scores aykizintelligence.com 100%, which puts it in the internet.nl Hall of Fame, and Qualys SSL Labs gives it A on all 4 servers. Each result above links to the live test.
+
+### Has Aykiz Intelligence made a commitment on responsible AI?
+
+Yes. Aykiz Intelligence signed the Cloud Security Alliance AI Trustworthy Pledge. It is a public pledge, not a certification. Our AI policy says how we build and use AI. For questions about it, write to ai@aykizintelligence.com.
+
+---
+
+Source: https://aykizintelligence.com/security/
+
+> How to report a security problem in an Aykiz Intelligence website or app, what is in scope, and what to expect from us.
+
+# Report a security problem
+
+If you find a weakness in our website or apps, please tell us before you tell anyone else.
+
+## How to report
+
+Email ai@aykizintelligence.com with “Security” in the subject. English and Bangla are both fine. The same contact is in our security.txt.
+
+## What to include
+
+- The page address, or the app name and version.
+- The steps to repeat the problem.
+- What someone could do with it.
+- Screenshots or a short proof, if you have them.
+
+Please leave other people’s personal data out of the report.
+
+## What is covered
+
+- aykizintelligence.com and its subdomains.
+- Apps and web tools published by Aykiz Intelligence.
+
+## What is not covered
+
+- Denial of service, load testing or spam.
+- Social engineering, such as phishing us or our users.
+- Physical attacks.
+- Services run by other companies, such as app stores and hosting providers.
+- Automated scan results that do not show a real problem.
+
+## Testing in good faith
+
+Use only your own accounts and data. Stop as soon as you have shown the problem, do not change or delete anything, and give us reasonable time to fix it before you publish.
+
+If you follow this policy in good faith, we will treat your research as authorised by us and will not take legal action against you for it. We cannot give permission on behalf of other companies.
+
+## What happens next
+
+We will acknowledge your report within 7 days. After that we work on a best effort basis: we will tell you whether we can confirm the problem, and let you know when it is fixed.
+
+We do not pay rewards for reports.
+
+Last updated 25 December 2026
+
+---
+
+Source: https://aykizintelligence.com/ai/
+
+> How Aykiz Intelligence builds and uses AI, who is accountable for it, where our products use it, and how to raise a concern.
+
+# AI policy and governance
+
+What we use AI for, what we promise, and how to reach a person.
+
+This page covers the products and website of Aykiz Intelligence. It says where AI is used, what it is not allowed to do, and who answers for it. We have kept it plain so that you can hold us to it.
+
+## What we use AI for
+
+Verbatim turns speech into text with Whisper, an open speech model. The first time you use it, your browser downloads the model from Hugging Face. The transcription then runs in your browser, on your device. Your audio is not sent to us or to Hugging Face.
+
+Hirra has an optional AI feature. Its privacy page says what is sent and why.
+
+ayroam has its own AI policy.
+
+Crisp and Drafy on this website do not use AI.
+
+For any other product, ask us and we will tell you.
+
+## Our promises to you
+
+### 1. The founder answers for it
+
+The founder of Aykiz Intelligence is accountable for every AI decision we make.
+
+### 2. A person checks it first
+
+A person reviews each AI feature before it is released.
+
+### 3. No decisions about you by AI alone
+
+AI does not make decisions about people without a person involved.
+
+### 4. No hiding it
+
+We say plainly where a product uses AI, so you know when you are using it.
+
+### 5. No training on you
+
+We do not use our users’ personal data to train AI models.
+
+### 6. No selling
+
+We do not sell personal data, and AI does not change that.
+
+### 7. Safe, or not released
+
+If we cannot make an AI feature safe, we do not release it.
+
+### 8. Only what it needs
+
+An AI feature uses only the data it needs to do its job.
+
+### 9. A person replies
+
+When you raise a concern about our AI, a person replies within 7 days.
+
+### 10. We keep it current
+
+We review this policy at least once a year.
+
+## What our AI never does
+
+- It never decides about a person on its own.
+- It never goes out before a person has reviewed it.
+- It never learns from our users’ personal data.
+- It never gives us a reason to sell personal data.
+
+## Your choices
+
+- Ask us whether a product uses AI, and what for.
+- Ask for a person. A person reads and answers what you send us about AI.
+- Leave it out. The AI feature in Hirra is optional, and Verbatim only transcribes when you give it audio.
+- Tell us when AI gets something wrong.
+
+## Raise a concern
+
+If something our AI did looks wrong, unfair or unsafe, write to ai@aykizintelligence.com. Tell us which product it was, what happened, and what you expected. A person replies within 7 days. For a security problem, use our disclosure policy instead.
+
+## Who is accountable
+
+The founder is accountable for how Aykiz Intelligence builds and uses AI. That covers which AI features we make, whether they are safe to release, and what we do when one goes wrong.
+
+## Our pledge
+
+On 25 December 2026 Aykiz Intelligence signed the Cloud Security Alliance AI Trustworthy Pledge. It is a public pledge, not a certification. It has four principles, and this is what they mean to us.
+
+### Safe and compliant systems
+
+Safety comes before release. If we cannot make a feature safe, it does not go out.
+
+### Transparency
+
+We are open about the AI we design, build and use. You should know when you are using AI and what it is there to do.
+
+### Ethical accountability
+
+We answer for what our AI does. We aim for fair results, and we want to be able to explain how a result came about.
+
+### Privacy
+
+We protect personal data in what we build with AI, and use only what a feature needs.
+
+## Review
+
+We review this policy at least once a year and update the date below when it changes.
+
+Last updated 25 December 2026

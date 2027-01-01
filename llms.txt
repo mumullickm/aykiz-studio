@@ -30,6 +30,15 @@ Overview: [Products](https://aykizintelligence.com/#products).
 - [Tests that pin to a published timetable](https://aykizintelligence.com/notes/tests-pinned-to-a-published-timetable/): how the open source prayer times server is tested against a published timetable.
 - [Trust centre](https://aykizintelligence.com/trust/): independent security checks of this website.
 - [Security](https://aykizintelligence.com/security/): how to report a security problem.
+- [Privacy](https://aykizintelligence.com/privacy/): how this website handles data.
+- [Terms](https://aykizintelligence.com/terms/): the terms for using this website and its free tools.
+
+## Product support and policies
+
+- Hirra: [support](https://aykizintelligence.com/hirra/support/), [privacy policy](https://aykizintelligence.com/hirra/privacy/)
+- Misbah: [privacy policy](https://aykizintelligence.com/misbah/privacy.html), [terms](https://aykizintelligence.com/misbah/terms.html)
+- Crisp: [support](https://aykizintelligence.com/crisp/support.html), [privacy policy](https://aykizintelligence.com/crisp/privacy.html)
+- Drafy: [support](https://aykizintelligence.com/drafy/support.html), [privacy policy](https://aykizintelligence.com/drafy/privacy.html)
 
 ## Guides
 
@@ -56,4 +65,4 @@ Overview: [Products](https://aykizintelligence.com/#products).
 - [What to Feed a Kitten: A Simple Starter Guide](https://aykizintelligence.com/hirra/guide/what-to-feed-a-kitten/)
 - [Why Is My Cat Drinking So Much Water? Common Causes](https://aykizintelligence.com/hirra/guide/why-is-my-cat-drinking-so-much-water/)
 
-Full guide texts: https://aykizintelligence.com/llms-full.txt
+Full text of the guides, the trust centre, the security page and the AI policy: https://aykizintelligence.com/llms-full.txt
