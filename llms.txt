@@ -14,7 +14,7 @@ Overview: [Products](https://aykizintelligence.com/#products).
 - [Verbatim](https://aykizintelligence.com/verbatim/): speech to text in the browser. Audio stays on the device.
 - [Crisp](https://aykizintelligence.com/crisp/): PDF tools in the browser. Files stay on the device.
 - [Drafy](https://aykizintelligence.com/drafy/): QR code generator. Web and App Store.
-- [aylight](https://aykizintelligence.com/aylight/): a small web browser for Mac, Windows and Linux. Source on GitHub.
+- [aylight](https://aykizintelligence.com/aylight/): a web browser for Mac, Windows and Linux. Source on GitHub.
 
 ## Policies
 
